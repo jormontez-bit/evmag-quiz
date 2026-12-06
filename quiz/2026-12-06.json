@@ -4,7 +4,12 @@
   {
    "categoria": "Indústria",
    "pergunta": "Que capacidade anual vai ter a fábrica da BYD em Szeged, na Hungria?",
-   "opcoes": ["50.000 carros", "100.000 carros", "200.000 carros", "300.000 carros"],
+   "opcoes": [
+    "50.000 carros",
+    "100.000 carros",
+    "200.000 carros",
+    "300.000 carros"
+   ],
    "certa": 3,
    "explicacao": "É o dobro da primeira fase anunciada em 2025 e, segundo a CarNewsChina, faz de Szeged a maior base de produção da BYD fora da China.",
    "titulo": "BYD reforça investimento na Hungria e aponta Szeged aos 300 mil carros",
@@ -13,7 +18,12 @@
   {
    "categoria": "Carregamento",
    "pergunta": "Que meta anunciou a Iberdrola | bp pulse para a sua rede em Portugal até 2027?",
-   "opcoes": ["800 pontos", "1.000 pontos", "1.500 pontos", "3.000 pontos"],
+   "opcoes": [
+    "800 pontos",
+    "1.000 pontos",
+    "1.500 pontos",
+    "3.000 pontos"
+   ],
    "certa": 2,
    "explicacao": "A meta é de 1.500 pontos rápidos e ultrarrápidos. O comunicado de Leiria fala já em mais de 600 pontos no país; em julho eram mais de 500.",
    "titulo": "Iberdrola | bp pulse passa os 70 pontos de carregamento ultrarrápido em Leiria",
@@ -22,7 +32,12 @@
   {
    "categoria": "Carregamento",
    "pergunta": "Quanto custa em Portugal o pack Advanced Charge, a opção que dá ao Renault Twingo E-Tech carregamento rápido a 50 kW?",
-   "opcoes": ["500 euros", "1.000 euros", "1.500 euros", "2.500 euros"],
+   "opcoes": [
+    "500 euros",
+    "1.000 euros",
+    "1.500 euros",
+    "2.500 euros"
+   ],
    "certa": 0,
    "explicacao": "De série, o Twingo E-Tech só carrega em corrente alterna, a 6,6 kW. O pack também sobe a carga em AC para 11 kW.",
    "titulo": "Documentário revela “a vida secreta do Twingo” (c/ vídeo)",
@@ -31,7 +46,12 @@
   {
    "categoria": "Mercado",
    "pergunta": "Que quota tiveram as marcas chinesas nas vendas de carros elétricos em Portugal entre janeiro e novembro?",
-   "opcoes": ["11,2%", "19,6%", "28,4%", "36,7%"],
+   "opcoes": [
+    "11,2%",
+    "19,6%",
+    "28,4%",
+    "36,7%"
+   ],
    "certa": 1,
    "explicacao": "São 13.811 dos 70.542 elétricos matriculados, segundo as contas do EVMag sobre os dados da ACAP. Nos mesmos onze meses de 2025, a fatia chinesa foi de 15,0%.",
    "titulo": "Marcas chinesas já vendem um em cada cinco elétricos em Portugal",
@@ -40,7 +60,12 @@
   {
    "categoria": "Lançamentos",
    "pergunta": "Que capacidade tem a bateria LFP do Honda Alpha, o SUV elétrico feito na Índia?",
-   "opcoes": ["38,5 kWh", "44,9 kWh", "51,3 kWh", "64,8 kWh"],
+   "opcoes": [
+    "38,5 kWh",
+    "44,9 kWh",
+    "51,3 kWh",
+    "64,8 kWh"
+   ],
    "certa": 2,
    "explicacao": "A bateria tem estrutura cell-to-pack e dá 502 km homologados pela ARAI, um valor do ciclo indiano que não é comparável com o WLTP.",
    "titulo": "Honda Alpha: SUV elétrico feito na Índia chega à Europa em 2027",
