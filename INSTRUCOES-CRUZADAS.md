@@ -1,4 +1,4 @@
-# Cruzadas da semana: como preparar uma edição
+# Palavras Cruzadas: como preparar uma edição
 
 Publicação ao sábado de manhã, com as notícias do EVMag de segunda a sexta-feira dessa semana.
 

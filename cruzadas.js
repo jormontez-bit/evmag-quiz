@@ -80,7 +80,7 @@ function build(root,ED,atual){
    +'<p class="evc-note">Todas as respostas saíram no EVMag nesta semana. Escreve sem acentos. Toca duas vezes numa casa para mudar entre horizontal e vertical.</p></div>'
    +'<div class="evc-clues"><h3>Horizontais</h3><ol data-l="A"></ol><h3>Verticais</h3><ol data-l="D"></ol></div></div>';
   var q=function(s){return box.querySelector(s)};
-  q(".evc-kicker").textContent="Cruzadas da semana";q(".evc-title").textContent=atual?"Edição "+ed:"Palavras cruzadas "+ed;q(".evc-per").textContent=per;
+  q(".evc-kicker").textContent="Palavras Cruzadas";q(".evc-title").textContent=atual?"Edição "+ed:"Palavras Cruzadas "+ed;q(".evc-per").textContent=per;
   root.append(box);
   if(W.length<items.length&&document.body.classList.contains("logged-in")){
     var fora=items.filter(function(x){return!W.some(function(w){return w.a===x.a})}).map(function(x){return x.p}).join(", ");
@@ -155,8 +155,8 @@ function build(root,ED,atual){
     close:function(){over.classList.remove("on")},
     share:function(e){
       var b=e.currentTarget,orig=b.textContent,url=location.href.split("#")[0].split("?")[0],aj=hints?" ("+hints+(hints===1?" ajuda)":" ajudas)"):" sem ajudas",txt;
-      if(W.every(solved))txt="Fiz a edição "+ed+" das Cruzadas da semana do EVMag em "+fmtT(elapsed)+aj+". Consegues fazer melhor? "+url;
-      else txt="Já resolvi "+Math.round(W.filter(solved).length/W.length*100)+"% da edição "+ed+" das Cruzadas da semana do EVMag, em "+fmtT(elapsed)+aj+". Consegues acabar primeiro? "+url;
+      if(W.every(solved))txt="Fiz a edição "+ed+" das Palavras Cruzadas do EVMag em "+fmtT(elapsed)+aj+". Consegues fazer melhor? "+url;
+      else txt="Já resolvi "+Math.round(W.filter(solved).length/W.length*100)+"% da edição "+ed+" das Palavras Cruzadas do EVMag, em "+fmtT(elapsed)+aj+". Consegues acabar primeiro? "+url;
       var ok=function(){b.textContent="Copiado";evento("partilhar",{modelo_a:ed,valor:W.filter(solved).length});setTimeout(function(){b.textContent=orig},2500)},bad=function(){b.textContent="Não foi possível copiar"};
       if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,bad);else bad();
     }
@@ -194,7 +194,7 @@ function arquivo(root,eds){
   function junta(n){
     eds.slice(vistos,vistos+n).forEach(function(e){
       var det=el("details"),sm=el("summary"),alvo=el("div");
-      sm.append("Palavras cruzadas "+e.n+" ",el("span","",e.periodo||""));
+      sm.append("Palavras Cruzadas "+e.n+" ",el("span","",e.periodo||""));
       var s=estado(e.n);if(s&&s.v&&Object.keys(s.v).some(function(k){return s.v[k]}))sm.append(el("small","",s.fim?"Feita":"A meio"));
       det.append(sm,alvo);
       det.addEventListener("toggle",function(){
