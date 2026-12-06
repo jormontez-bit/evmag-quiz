@@ -105,11 +105,11 @@
         btns.push(b); ops.append(b);
       });
       body.append(ops);
-      if (idx === 0 && !resp.length) evento("comecar", { modelo_a: quiz.data });
     }
 
     function responder(j, btns) {
       var q = P[idx], certo = j === q.certa;
+      if (!resp.length) evento("comecar", { modelo_a: quiz.data, origem: atual ? "atual" : "arquivo" });
       btns.forEach(function (b, k) { b.disabled = true; if (k === q.certa) b.classList.add("ok"); else if (k === j) b.classList.add("ko"); });
       resp.push(j); st = ler(); st.jogos = st.jogos || {}; st.jogos[quiz.data] = { r: resp.slice() }; gravar(st); pintaDots(-1);
       var ex = el("div", "evq-ex" + (certo ? "" : " ko"));
