@@ -80,7 +80,7 @@ function build(root,ED,atual){
    +'<p class="evc-note">Todas as respostas saíram no EVMag nesta semana. Escreve sem acentos. Toca duas vezes numa casa para mudar entre horizontal e vertical.</p></div>'
    +'<div class="evc-clues"><h3>Horizontais</h3><ol data-l="A"></ol><h3>Verticais</h3><ol data-l="D"></ol></div></div>';
   var q=function(s){return box.querySelector(s)};
-  q(".evc-kicker").textContent="Cruzadas da semana";q(".evc-title").textContent="Edição "+ed;q(".evc-per").textContent=per;
+  q(".evc-kicker").textContent="Cruzadas da semana";q(".evc-title").textContent=atual?"Edição "+ed:"Cruzadas "+ed;q(".evc-per").textContent=per;
   root.append(box);
   if(W.length<items.length&&document.body.classList.contains("logged-in")){
     var fora=items.filter(function(x){return!W.some(function(w){return w.a===x.a})}).map(function(x){return x.p}).join(", ");
@@ -194,7 +194,7 @@ function arquivo(root,eds){
   function junta(n){
     eds.slice(vistos,vistos+n).forEach(function(e){
       var det=el("details"),sm=el("summary"),alvo=el("div");
-      sm.append("Edição "+e.n+" ",el("span","",e.periodo||""));
+      sm.append("Cruzadas "+e.n+" ",el("span","",e.periodo||""));
       var s=estado(e.n);if(s&&s.v&&Object.keys(s.v).some(function(k){return s.v[k]}))sm.append(el("small","",s.fim?"Feita":"A meio"));
       det.append(sm,alvo);
       det.addEventListener("toggle",function(){

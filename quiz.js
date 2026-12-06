@@ -61,6 +61,7 @@
     ".evq-acc summary::after{content:'';margin-left:auto;width:10px;height:10px;border-right:2.5px solid #55657A;border-bottom:2.5px solid #55657A;transform:rotate(45deg);transition:transform .2s}",
     ".evq-acc details[open] summary::after{transform:rotate(-135deg)}",
     ".evq-acc summary:focus-visible{outline:3px solid #02B169;outline-offset:-3px}",
+    ".evq-acc summary span{font-weight:500;color:#55657A;font-size:14px}",
     ".evq-acc summary small{font-weight:600;font-size:13px;color:#037A4B;background:#E3F7EE;border-radius:999px;padding:2px 9px}",
     ".evq-acc .mais{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #D3DDD7;font-weight:700;font-size:15px}",
     "@media (prefers-reduced-motion:reduce){.evq *{transition:none!important}}"
@@ -75,12 +76,12 @@
   function gravar(s) { try { localStorage.setItem(LS, JSON.stringify(s)); } catch (e) {} }
   function evento(acao, extra) { try { if (window.gtag) window.gtag("event", "ferramenta_evmag", Object.assign({ ferramenta: "quiz", acao: acao }, extra || {})); } catch (e) {} }
 
-  function montar(root, quiz, atual) {
+  function montar(root, quiz, atual, num) {
     var st = ler(); st.jogos = st.jogos || {};
     var P = quiz.perguntas, n = P.length, jogo = st.jogos[quiz.data];
     var box = el("div", "evq" + (atual ? "" : " arq"));
     var head = el("div", "evq-head"), hl = el("div");
-    hl.append(el("div", "evq-k", "EVMag"), el("div", "evq-t", atual ? "Quiz EVMag" : "Quiz de " + dataCurta(quiz.data)), el("div", "evq-d", "Notícias de " + dataLonga(quiz.data)));
+    hl.append(el("div", "evq-k", "EVMag"), el("div", "evq-t", atual ? "Quiz EVMag" : "Quiz " + num), el("div", "evq-d", "Notícias de " + dataLonga(quiz.data)));
     var dots = el("div", "evq-dots"); for (var i = 0; i < n; i++) dots.append(el("i"));
     head.append(hl, dots);
     var body = el("div", "evq-body");
@@ -173,15 +174,15 @@
     var mais = el("button", "mais", "Ver mais antigos"); mais.type = "button";
     function junta(n) {
       datas.slice(mostrados, mostrados + n).forEach(function (d) {
-        var det = el("details"), sm = el("summary"), lab = dataLonga(d);
-        sm.append(lab.charAt(0).toUpperCase() + lab.slice(1));
+        var det = el("details"), sm = el("summary"), num = datas.length - datas.indexOf(d);
+        sm.append("Quiz " + num + " ", el("span", "", dataLonga(d)));
         var j = st.jogos && st.jogos[d];
         if (j && j.fim) sm.append(el("small", "", "Feito"));
         else if (j && j.r && j.r.length) sm.append(el("small", "", "A meio"));
         var alvo = el("div"); det.append(sm, alvo);
         det.addEventListener("toggle", function () {
           if (!det.open || alvo.dataset.pronto) return; alvo.dataset.pronto = "1"; alvo.textContent = "A carregar…";
-          obter("quiz/" + d + ".json").then(function (q) { montar(alvo, q, false); }, function () { alvo.textContent = "Não foi possível carregar este quiz."; });
+          obter("quiz/" + d + ".json").then(function (q) { montar(alvo, q, false, num); }, function () { alvo.textContent = "Não foi possível carregar este quiz."; });
         });
         lista.append(det);
       });
