@@ -40,11 +40,11 @@ def grelha(x, y, c=56):
     for col, row, letra in casas:
         cx, cy = col * c, row * c
         fundo = "#E3F5EA" if (col, row) == (2, 4) else "#FFFFFF"
-        out.append(f'<rect x="{cx}" y="{cy}" width="{c}" height="{c}" rx="8" fill="{fundo}" {S} stroke-width="7"/>')
+        out.append(f'<rect x="{cx}" y="{cy}" width="{c}" height="{c}" rx="8" fill="{fundo}" stroke="#24508F" stroke-width="7" stroke-linejoin="round"/>')
         cor = "#3BAA5C" if (col, row) == (2, 4) else "#1F3E73"
         out.append(f'<text x="{cx + c/2}" y="{cy + c/2 + 12}" text-anchor="middle" font-family="Mont" font-weight="800" font-size="32" fill="{cor}">{letra}</text>')
     # raio amarelo, sinal elétrico, no canto da grelha
-    out.append(f'<g transform="translate({4*c-6},{c-10}) scale(1.5)"><path d="M22 0 L0 31 L18 31 L8 54 L34 20 L16 20 Z" fill="#F2C230" {S} stroke-width="3.5"/></g>')
+    out.append(f'<g transform="translate({4*c-6},{c-10}) scale(1.5)"><path d="M22 0 L0 31 L18 31 L8 54 L34 20 L16 20 Z" fill="#F2C230" stroke="#24508F" stroke-width="4" stroke-linejoin="round"/></g>')
     out.append('</g>')
     return "\n".join(out)
 
