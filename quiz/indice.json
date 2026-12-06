@@ -2,7 +2,8 @@
  "quizzes": [
   {
    "data": "2026-12-05",
-   "publicar": "2026-12-05T07:00:00Z"
+   "publicar": "2026-12-05T07:00:00Z",
+   "exemplo": true
   }
  ]
 }
