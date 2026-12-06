@@ -52,6 +52,17 @@
     ".evq-list li>i{width:18px;height:18px;border-radius:5px;margin-top:2px;background:var(--g)}.evq-list li.ko>i{background:var(--r)}",
     ".evq-list small{display:block;color:var(--mut);font-size:14px}",
     ".evq-note{font-size:13px;color:var(--mut);margin-top:16px!important}",
+    ".evq.arq{margin:0;border-radius:0 0 14px 14px}.evq.arq .evq-head{padding:12px 16px}.evq.arq .evq-k{display:none}",
+    ".evq-acc{font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;color:#0F172A;max-width:760px;margin:28px 0}",
+    ".evq-acc h3{all:unset;display:block;font-family:inherit;font-size:22px;font-weight:900;letter-spacing:-.02em;margin-bottom:12px}",
+    ".evq-acc details{border:1.5px solid #D3DDD7;border-radius:14px;margin-bottom:10px;background:#fff;overflow:clip}",
+    ".evq-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 16px;font-weight:700;font-size:16px}",
+    ".evq-acc summary::-webkit-details-marker{display:none}",
+    ".evq-acc summary::after{content:'';margin-left:auto;width:10px;height:10px;border-right:2.5px solid #55657A;border-bottom:2.5px solid #55657A;transform:rotate(45deg);transition:transform .2s}",
+    ".evq-acc details[open] summary::after{transform:rotate(-135deg)}",
+    ".evq-acc summary:focus-visible{outline:3px solid #02B169;outline-offset:-3px}",
+    ".evq-acc summary small{font-weight:600;font-size:13px;color:#037A4B;background:#E3F7EE;border-radius:999px;padding:2px 9px}",
+    ".evq-acc .mais{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #D3DDD7;font-weight:700;font-size:15px}",
     "@media (prefers-reduced-motion:reduce){.evq *{transition:none!important}}"
   ].join("\n");
 
@@ -64,12 +75,12 @@
   function gravar(s) { try { localStorage.setItem(LS, JSON.stringify(s)); } catch (e) {} }
   function evento(acao, extra) { try { if (window.gtag) window.gtag("event", "ferramenta_evmag", Object.assign({ ferramenta: "quiz", acao: acao }, extra || {})); } catch (e) {} }
 
-  function montar(root, quiz) {
+  function montar(root, quiz, atual) {
     var st = ler(); st.jogos = st.jogos || {};
     var P = quiz.perguntas, n = P.length, jogo = st.jogos[quiz.data];
-    var box = el("div", "evq");
+    var box = el("div", "evq" + (atual ? "" : " arq"));
     var head = el("div", "evq-head"), hl = el("div");
-    hl.append(el("div", "evq-k", "EVMag"), el("div", "evq-t", "Quiz EVMag"), el("div", "evq-d", "Notícias de " + dataLonga(quiz.data)));
+    hl.append(el("div", "evq-k", "EVMag"), el("div", "evq-t", atual ? "Quiz EVMag" : "Quiz de " + dataCurta(quiz.data)), el("div", "evq-d", "Notícias de " + dataLonga(quiz.data)));
     var dots = el("div", "evq-dots"); for (var i = 0; i < n; i++) dots.append(el("i"));
     head.append(hl, dots);
     var body = el("div", "evq-body");
@@ -100,7 +111,7 @@
     function responder(j, btns) {
       var q = P[idx], certo = j === q.certa;
       btns.forEach(function (b, k) { b.disabled = true; if (k === q.certa) b.classList.add("ok"); else if (k === j) b.classList.add("ko"); });
-      resp.push(j); st.jogos[quiz.data] = { r: resp.slice() }; gravar(st); pintaDots(-1);
+      resp.push(j); st = ler(); st.jogos = st.jogos || {}; st.jogos[quiz.data] = { r: resp.slice() }; gravar(st); pintaDots(-1);
       var ex = el("div", "evq-ex" + (certo ? "" : " ko"));
       ex.append(el("strong", "", certo ? "Certo." : "Não é essa. A resposta é " + q.opcoes[q.certa] + "."), q.explicacao);
       var a = el("a", "", "Ler a notícia"); a.href = q.url + "?de=quiz"; ex.append(document.createElement("br"), a);
@@ -111,15 +122,18 @@
 
     function fim(agora) {
       var pts = resp.filter(function (r, i) { return r === P[i].certa; }).length;
+      st = ler(); st.jogos = st.jogos || {}; st.jogos[quiz.data] = st.jogos[quiz.data] || { r: resp.slice() };
       if (agora && !(st.jogos[quiz.data] && st.jogos[quiz.data].fim)) {
+        st.jogos[quiz.data].fim = 1; gravar(st); evento("concluir", { modelo_a: quiz.data, valor: pts, origem: atual ? "atual" : "arquivo" });
+      }
+      if (agora && atual && st.ultimo !== quiz.data) {
         var hoje = quiz.data;
         if (st.ultimo && diasEntre(st.ultimo, hoje) === 1) st.seguidos = (st.seguidos || 0) + 1;
         else if (st.ultimo !== hoje) st.seguidos = 1;
         st.ultimo = hoje; st.recorde = Math.max(st.recorde || 0, st.seguidos);
-        st.feitos = (st.feitos || 0) + 1; st.certas = (st.certas || 0) + pts;
-        st.jogos[quiz.data].fim = 1; gravar(st);
-        evento("concluir", { modelo_a: quiz.data, valor: pts });
+        gravar(st);
       }
+      if (agora) { st.feitos = (st.feitos || 0) + 1; gravar(st); }
       body.textContent = ""; pintaDots(-1);
       var end = el("div", "evq-end");
       var sc = el("div", "evq-score", String(pts)); sc.append(el("span", "", " de " + n));
@@ -141,21 +155,50 @@
         t.append(a, el("small", "", q.pergunta + " Resposta: " + q.opcoes[q.certa] + "."));
         li.append(el("i"), t); ul.append(li);
       });
-      end.append(sc, el("p", "evq-msg", msg), stt, row, ul, el("p", "evq-note", "Há um quiz novo todas as manhãs, com as notícias da véspera do EVMag."));
+      end.append(sc, el("p", "evq-msg", msg)); if (atual) end.append(stt); end.append(row, ul); if (atual) end.append(el("p", "evq-note", "Há um quiz novo todas as manhãs, com as notícias da véspera do EVMag."));
       body.append(end);
     }
 
     if (idx >= n) fim(false); else pergunta();
   }
 
+  function obter(caminho) {
+    return fetch(BASE + caminho + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
+  }
+
+  function arquivo(root, datas) {
+    if (!datas.length) return;
+    var st = ler(), acc = el("section", "evq-acc"), lista = el("div"), mostrados = 0;
+    acc.append(el("h3", "", "Quizzes anteriores"), lista);
+    var mais = el("button", "mais", "Ver mais antigos"); mais.type = "button";
+    function junta(n) {
+      datas.slice(mostrados, mostrados + n).forEach(function (d) {
+        var det = el("details"), sm = el("summary"), lab = dataLonga(d);
+        sm.append(lab.charAt(0).toUpperCase() + lab.slice(1));
+        var j = st.jogos && st.jogos[d];
+        if (j && j.fim) sm.append(el("small", "", "Feito"));
+        else if (j && j.r && j.r.length) sm.append(el("small", "", "A meio"));
+        var alvo = el("div"); det.append(sm, alvo);
+        det.addEventListener("toggle", function () {
+          if (!det.open || alvo.dataset.pronto) return; alvo.dataset.pronto = "1"; alvo.textContent = "A carregar…";
+          obter("quiz/" + d + ".json").then(function (q) { montar(alvo, q, false); }, function () { alvo.textContent = "Não foi possível carregar este quiz."; });
+        });
+        lista.append(det);
+      });
+      mostrados += n; if (mostrados >= datas.length) mais.remove();
+    }
+    junta(10); if (mostrados < datas.length) acc.append(mais);
+    mais.addEventListener("click", function () { junta(20); });
+    root.after(acc);
+  }
+
   function iniciar() {
     var root = document.getElementById("evmag-quiz"); if (!root || root.dataset.pronto) return; root.dataset.pronto = "1";
     if (!document.getElementById("evq-css")) { var s = document.createElement("style"); s.id = "evq-css"; s.textContent = CSS; document.head.append(s); }
-    if (window.EVMAG_QUIZ_DATA) { montar(root, window.EVMAG_QUIZ_DATA); return; }
+    if (window.EVMAG_QUIZ_DATA) { montar(root, window.EVMAG_QUIZ_DATA, true); return; }
     root.textContent = "A carregar o quiz…";
-    fetch(BASE + "quiz/atual.json?t=" + Date.now(), { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function (q) { montar(root, q); })
+    obter("quiz/indice.json")
+      .then(function (ind) { return obter("quiz/" + ind.datas[0] + ".json").then(function (q) { montar(root, q, true); arquivo(root, ind.datas.slice(1)); }); })
       .catch(function () { root.textContent = "Não foi possível carregar o quiz. Tenta outra vez daqui a pouco."; });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
