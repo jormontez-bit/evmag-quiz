@@ -215,7 +215,8 @@ function init(){
   if(window.EVMAG_CRUZADAS_DATA){build(root,window.EVMAG_CRUZADAS_DATA,true);return}
   root.textContent="A carregar as cruzadas…";
   obter("cruzadas/indice.json").then(function(ind){
-    return obter("cruzadas/"+ind.edicoes[0].n+".json").then(function(ED){root.textContent="";build(root,ED,true);arquivo(root,ind.edicoes.slice(1))});
+    var eds=ind.edicoes.filter(function(e){return !e.publicar||Date.parse(e.publicar)<=Date.now()});if(!eds.length)throw 0;
+    return obter("cruzadas/"+eds[0].n+".json").then(function(ED){root.textContent="";build(root,ED,true);arquivo(root,eds.slice(1))});
   }).catch(function(){root.textContent="Não foi possível carregar as cruzadas. Tenta outra vez daqui a pouco."});
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();

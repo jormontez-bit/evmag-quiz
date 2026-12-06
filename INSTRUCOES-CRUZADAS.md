@@ -1,22 +1,43 @@
-# Palavras Cruzadas: como preparar uma edição
+# Palavras Cruzadas: instruções para a tarefa de sexta-feira
 
-Publicação ao sábado de manhã, com as notícias do EVMag de segunda a sexta-feira dessa semana.
+Lidas pela tarefa agendada que prepara as Palavras Cruzadas à sexta-feira à noite. O Jorge Montez (diretor do EVMag) aprova antes de publicar. A edição aparece no site e nas redes no sábado às 7h00 (Lisboa).
 
 ## Ficheiros
-- `cruzadas/N.json`: `{"edicao": N, "periodo": "28 de dezembro de 2026 a 1 de janeiro de 2027", "palavras": [{"palavra": "Colónia", "pista": "…", "url": "https://evmag.pt/…/"}]}`
-- `cruzadas/indice.json`: pôr `{"n": N, "periodo": "…"}` no início da lista `edicoes`.
-- Depois de publicada, uma edição não muda de palavras (a grelha seria gerada de novo e quem já começou perdia o progresso). Corrigir o texto de uma pista ou um link não mexe na grelha.
+- `cruzadas/N.json`: `{"edicao": N, "periodo": "7 a 11 de dezembro de 2026", "palavras": [{"palavra": "Colónia", "pista": "…", "url": "https://evmag.pt/…/"}]}`
+- `cruzadas/indice.json`: lista `edicoes`, da mais recente para a mais antiga, com `{"n": N, "periodo": "…", "publicar": "AAAA-MM-DDT07:00:00Z"}`. `publicar` é sábado às 7h00 de Lisboa em UTC (`…T07:00:00Z` no inverno, `…T06:00:00Z` no verão). O site só mostra a edição a partir dessa hora.
+- `pendente/cruzadas-N.json`: edição à espera de aprovação.
+- `imagens/cruzadas-N.png`: cartão para as redes, gerado por `scripts/cartao-cruzadas.mjs` (mesma grelha do site).
+- N = maior `n` do índice + 1. Depois de publicada, uma edição não muda de palavras (a grelha seria gerada de novo e quem já começou perdia o progresso). Corrigir o texto de uma pista ou um link não mexe na grelha.
 
-## Palavras
-- 12 a 15 palavras, cada uma ligada a uma notícia diferente da semana (link obrigatório).
-- Palavras simples de uma só palavra; acentos permitidos (o jogo escreve sem acentos).
-- Diversidade: mercado, carregamento, tecnologia, indústria, lançamentos, Fórmula E.
+## Preparar (sexta-feira à noite)
+1. Disparar a Action `fontes.yml` (workflow_dispatch) e esperar que termine (até 5 minutos), para ter os artigos de sexta. Ler `fontes/AAAA-MM-DD.json` de segunda a sexta dessa semana (ramo `fontes`).
+2. Escolher 12 a 15 palavras, cada uma de uma notícia diferente da semana. Excluir artigos de opinião. Diversidade: mercado, carregamento, tecnologia, indústria, lançamentos, Fórmula E.
+3. Palavras simples de uma só palavra, de 4 a 10 letras; acentos permitidos (o jogo escreve sem acentos). Evitar palavras que sejam só uma sigla.
+4. Gravar `pendente/cruzadas-N.json` e correr `npm i --no-save @fontsource/montserrat@5 && node scripts/cartao-cruzadas.mjs N` (com o ficheiro copiado temporariamente para `cruzadas/N.json`). Todas as palavras têm de caber na grelha: se o script disser que ficaram de fora, trocar ou retirar palavras e repetir. Não gravar `cruzadas/N.json` nem o índice antes da aprovação.
 
 ## Pistas
 - Cerca de dois terços resolvem-se sem ter lido o EVMag (cultura geral, definição, contexto: «Cidade alemã da catedral…»). O resto premeia quem leu as notícias.
 - A parte da notícia na pista tem de estar escrita no artigo. Nada de estimativas nem de factos de memória.
-- Português de Portugal, AO90, sem travessões, aspas «».
+- Português de Portugal, AO90, tratamento por "tu", sem travessões, aspas «».
 - Rigor nas definições («Fluxo de eletricidade», não «Grandeza elétrica» para CORRENTE).
+- A pista não pode conter a própria palavra nem uma forma dela.
+
+## Posts para as redes (preparar com a edição)
+Link: `https://evmag.pt/jogos/cruzadas/?utm_source=REDE&utm_medium=social&utm_campaign=jogos` (REDE = facebook ou linkedin). Fora do teste do link do Facebook: o link vai no corpo, porque um post agendado não pode levar comentário.
+- **Facebook EVMag** (Windsor.ai, foto com o cartão): 60 a 110 palavras, tom de conversa, 1 ou 2 pistas da grelha como desafio (das que se resolvem sem ler), CTA 👇 a apontar para o link no fim. Sem pedidos de gostos ou de "comenta".
+- **LinkedIn página EVMag** (página 101939330): 80 a 150 palavras, registo do projeto, o que é o jogo e porque existe (rever a semana de notícias), uma pista como exemplo, link no corpo, no máximo 1 hashtag.
+- **LinkedIn Jorge** (perfil pessoal): primeira pessoa, frases curtas, uma pista como desafio, fecho com pergunta aberta. Nunca inventar ações do Jorge (nada de "fiz em 4 minutos").
+- Os três textos diferentes entre si. Verificar o link.
+
+## Aprovação
+1. Mostrar ao Jorge: lista das palavras com as pistas e a notícia de cada uma, o cartão (enviar a imagem) e os três posts. Notificação push curta: "Palavras Cruzadas, edição N: prontas para aprovar. Saem sábado às 7h."
+2. Esperar a resposta. Com "ok" (ou equivalente):
+   - Gravar `cruzadas/N.json`, pôr a edição no início de `cruzadas/indice.json` com `publicar`, gravar `imagens/cruzadas-N.png`, apagar o pendente, commit e push. Esperar o GitHub Pages (até 2 minutos) e confirmar que `https://jormontez-bit.github.io/evmag-quiz/imagens/cruzadas-N.png` responde.
+   - Facebook: Windsor.ai, conector `facebook_organic`, conta 240017209199000 (EVMag), ação `create_photo_post` com `image_url` do cartão, `caption` = post do Facebook e `scheduled_publish_time` = sábado 7h00 de Lisboa em UTC. Confirmar com `list_scheduled_posts`.
+   - LinkedIn: no browser integrado da app Claude (sessão do Jorge já iniciada), agendar dois posts para sábado às 7h00, com o texto aprovado e o link no corpo (a pré-visualização do link mostra a capa da página): um como página EVMag (https://www.linkedin.com/company/101939330/admin/page-posts/published, botão de criar publicação, relógio para agendar) e outro no perfil do Jorge (https://www.linkedin.com/feed/, iniciar publicação, relógio para agendar). Confirmar que ambos aparecem como agendados. Se o browser integrado não estiver disponível, enviar ao Jorge os dois textos e o cartão para ele agendar, e dizê-lo.
+   - Confirmar numa mensagem o que ficou agendado e onde.
+3. Com correções: aplicar, mostrar só o que mudou e publicar quando ele aprovar. Com "não" ou "salta": apagar o pendente e não publicar nada.
+4. Nunca publicar nem agendar sem a aprovação explícita do Jorge nessa sessão.
 
 ## No jogo
 - Revelar letra e espreitar a notícia antes de resolver contam como ajudas; ler a notícia depois de resolver não conta.
