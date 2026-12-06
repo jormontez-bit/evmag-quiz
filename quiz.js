@@ -198,7 +198,12 @@
     if (window.EVMAG_QUIZ_DATA) { montar(root, window.EVMAG_QUIZ_DATA, true); return; }
     root.textContent = "A carregar o quiz…";
     obter("quiz/indice.json")
-      .then(function (ind) { return obter("quiz/" + ind.datas[0] + ".json").then(function (q) { montar(root, q, true); arquivo(root, ind.datas.slice(1)); }); })
+      .then(function (ind) {
+        // Só entram os quizzes cuja hora de publicação já passou (aprovados à noite, visíveis às 7h00)
+        var datas = ind.quizzes ? ind.quizzes.filter(function (x) { return !x.publicar || Date.parse(x.publicar) <= Date.now(); }).map(function (x) { return x.data; }) : ind.datas;
+        if (!datas.length) throw 0;
+        return obter("quiz/" + datas[0] + ".json").then(function (q) { montar(root, q, true); arquivo(root, datas.slice(1)); });
+      })
       .catch(function () { root.textContent = "Não foi possível carregar o quiz. Tenta outra vez daqui a pouco."; });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();

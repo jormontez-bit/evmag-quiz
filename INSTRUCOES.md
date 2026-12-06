@@ -1,11 +1,11 @@
 # Quiz EVMag: instruções para a tarefa noturna
 
-Lidas todas as noites pela tarefa agendada que prepara o quiz. O Jorge Montez (diretor do EVMag) aprova antes de publicar.
+Lidas todas as noites pela tarefa agendada que prepara o quiz (21h30, Lisboa). O quiz aprovado aparece no site às 7h00 do dia seguinte. O Jorge Montez (diretor do EVMag) aprova antes de publicar.
 
 ## Peças
 
 - `quiz.js`: motor da página do quiz no evmag.pt (GitHub Pages).
-- `quiz/AAAA-MM-DD.json`: um quiz por dia de notícias. `quiz/indice.json`: `{"datas": [...]}` com todas as datas publicadas, da mais recente para a mais antiga. O site mostra a primeira como quiz do dia e as restantes em acordeão. `quiz/atual.json`: cópia do mais recente (compatibilidade).
+- `quiz/AAAA-MM-DD.json`: um quiz por dia de notícias. `quiz/indice.json`: `{"quizzes": [{"data": "AAAA-MM-DD", "publicar": "…"}]}`, do mais recente para o mais antigo. `publicar` é a hora a partir da qual o quiz aparece no site, em ISO com fuso (por exemplo `2026-12-08T07:00:00Z` no inverno, `2027-06-09T06:00:00Z` no verão, ambos 7h00 em Lisboa). O site mostra como quiz do dia o mais recente cuja hora já passou e os restantes em acordeão. `quiz/atual.json`: cópia do mais recente (compatibilidade).
 - `cruzadas.js`, `cruzadas/indice.json` e `cruzadas/N.json`: as Cruzadas da semana (não são tratadas por esta tarefa).
 - `pendente/AAAA-MM-DD.json`: quiz preparado, à espera de aprovação.
 - `usadas.json`: URLs de artigos já usados em quizzes publicados (não repetir).
@@ -60,5 +60,5 @@ Para cada pergunta, voltar ao texto do artigo e confirmar: a resposta está lá 
 1. Gravar em `pendente/D.json`, fazer commit e push para `main`.
 2. Enviar notificação push curta: "Quiz EVMag de [dia]: 5 perguntas prontas. Responde ok para publicar."
 3. Mostrar ao Jorge as 5 perguntas (pergunta, opções com a certa assinalada, artigo), numa mensagem.
-4. Esperar a resposta. Com "ok" (ou equivalente): copiar para `quiz/D.json` e `quiz/atual.json`, pôr D no início de `quiz/indice.json` (sem duplicar), acrescentar os URLs a `usadas.json`, apagar `pendente/D.json`, commit e push. Com correções: aplicar, mostrar de novo só o que mudou e publicar quando ele aprovar. Com "não" ou "salta": apagar o pendente e não publicar (o site continua com o quiz anterior).
+4. Esperar a resposta. Com "ok" (ou equivalente): copiar para `quiz/D.json` e `quiz/atual.json`, pôr `{"data": D, "publicar": 7h00 de Lisboa do dia seguinte a D}` no início de `quiz/indice.json` (sem duplicar; se a aprovação chegar depois dessa hora, o quiz aparece logo), acrescentar os URLs a `usadas.json`, apagar `pendente/D.json`, commit e push. Com correções: aplicar, mostrar de novo só o que mudou e publicar quando ele aprovar. Com "não" ou "salta": apagar o pendente e não publicar (o site continua com o quiz anterior).
 5. Nunca publicar sem a aprovação explícita do Jorge nessa sessão.
