@@ -4,9 +4,11 @@ import subprocess, os
 FONT = "node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2"
 S = 'stroke="#24508F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"'
 
-FUNDO = '''<rect width="1200" height="800" fill="#D9E8F8"/>
-  <rect x="170" width="860" height="800" fill="#DFECF9"/>
-  <rect x="290" width="620" height="800" fill="#E4EFFA"/>
+FUNDO = '''<defs><pattern id="quad" width="64" height="64" patternUnits="userSpaceOnUse">
+    <rect x="4" y="4" width="56" height="56" rx="8" fill="none" stroke="#BFE6D2" stroke-width="2"/></pattern></defs>
+  <rect width="1200" height="800" fill="#D5F0E2"/>
+  <rect width="1200" height="800" fill="url(#quad)"/>
+  <circle cx="600" cy="400" r="372" fill="#E9F8F0"/>
   <circle cx="600" cy="400" r="360" fill="#FFFFFF"/>'''
 
 def quiz(x, y):
