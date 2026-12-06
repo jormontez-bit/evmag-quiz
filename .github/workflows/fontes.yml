@@ -1,0 +1,33 @@
+name: Recolher notícias do evmag.pt
+on:
+  schedule:
+    - cron: "5 20 * * *"   # 20h05 UTC (20h05 em Lisboa no inverno, 21h05 no verão)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fontes
+jobs:
+  recolher:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fontes
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Buscar o recolhedor do ramo main
+        run: git fetch --depth 1 origin main && git show origin/main:scripts/fontes.mjs > /tmp/fontes.mjs
+      - name: Recolher
+        run: node /tmp/fontes.mjs
+      - name: Apagar dias com mais de 21 dias
+        run: |
+          limite=$(date -u -d '21 days ago' +%F)
+          for f in fontes/*.json; do d=$(basename "$f" .json); [[ "$d" < "$limite" ]] && git rm -q "$f" || true; done
+      - name: Gravar
+        run: |
+          git config user.name "evmag-quiz"
+          git config user.email "evmag-quiz@users.noreply.github.com"
+          git add -A fontes
+          git diff --cached --quiet || git commit -q -m "Notícias $(date -u +%F)"
+          git push -q origin fontes
