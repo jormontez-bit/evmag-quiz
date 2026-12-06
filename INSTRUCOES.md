@@ -5,7 +5,8 @@ Lidas todas as noites pela tarefa agendada que prepara o quiz. O Jorge Montez (d
 ## Peças
 
 - `quiz.js`: motor da página do quiz no evmag.pt (GitHub Pages).
-- `quiz/atual.json`: quiz que o site mostra. `quiz/AAAA-MM-DD.json`: arquivo, um por dia de notícias.
+- `quiz/AAAA-MM-DD.json`: um quiz por dia de notícias. `quiz/indice.json`: `{"datas": [...]}` com todas as datas publicadas, da mais recente para a mais antiga. O site mostra a primeira como quiz do dia e as restantes em acordeão. `quiz/atual.json`: cópia do mais recente (compatibilidade).
+- `cruzadas.js`, `cruzadas/indice.json` e `cruzadas/N.json`: as Cruzadas da semana (não são tratadas por esta tarefa).
 - `pendente/AAAA-MM-DD.json`: quiz preparado, à espera de aprovação.
 - `usadas.json`: URLs de artigos já usados em quizzes publicados (não repetir).
 - Ramo `fontes`: `fontes/AAAA-MM-DD.json` com os artigos publicados em cada dia (hora de Lisboa), recolhidos por uma GitHub Action às 20h05 UTC. Cada artigo tem `titulo`, `url`, `publicado`, `categorias` e `texto` (texto integral).
@@ -59,5 +60,5 @@ Para cada pergunta, voltar ao texto do artigo e confirmar: a resposta está lá 
 1. Gravar em `pendente/D.json`, fazer commit e push para `main`.
 2. Enviar notificação push curta: "Quiz EVMag de [dia]: 5 perguntas prontas. Responde ok para publicar."
 3. Mostrar ao Jorge as 5 perguntas (pergunta, opções com a certa assinalada, artigo), numa mensagem.
-4. Esperar a resposta. Com "ok" (ou equivalente): copiar para `quiz/D.json` e `quiz/atual.json`, acrescentar os URLs a `usadas.json`, apagar `pendente/D.json`, commit e push. Com correções: aplicar, mostrar de novo só o que mudou e publicar quando ele aprovar. Com "não" ou "salta": apagar o pendente e não publicar (o site continua com o quiz anterior).
+4. Esperar a resposta. Com "ok" (ou equivalente): copiar para `quiz/D.json` e `quiz/atual.json`, pôr D no início de `quiz/indice.json` (sem duplicar), acrescentar os URLs a `usadas.json`, apagar `pendente/D.json`, commit e push. Com correções: aplicar, mostrar de novo só o que mudou e publicar quando ele aprovar. Com "não" ou "salta": apagar o pendente e não publicar (o site continua com o quiz anterior).
 5. Nunca publicar sem a aprovação explícita do Jorge nessa sessão.

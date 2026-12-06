@@ -63,6 +63,7 @@ function build(root,ED,atual){
   var sol={},num={},n=0;
   W.forEach(function(w){cellsOf(w).forEach(function(k,i){sol[k]=w.a[i]})});
   for(var r=0;r<L.H;r++)for(var c=0;c<L.W;c++){var st=W.filter(function(w){return w.r===r&&w.c===c});if(st.length){n++;num[K(r,c)]=n;st.forEach(function(w){w.n=n})}}
+  W.sort(function(a,b){return a.n-b.n||(a.d==="A"?-1:1)});
 
   var box=el("div","evc"+(atual?"":" arq"));
   box.innerHTML='<div class="evc-head"><div><div class="evc-kicker">EVMag</div><div class="evc-title"></div><div class="evc-per"></div></div><div class="evc-clock">0:00</div></div>'
