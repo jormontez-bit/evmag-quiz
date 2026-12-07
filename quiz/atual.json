@@ -1,75 +1,50 @@
 {
- "data": "2026-12-06",
- "perguntas": [
-  {
-   "categoria": "Indústria",
-   "pergunta": "Que capacidade anual vai ter a fábrica da BYD em Szeged, na Hungria?",
-   "opcoes": [
-    "50.000 carros",
-    "100.000 carros",
-    "200.000 carros",
-    "300.000 carros"
-   ],
-   "certa": 3,
-   "explicacao": "É o dobro da primeira fase anunciada em 2025 e, segundo a CarNewsChina, faz de Szeged a maior base de produção da BYD fora da China.",
-   "titulo": "BYD reforça investimento na Hungria e aponta Szeged aos 300 mil carros",
-   "url": "https://evmag.pt/byd-na-hungria-szeged-300-mil-carros/"
-  },
-  {
-   "categoria": "Carregamento",
-   "pergunta": "Que meta anunciou a Iberdrola | bp pulse para a sua rede em Portugal até 2027?",
-   "opcoes": [
-    "800 pontos",
-    "1.000 pontos",
-    "1.500 pontos",
-    "3.000 pontos"
-   ],
-   "certa": 2,
-   "explicacao": "A meta é de 1.500 pontos rápidos e ultrarrápidos. O comunicado de Leiria fala já em mais de 600 pontos no país; em julho eram mais de 500.",
-   "titulo": "Iberdrola | bp pulse passa os 70 pontos de carregamento ultrarrápido em Leiria",
-   "url": "https://evmag.pt/carregamento-ultrarrapido-leiria-iberdrola-bp-pulse/"
-  },
-  {
-   "categoria": "Carregamento",
-   "pergunta": "Quanto custa em Portugal o pack Advanced Charge, a opção que dá ao Renault Twingo E-Tech carregamento rápido a 50 kW?",
-   "opcoes": [
-    "500 euros",
-    "1.000 euros",
-    "1.500 euros",
-    "2.500 euros"
-   ],
-   "certa": 0,
-   "explicacao": "De série, o Twingo E-Tech só carrega em corrente alterna, a 6,6 kW. O pack também sobe a carga em AC para 11 kW.",
-   "titulo": "Documentário revela “a vida secreta do Twingo” (c/ vídeo)",
-   "url": "https://evmag.pt/renault-twingo-e-tech-documentario-vida-selvagem/"
-  },
-  {
-   "categoria": "Mercado",
-   "pergunta": "Que quota tiveram as marcas chinesas nas vendas de carros elétricos em Portugal entre janeiro e novembro?",
-   "opcoes": [
-    "11,2%",
-    "19,6%",
-    "28,4%",
-    "36,7%"
-   ],
-   "certa": 1,
-   "explicacao": "São 13.811 dos 70.542 elétricos matriculados, segundo as contas do EVMag sobre os dados da ACAP. Nos mesmos onze meses de 2025, a fatia chinesa foi de 15,0%.",
-   "titulo": "Marcas chinesas já vendem um em cada cinco elétricos em Portugal",
-   "url": "https://evmag.pt/marcas-chinesas-quota-eletricos-portugal/"
-  },
-  {
-   "categoria": "Lançamentos",
-   "pergunta": "Que capacidade tem a bateria LFP do Honda Alpha, o SUV elétrico feito na Índia?",
-   "opcoes": [
-    "38,5 kWh",
-    "44,9 kWh",
-    "51,3 kWh",
-    "64,8 kWh"
-   ],
-   "certa": 2,
-   "explicacao": "A bateria tem estrutura cell-to-pack e dá 502 km homologados pela ARAI, um valor do ciclo indiano que não é comparável com o WLTP.",
-   "titulo": "Honda Alpha: SUV elétrico feito na Índia chega à Europa em 2027",
-   "url": "https://evmag.pt/honda-alpha-suv-eletrico-india-europa/"
-  }
- ]
+  "data": "2026-12-07",
+  "perguntas": [
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Qual destes elétricos teve a melhor nota de proteção em colisão no teste da Euro NCAP a carros pequenos e acessíveis?",
+      "opcoes": ["Hyundai Inster", "BYD Dolphin Surf", "Citroën ë-C3", "Leapmotor T03"],
+      "certa": 1,
+      "explicacao": "O BYD Dolphin Surf teve 83%, com 86% na frente, 84% de lado e 100% atrás. O Nissan Micra, avaliado a partir dos ensaios ao Renault 5 E-TECH, ficou logo atrás com 82%.",
+      "titulo": "Euro NCAP: elétricos baratos vão de 24% a 83% em colisão",
+      "url": "https://evmag.pt/euro-ncap-eletricos-baratos-colisao/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Qual é o carro mais vendido em Portugal nos primeiros onze meses de 2026?",
+      "opcoes": ["Peugeot 2008", "Dacia Sandero", "Renault Clio", "Tesla Model 3"],
+      "certa": 3,
+      "explicacao": "O Model 3 soma 6.793 matrículas, mais 331 do que o Peugeot 2008. A troca na liderança deu-se em novembro, mês em que o elétrico da Tesla somou 674 unidades e o SUV da Peugeot ficou pelas 226.",
+      "titulo": "Tesla Model 3 ultrapassa Peugeot 2008 e lidera vendas até novembro",
+      "url": "https://evmag.pt/tesla-model-3-carro-mais-vendido-portugal-novembro-2026/"
+    },
+    {
+      "categoria": "Legislação",
+      "pergunta": "O que muda para os elétricos na inspeção periódica com o acordo europeu de 2 de dezembro?",
+      "opcoes": ["Ganham uma secção própria para os componentes de alta tensão", "Deixam de precisar de inspeção periódica", "Ficam isentos de inspeção até aos 10 anos", "Só podem ser inspecionados nas oficinas da marca"],
+      "certa": 0,
+      "explicacao": "O acordo provisório entre o Parlamento Europeu e o Conselho da UE cria uma secção de ensaio para a alta tensão e deixa a frequência das inspeções como estava. Depois da adoção formal, os países têm três anos para passar as regras à lei nacional.",
+      "titulo": "Inspeção periódica na UE vai passar a verificar elétricos e ADAS",
+      "url": "https://evmag.pt/inspecao-periodica-eletricos-adas-ue/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Para quanto baixou a margem acima do limite de velocidade no Tesla Assisted Driving, com a atualização validada pela RDW?",
+      "opcoes": ["30%", "20%", "10%", "5%"],
+      "certa": 2,
+      "explicacao": "A margem era de 50%: numa estrada nacional limitada a 90 km/h, o teto desce de 135 km/h para 99 km/h. A França vai votar a favor do sistema na reunião europeia de 15 de dezembro.",
+      "titulo": "Tesla Assisted Driving ganha o sim da França e junta os três grandes da UE",
+      "url": "https://evmag.pt/tesla-assisted-driving-franca-vota-sim/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Que tarifa vai pagar, a partir de 1 de janeiro, um elétrico trocado entre a UE e o Reino Unido que não cumpra as regras de origem?",
+      "opcoes": ["5%", "10%", "20%", "35%"],
+      "certa": 1,
+      "explicacao": "A ACEA conta 82% das exportações de 2027 nessa situação. Bruxelas respondeu a 3 de dezembro com uma proposta que dá margem até ao fim de 2028, mas que ainda não foi adotada.",
+      "titulo": "Regras de origem: Bruxelas propõe margem e construtores temem tarifa de 10%",
+      "url": "https://evmag.pt/regras-de-origem-ue-reino-unido-tarifa-eletricos/"
+    }
+  ]
 }
