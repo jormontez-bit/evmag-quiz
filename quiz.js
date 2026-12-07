@@ -171,7 +171,7 @@
     var w=document.createElement("div");w.className="evmag-jogos-newsletter";w.style.margin="32px 0";
     var f=document.createElement("iframe");f.title="Subscrever a newsletter do EVMag";f.loading="lazy";
     f.src="https://subscribe-forms.beehiiv.com/v3/forms/"+ID+"?referrer="+encodeURIComponent(encodeURIComponent(location.href.split("#")[0]));
-    f.setAttribute("frameborder","0");f.setAttribute("scrolling","no");f.style.cssText="width:100%;height:360px;border:0;display:block";
+    f.setAttribute("frameborder","0");f.setAttribute("scrolling","no");f.style.cssText="width:100%;height:420px;border:0;display:block";
     w.append(f);depois.after(w);
   }
 
