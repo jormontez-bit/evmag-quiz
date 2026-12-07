@@ -210,12 +210,15 @@ function arquivo(root,eds){
   root.after(acc);
 }
 function formulario(depois){
-    // Formulário de subscrição da newsletter (beehiiv), no fim da página do jogo. Não duplica se a página já o tiver.
+    // Formulário de subscrição da newsletter (beehiiv) no fim da página do jogo, em iframe direto:
+    // o loader do beehiiv já corre na página (barra lateral) e não lê scripts acrescentados depois.
     var ID="5684404f-e809-41a2-9fdc-4e76f05e24fd";
-    if(document.querySelector('script[data-beehiiv-form="'+ID+'"]'))return;
+    if(document.querySelector('iframe[src*="'+ID+'"],script[data-beehiiv-form="'+ID+'"]'))return;
     var w=document.createElement("div");w.className="evmag-jogos-newsletter";w.style.margin="32px 0";
-    var s=document.createElement("script");s.async=true;s.src="https://subscribe-forms.beehiiv.com/v3/loader.js";s.setAttribute("data-beehiiv-form",ID);
-    w.append(s);depois.after(w);
+    var f=document.createElement("iframe");f.title="Subscrever a newsletter do EVMag";f.loading="lazy";
+    f.src="https://subscribe-forms.beehiiv.com/v3/forms/"+ID+"?referrer="+encodeURIComponent(encodeURIComponent(location.href.split("#")[0]));
+    f.setAttribute("frameborder","0");f.setAttribute("scrolling","no");f.style.cssText="width:100%;height:360px;border:0;display:block";
+    w.append(f);depois.after(w);
   }
 function init(){
   var root=document.getElementById("evmag-cruzadas");if(!root||root.dataset.pronto)return;root.dataset.pronto="1";
