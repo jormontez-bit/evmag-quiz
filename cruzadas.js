@@ -209,6 +209,14 @@ function arquivo(root,eds){
   mais.addEventListener("click",function(){junta(16)});
   root.after(acc);
 }
+function formulario(depois){
+    // Formulário de subscrição da newsletter (beehiiv), no fim da página do jogo. Não duplica se a página já o tiver.
+    var ID="5684404f-e809-41a2-9fdc-4e76f05e24fd";
+    if(document.querySelector('script[data-beehiiv-form="'+ID+'"]'))return;
+    var w=document.createElement("div");w.className="evmag-jogos-newsletter";w.style.margin="32px 0";
+    var s=document.createElement("script");s.async=true;s.src="https://subscribe-forms.beehiiv.com/v3/loader.js";s.setAttribute("data-beehiiv-form",ID);
+    w.append(s);depois.after(w);
+  }
 function init(){
   var root=document.getElementById("evmag-cruzadas");if(!root||root.dataset.pronto)return;root.dataset.pronto="1";
   if(!document.getElementById("evc-css")){var st=document.createElement("style");st.id="evc-css";st.textContent=CSS;document.head.append(st)}
@@ -216,7 +224,7 @@ function init(){
   root.textContent="A carregar as cruzadas…";
   obter("cruzadas/indice.json").then(function(ind){
     var eds=ind.edicoes.filter(function(e){return !e.publicar||Date.parse(e.publicar)<=Date.now()});if(!eds.length)throw 0;
-    return obter("cruzadas/"+eds[0].n+".json").then(function(ED){root.textContent="";build(root,ED,true);arquivo(root,eds.slice(1))});
+    return obter("cruzadas/"+eds[0].n+".json").then(function(ED){root.textContent="";build(root,ED,true);arquivo(root,eds.slice(1));var ult=root.nextElementSibling&&root.nextElementSibling.classList.contains("evc-acc")?root.nextElementSibling:root;formulario(ult)});
   }).catch(function(){root.textContent="Não foi possível carregar as cruzadas. Tenta outra vez daqui a pouco."});
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();

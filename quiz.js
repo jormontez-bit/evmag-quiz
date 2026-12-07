@@ -163,6 +163,15 @@
     if (idx >= n) fim(false); else pergunta();
   }
 
+  function formulario(depois){
+    // Formulário de subscrição da newsletter (beehiiv), no fim da página do jogo. Não duplica se a página já o tiver.
+    var ID="5684404f-e809-41a2-9fdc-4e76f05e24fd";
+    if(document.querySelector('script[data-beehiiv-form="'+ID+'"]'))return;
+    var w=document.createElement("div");w.className="evmag-jogos-newsletter";w.style.margin="32px 0";
+    var s=document.createElement("script");s.async=true;s.src="https://subscribe-forms.beehiiv.com/v3/loader.js";s.setAttribute("data-beehiiv-form",ID);
+    w.append(s);depois.after(w);
+  }
+
   function obter(caminho) {
     return fetch(BASE + caminho + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); });
   }
@@ -203,7 +212,7 @@
         // Só entram os quizzes cuja hora de publicação já passou (aprovados à noite, visíveis às 7h00)
         var datas = ind.quizzes ? ind.quizzes.filter(function (x) { return !x.publicar || Date.parse(x.publicar) <= Date.now(); }).map(function (x) { return x.data; }) : ind.datas;
         if (!datas.length) throw 0;
-        return obter("quiz/" + datas[0] + ".json").then(function (q) { montar(root, q, true); arquivo(root, datas.slice(1)); });
+        return obter("quiz/" + datas[0] + ".json").then(function (q) { montar(root, q, true); arquivo(root, datas.slice(1)); var ult = root.nextElementSibling && root.nextElementSibling.classList.contains("evq-acc") ? root.nextElementSibling : root; formulario(ult); });
       })
       .catch(function () { root.textContent = "Não foi possível carregar o quiz. Tenta outra vez daqui a pouco."; });
   }
