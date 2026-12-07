@@ -52,4 +52,23 @@ for (const [dia, artigos] of Object.entries(porDia)) {
   artigos.sort((a, b) => a.publicado.localeCompare(b.publicado));
   writeFileSync(`fontes/${dia}.json`, JSON.stringify({ dia, recolhido: new Date().toISOString(), artigos }, null, 1) + "\n");
 }
+// Ensaios (todos os mais recentes, sem limite de data): primeira reserva do quiz
+// quando o dia tem menos de 5 artigos elegíveis. Grava fontes/ensaios.json.
+const todasCats = await json(`${SITE}/categories?per_page=100&_fields=id,name,slug`);
+const catEnsaio = todasCats.filter((c) => /^(ensaio|review|test-?drive)/i.test(c.slug) || /^(ensaio|review|test drive)/i.test(texto(c.name)));
+if (catEnsaio.length) {
+  const ens = await json(`${SITE}/posts?categories=${catEnsaio.map((c) => c.id).join(",")}&per_page=60&orderby=date&order=desc&_fields=id,date_gmt,link,title,content,categories`);
+  const nomes = Object.fromEntries(todasCats.map((c) => [c.id, texto(c.name)]));
+  const ensaios = ens.map((p) => ({
+    titulo: texto(p.title.rendered),
+    url: p.link,
+    publicado: p.date_gmt + "Z",
+    categorias: p.categories.map((c) => nomes[c]).filter(Boolean),
+    texto: texto(p.content.rendered),
+  }));
+  writeFileSync("fontes/ensaios.json", JSON.stringify({ recolhido: new Date().toISOString(), categorias: catEnsaio.map((c) => texto(c.name)), artigos: ensaios }, null, 1) + "\n");
+  console.log(`ensaios: ${ensaios.length} (${catEnsaio.map((c) => c.slug).join(", ")})`);
+} else {
+  console.log("ensaios: categoria não encontrada");
+}
 console.log(Object.entries(porDia).map(([d, a]) => `${d}: ${a.length}`).join("\n"));
