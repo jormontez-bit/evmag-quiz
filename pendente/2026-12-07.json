@@ -1,0 +1,50 @@
+{
+  "data": "2026-12-07",
+  "perguntas": [
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Qual destes elétricos teve a melhor nota de proteção em colisão no teste da Euro NCAP a carros pequenos e acessíveis?",
+      "opcoes": ["Hyundai Inster", "BYD Dolphin Surf", "Citroën ë-C3", "Leapmotor T03"],
+      "certa": 1,
+      "explicacao": "O BYD Dolphin Surf teve 83%, com 86% na frente, 84% de lado e 100% atrás. O Nissan Micra, avaliado a partir dos ensaios ao Renault 5 E-TECH, ficou logo atrás com 82%.",
+      "titulo": "Euro NCAP: elétricos baratos vão de 24% a 83% em colisão",
+      "url": "https://evmag.pt/euro-ncap-eletricos-baratos-colisao/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Qual é o carro mais vendido em Portugal nos primeiros onze meses de 2026?",
+      "opcoes": ["Peugeot 2008", "Dacia Sandero", "Renault Clio", "Tesla Model 3"],
+      "certa": 3,
+      "explicacao": "O Model 3 soma 6.793 matrículas, mais 331 do que o Peugeot 2008. A troca na liderança deu-se em novembro, mês em que o elétrico da Tesla somou 674 unidades e o SUV da Peugeot ficou pelas 226.",
+      "titulo": "Tesla Model 3 ultrapassa Peugeot 2008 e lidera vendas até novembro",
+      "url": "https://evmag.pt/tesla-model-3-carro-mais-vendido-portugal-novembro-2026/"
+    },
+    {
+      "categoria": "Legislação",
+      "pergunta": "O que muda para os elétricos na inspeção periódica com o acordo europeu de 2 de dezembro?",
+      "opcoes": ["Ganham uma secção própria para os componentes de alta tensão", "Deixam de precisar de inspeção periódica", "Ficam isentos de inspeção até aos 10 anos", "Só podem ser inspecionados nas oficinas da marca"],
+      "certa": 0,
+      "explicacao": "O acordo provisório entre o Parlamento Europeu e o Conselho da UE cria uma secção de ensaio para a alta tensão e deixa a frequência das inspeções como estava. Depois da adoção formal, os países têm três anos para passar as regras à lei nacional.",
+      "titulo": "Inspeção periódica na UE vai passar a verificar elétricos e ADAS",
+      "url": "https://evmag.pt/inspecao-periodica-eletricos-adas-ue/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Para quanto baixou a margem acima do limite de velocidade no Tesla Assisted Driving, com a atualização validada pela RDW?",
+      "opcoes": ["30%", "20%", "10%", "5%"],
+      "certa": 2,
+      "explicacao": "A margem era de 50%: numa estrada nacional limitada a 90 km/h, o teto desce de 135 km/h para 99 km/h. A França vai votar a favor do sistema na reunião europeia de 15 de dezembro.",
+      "titulo": "Tesla Assisted Driving ganha o sim da França e junta os três grandes da UE",
+      "url": "https://evmag.pt/tesla-assisted-driving-franca-vota-sim/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Que tarifa vai pagar, a partir de 1 de janeiro, um elétrico trocado entre a UE e o Reino Unido que não cumpra as regras de origem?",
+      "opcoes": ["5%", "10%", "20%", "35%"],
+      "certa": 1,
+      "explicacao": "A ACEA conta 82% das exportações de 2027 nessa situação. Bruxelas respondeu a 3 de dezembro com uma proposta que dá margem até ao fim de 2028, mas que ainda não foi adotada.",
+      "titulo": "Regras de origem: Bruxelas propõe margem e construtores temem tarifa de 10%",
+      "url": "https://evmag.pt/regras-de-origem-ue-reino-unido-tarifa-eletricos/"
+    }
+  ]
+}
