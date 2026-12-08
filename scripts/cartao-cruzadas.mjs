@@ -48,7 +48,7 @@ html,body{margin:0}svg{display:block}</style></head><body>
 <rect x="60" y="${TOPO - 20}" width="960" height="${AREA_H + 40}" rx="28" fill="#FFFFFF" opacity=".55"/>
 ${grelha}
 <rect x="60" y="1150" width="960" height="140" rx="28" fill="#FFFFFF"/>
-<text x="540" y="1212" text-anchor="middle" font-family="Mont" font-weight="800" font-size="34" fill="#1F3E73">${W.length} palavras${todas ? " das notícias da semana" : ": a semana elétrica e não só"}</text>
+<text x="540" y="1212" text-anchor="middle" font-family="Mont" font-weight="800" font-size="34" fill="#1F3E73">${W.length} palavras${todas ? " das notícias da semana" : " sobre mobilidade elétrica"}</text>
 <text x="540" y="1260" text-anchor="middle" font-family="Mont" font-weight="800" font-size="30" fill="#037A4B">evmag.pt/jogos/cruzadas</text>
 </svg></body></html>`;
 mkdirSync("imagens", { recursive: true });

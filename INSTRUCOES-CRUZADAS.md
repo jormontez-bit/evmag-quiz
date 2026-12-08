@@ -3,7 +3,7 @@
 Lidas pela tarefa agendada que prepara as Palavras Cruzadas à sexta-feira à noite. O Jorge Montez (diretor do EVMag) aprova antes de publicar. A edição aparece no site e nas redes no sábado às 7h00 (Lisboa).
 
 ## Ficheiros
-- `cruzadas/N.json`: `{"edicao": N, "periodo": "7 a 11 de dezembro de 2026", "palavras": [{"palavra": "Colónia", "pista": "…", "url": "https://evmag.pt/…/"}, {"palavra": "Ampere", "pista": "…"}]}`. As palavras de cultura geral não levam `url`: o jogo não lhes mostra link para notícia.
+- `cruzadas/N.json`: `{"edicao": N, "periodo": "7 a 11 de dezembro de 2026", "palavras": [{"palavra": "Colónia", "pista": "…", "url": "https://evmag.pt/…/"}, {"palavra": "Ampere", "pista": "…"}]}`. As palavras de conhecimento geral não levam `url`: o jogo não lhes mostra link para notícia.
 - `cruzadas/indice.json`: lista `edicoes`, da mais recente para a mais antiga, com `{"n": N, "periodo": "…", "publicar": "AAAA-MM-DDT07:00:00Z"}`. `publicar` é sábado às 7h00 de Lisboa em UTC (`…T07:00:00Z` no inverno, `…T06:00:00Z` no verão). O site só mostra a edição a partir dessa hora.
 - `pendente/cruzadas-N.json`: edição à espera de aprovação.
 - `imagens/cruzadas-N.png`: cartão para as redes, gerado por `scripts/cartao-cruzadas.mjs` (mesma grelha do site).
@@ -11,14 +11,15 @@ Lidas pela tarefa agendada que prepara as Palavras Cruzadas à sexta-feira à no
 
 ## Preparar (sexta-feira à noite)
 1. Disparar a Action `fontes.yml` (workflow_dispatch) e esperar que termine (até 5 minutos), para ter os artigos de sexta. Ler `fontes/AAAA-MM-DD.json` de segunda a sexta dessa semana (ramo `fontes`).
-2. Escolher 18 a 20 palavras (decisão do Jorge, 8/12/2026: mais entradas, e nem todas ligadas a artigos do EVMag, para não frustrar quem joga):
+2. Escolher 18 a 20 palavras, todas relacionadas com mobilidade elétrica (decisões do Jorge, 8/12/2026: mais entradas, todas do tema, e nem todas ligadas a artigos do EVMag, para não frustrar quem joga):
    - 10 a 12 palavras das notícias da semana, cada uma de uma notícia diferente, com `url`. Excluir artigos de opinião. Diversidade: mercado, carregamento, tecnologia, indústria, lançamentos, Fórmula E.
-   - 7 a 9 palavras de cultura geral, sem `url` e sem ligação a nenhum artigo: de preferência do mundo do automóvel, da energia, da ciência ou da geografia (ex.: AMPERE, TRAVAGEM, LÍTIO, ROTUNDA), com pistas de dificuldade fácil ou média. Não repetir palavras de edições anteriores.
+   - 7 a 9 palavras de conhecimento geral sobre mobilidade elétrica, sem `url` e sem ligação a nenhum artigo: tecnologia, baterias e materiais, carregamento, eletricidade, condução, história do carro elétrico (ex.: AMPERE, LÍTIO, TOMADA, AUTONOMIA, CÁTODO, INVERSOR, VOLTA, em homenagem a Alessandro Volta). Preferir palavras portuguesas a estrangeirismos. Pistas de dificuldade fácil ou média.
+   - Nada fora do tema, nas duas listas: cidades, países ou palavras comuns só entram se a pista as ligar à mobilidade elétrica. Não repetir palavras de edições anteriores.
 3. Palavras simples de uma só palavra, de 3 a 10 letras; acentos permitidos (o jogo escreve sem acentos). Evitar palavras que sejam só uma sigla. Misturar comprimentos: palavras curtas (3 a 5 letras) ajudam a cruzar e abrem a grelha.
-4. Gravar `pendente/cruzadas-N.json` e correr `npm i --no-save @fontsource/montserrat@5 && node scripts/cartao-cruzadas.mjs N` (com o ficheiro copiado temporariamente para `cruzadas/N.json`). Todas as palavras têm de caber na grelha: se o script disser que ficaram de fora, trocar ou retirar palavras e repetir. A grelha não pode passar de 16 casas de lado (no telemóvel, as casas ficariam pequenas demais para tocar): se o script avisar, tirar uma palavra de cultura geral, de preferência das mais compridas, e repetir. Não gravar `cruzadas/N.json` nem o índice antes da aprovação.
+4. Gravar `pendente/cruzadas-N.json` e correr `npm i --no-save @fontsource/montserrat@5 && node scripts/cartao-cruzadas.mjs N` (com o ficheiro copiado temporariamente para `cruzadas/N.json`). Todas as palavras têm de caber na grelha: se o script disser que ficaram de fora, trocar ou retirar palavras e repetir. A grelha não pode passar de 16 casas de lado (no telemóvel, as casas ficariam pequenas demais para tocar): se o script avisar, tirar uma palavra de conhecimento geral, de preferência das mais compridas, e repetir. Não gravar `cruzadas/N.json` nem o índice antes da aprovação.
 
 ## Pistas
-- Palavras de cultura geral: pista que se resolve sem ter lido nada do EVMag (definição, contexto, sinónimo). Sem referências a notícias. Rigor factual, como em tudo o resto.
+- Palavras de conhecimento geral: pista sobre mobilidade elétrica que se resolve sem ter lido nada do EVMag (definição, contexto, história). Sem referências a notícias. Rigor factual, como em tudo o resto.
 - Palavras das notícias: sempre que possível, a pista junta uma parte de cultura geral e outra da notícia («Cidade alemã da catedral, onde a Ford…»), para quem não leu também lá chegar. Algumas podem premiar só quem leu.
 - No total, pelo menos três quartos das pistas resolvem-se sem ter lido o EVMag.
 - A parte da notícia na pista tem de estar escrita no artigo. Nada de estimativas nem de factos de memória.
@@ -34,7 +35,7 @@ Link: `https://evmag.pt/jogos/cruzadas/?utm_source=REDE&utm_medium=social&utm_ca
 - Os três textos diferentes entre si. Verificar o link.
 
 ## Aprovação
-1. Mostrar ao Jorge: lista das palavras com as pistas e a notícia de cada uma (as de cultura geral à parte, assinaladas como tal), o tamanho da grelha, o cartão (enviar a imagem) e os três posts. Notificação push curta: "Palavras Cruzadas, edição N: prontas para aprovar. Saem sábado às 7h."
+1. Mostrar ao Jorge: lista das palavras com as pistas e a notícia de cada uma (as de conhecimento geral à parte, assinaladas como tal), o tamanho da grelha, o cartão (enviar a imagem) e os três posts. Notificação push curta: "Palavras Cruzadas, edição N: prontas para aprovar. Saem sábado às 7h."
 2. Esperar a resposta. Com "ok" (ou equivalente):
    - Gravar `cruzadas/N.json`, pôr a edição no início de `cruzadas/indice.json` com `publicar`, gravar `imagens/cruzadas-N.png`, apagar o pendente, commit e push. Esperar o GitHub Pages (até 2 minutos) e confirmar que `https://jormontez-bit.github.io/evmag-quiz/imagens/cruzadas-N.png` responde.
    - Facebook: Windsor.ai, conector `facebook_organic`, conta 240017209199000 (EVMag), ação `create_photo_post` com `image_url` do cartão, `caption` = post do Facebook e `scheduled_publish_time` = sábado 7h00 de Lisboa em UTC. Confirmar com `list_scheduled_posts`.

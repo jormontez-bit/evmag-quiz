@@ -81,7 +81,7 @@ function build(root,ED,atual){
    +'<div class="evc-clues"><h3>Horizontais</h3><ol data-l="A"></ol><h3>Verticais</h3><ol data-l="D"></ol></div></div>';
   var q=function(s){return box.querySelector(s)};
   var todas=items.every(function(x){return x.u});
-  q(".evc-note").textContent=(todas?"Todas as respostas saíram no EVMag nesta semana.":"Parte das respostas saiu no EVMag nesta semana; as outras são de cultura geral.")+" Escreve sem acentos. Toca duas vezes numa casa para mudar entre horizontal e vertical.";
+  q(".evc-note").textContent=(todas?"Todas as respostas saíram no EVMag nesta semana.":"Parte das respostas saiu no EVMag nesta semana; as outras são de conhecimento geral sobre mobilidade elétrica.")+" Escreve sem acentos. Toca duas vezes numa casa para mudar entre horizontal e vertical.";
   q(".evc-kicker").textContent="Palavras Cruzadas";q(".evc-title").textContent=atual?"Edição "+ed:"Palavras Cruzadas "+ed;q(".evc-per").textContent=per;
   root.append(box);
   if(W.length<items.length&&document.body.classList.contains("logged-in")){
