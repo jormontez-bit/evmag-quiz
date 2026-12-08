@@ -15,7 +15,8 @@ const motor = readFileSync("cruzadas.js", "utf8");
 const nucleo = motor.slice(motor.indexOf("function rng"), motor.indexOf("function el("));
 const { layout, norm } = new Function(nucleo + "\nreturn { layout, norm };")();
 
-const items = ED.palavras.map((x) => ({ a: norm(x.palavra), p: x.palavra })).filter((x) => x.a.length > 1);
+const items = ED.palavras.map((x) => ({ a: norm(x.palavra), p: x.palavra, u: x.url })).filter((x) => x.a.length > 1);
+const todas = items.every((x) => x.u);
 const L = layout(items, (N || 1) * 7919 + items.length);
 const W = L.pl.map((p) => ({ a: p.o.a, r: p.r, c: p.c, d: p.d }));
 const casas = new Set(), num = {};
@@ -47,11 +48,13 @@ html,body{margin:0}svg{display:block}</style></head><body>
 <rect x="60" y="${TOPO - 20}" width="960" height="${AREA_H + 40}" rx="28" fill="#FFFFFF" opacity=".55"/>
 ${grelha}
 <rect x="60" y="1150" width="960" height="140" rx="28" fill="#FFFFFF"/>
-<text x="540" y="1212" text-anchor="middle" font-family="Mont" font-weight="800" font-size="34" fill="#1F3E73">${W.length} palavras das notícias da semana</text>
+<text x="540" y="1212" text-anchor="middle" font-family="Mont" font-weight="800" font-size="34" fill="#1F3E73">${W.length} palavras${todas ? " das notícias da semana" : ": a semana elétrica e não só"}</text>
 <text x="540" y="1260" text-anchor="middle" font-family="Mont" font-weight="800" font-size="30" fill="#037A4B">evmag.pt/jogos/cruzadas</text>
 </svg></body></html>`;
 mkdirSync("imagens", { recursive: true });
 writeFileSync("/tmp/cartao-cruzadas.html", html);
 execFileSync("google-chrome", ["--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
   "--window-size=1080,1350", `--screenshot=${resolve(`imagens/cruzadas-${N}.png`)}`, "file:///tmp/cartao-cruzadas.html"], { stdio: "ignore" });
-console.log(`imagens/cruzadas-${N}.png: ${W.length} de ${items.length} palavras, grelha ${L.H} x ${L.W}`);
+console.log(`imagens/cruzadas-${N}.png: ${W.length} de ${items.length} palavras (${items.filter((x) => x.u).length} com notícia), grelha ${L.H} x ${L.W}`);
+if (W.length < items.length) console.log("Ficaram de fora: " + items.filter((x) => !W.some((w) => w.a === x.a)).map((x) => x.p).join(", "));
+if (Math.max(L.H, L.W) > 16) console.log("Grelha com mais de 16 casas de lado: tira uma palavra sem notícia (de preferência das mais compridas) e repete.");
