@@ -1,0 +1,31 @@
+name: Exportar artigos do evmag.pt (etiquetas temáticas)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: exportar-artigos
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Exportar
+        run: |
+          mkdir -p /tmp/saida && cd /tmp/saida
+          node "$GITHUB_WORKSPACE/scripts/exportar-artigos.mjs"
+      - name: Gravar no ramo artigos
+        run: |
+          git config user.name "evmag-quiz"
+          git config user.email "evmag-quiz@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin artigos >/dev/null; then
+            git fetch -q --depth 1 origin artigos && git checkout -q artigos
+          else
+            git checkout -q --orphan artigos && git rm -rq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          fi
+          mkdir -p artigos && cp /tmp/saida/artigos/*.json artigos/
+          git add artigos
+          git diff --cached --quiet || git commit -q -m "Exportação de artigos $(date -u +%F)"
+          git push -q origin artigos
