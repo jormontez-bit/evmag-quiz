@@ -60,12 +60,12 @@ Há quiz todos os dias, incluindo fins de semana e feriados (decisão do Jorge, 
 
 Para cada pergunta, voltar ao texto do artigo e confirmar: a resposta está lá escrita; nenhum distrator é verdadeiro; a explicação não acrescenta nada que não esteja no artigo; ortografia e regras acima. Validar o JSON.
 
-## Aprovação
+## Publicação (automática desde 9/12/2026)
 
-1. Gravar em `pendente/D.json`, fazer commit e push para `main`.
-2. Enviar notificação push curta: "Quiz EVMag de [dia]: 5 perguntas prontas. Responde ok para publicar."
-3. Mostrar ao Jorge as 5 perguntas (pergunta, opções com a certa assinalada, artigo), numa mensagem.
-4. Esperar a resposta. Com "ok" (ou equivalente): copiar para `quiz/D.json` e `quiz/atual.json`, pôr `{"data": D, "publicar": 7h00 de Lisboa do dia seguinte a D}` no início de `quiz/indice.json` (sem duplicar; se a aprovação chegar depois dessa hora, o quiz aparece logo), acrescentar os URLs a `usadas.json`, apagar `pendente/D.json`, commit e push. Com correções: aplicar, mostrar de novo só o que mudou e publicar quando ele aprovar. Com "não" ou "salta": apagar o pendente e não publicar (o site continua com o quiz anterior).
-5. Nunca publicar sem a aprovação explícita do Jorge nessa sessão.
-7. Reforço (decisão do Jorge, 9/12/2026): a tarefa agendada "Quiz EVMag: verificação das 7h" corre às 7h05 (Lisboa). Se houver pendente, ou se faltar o quiz do dia anterior, envia nova notificação e pede o "ok"; com aprovação, publica logo (hora de publicação = hora atual). Se não houver pendente, prepara o quiz em falta. A aprovação continua obrigatória.
-6. Quiz de exemplo (decisão do Jorge, 6/12/2026): na primeira publicação aprovada, retirar de `quiz/indice.json` a entrada com `"exemplo": true` e apagar o ficheiro respetivo (`quiz/2026-12-05.json`) no mesmo commit. Os artigos desse exemplo não contam como usados.
+Decisão do Jorge (9/12/2026): o quiz publica-se sem aprovação. A responsabilidade pela qualidade é de quem o prepara, por isso a verificação acima é obrigatória e feita com código: para cada pergunta, encontrar no texto do artigo a frase com a resposta certa e confirmar que nenhum distrator é verdadeiro. Uma pergunta cuja resposta não esteja escrita no artigo nunca é publicada: substitui-se.
+
+1. Gravar `quiz/D.json` e `quiz/atual.json`, pôr `{"data": D, "publicar": 7h00 de Lisboa do dia seguinte a D}` no início de `quiz/indice.json` (sem duplicar), acrescentar os URLs a `usadas.json`, commit e push para `main`, e confirmar o push com `git ls-remote`.
+2. Deixar uma mensagem curta com as 5 perguntas (certa assinalada, artigo) e a hora de entrada no site. Não pedir aprovação nem esperar resposta.
+3. Se o Jorge pedir correções ou que o quiz seja retirado, aplicar e voltar a publicar.
+4. Verificação das 7h05 (tarefa "Quiz EVMag: verificação das 7h"): se faltar o quiz do dia anterior, ou houver um ficheiro antigo em `pendente/`, prepara-o ou volta a verificá-lo e publica-o logo (hora de publicação = hora atual). Se estiver tudo publicado, não faz nada.
+5. A pasta `pendente/` deixou de ser usada no fluxo normal.
