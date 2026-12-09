@@ -1,0 +1,882 @@
+{
+ "etiquetas": [
+  {
+   "id": 316,
+   "count": 1,
+   "name": "Abarth",
+   "slug": "abarth"
+  },
+  {
+   "id": 328,
+   "count": 0,
+   "name": "Áfr",
+   "slug": "afr"
+  },
+  {
+   "id": 329,
+   "count": 1,
+   "name": "África",
+   "slug": "africa"
+  },
+  {
+   "id": 259,
+   "count": 8,
+   "name": "Aion",
+   "slug": "aion"
+  },
+  {
+   "id": 181,
+   "count": 3,
+   "name": "Alfa Romeo",
+   "slug": "alfa-romeo"
+  },
+  {
+   "id": 326,
+   "count": 0,
+   "name": "Alfa Romeu",
+   "slug": "alfa-romeu"
+  },
+  {
+   "id": 177,
+   "count": 5,
+   "name": "Alpine",
+   "slug": "alpine"
+  },
+  {
+   "id": 146,
+   "count": 1,
+   "name": "Apple",
+   "slug": "apple"
+  },
+  {
+   "id": 241,
+   "count": 1,
+   "name": "Ariel",
+   "slug": "ariel"
+  },
+  {
+   "id": 287,
+   "count": 2,
+   "name": "Ásia",
+   "slug": "asia"
+  },
+  {
+   "id": 172,
+   "count": 5,
+   "name": "Audi",
+   "slug": "audi"
+  },
+  {
+   "id": 291,
+   "count": 2,
+   "name": "autocarro",
+   "slug": "autocarro"
+  },
+  {
+   "id": 246,
+   "count": 1,
+   "name": "aventura",
+   "slug": "aventura"
+  },
+  {
+   "id": 281,
+   "count": 2,
+   "name": "aviação",
+   "slug": "aviacao"
+  },
+  {
+   "id": 258,
+   "count": 3,
+   "name": "barcos",
+   "slug": "barcos"
+  },
+  {
+   "id": 303,
+   "count": 1,
+   "name": "BEN",
+   "slug": "ben"
+  },
+  {
+   "id": 277,
+   "count": 2,
+   "name": "Bentley",
+   "slug": "bentley"
+  },
+  {
+   "id": 330,
+   "count": 1,
+   "name": "bicicleta",
+   "slug": "bicicleta"
+  },
+  {
+   "id": 147,
+   "count": 35,
+   "name": "BMW",
+   "slug": "bmw"
+  },
+  {
+   "id": 288,
+   "count": 1,
+   "name": "Buick",
+   "slug": "buick"
+  },
+  {
+   "id": 162,
+   "count": 78,
+   "name": "BYD",
+   "slug": "byd"
+  },
+  {
+   "id": 292,
+   "count": 1,
+   "name": "CaetanoBus",
+   "slug": "caetanobus"
+  },
+  {
+   "id": 135,
+   "count": 111,
+   "name": "carregamento",
+   "slug": "carregamento"
+  },
+  {
+   "id": 301,
+   "count": 3,
+   "name": "CATL",
+   "slug": "catl"
+  },
+  {
+   "id": 271,
+   "count": 3,
+   "name": "Changan",
+   "slug": "changan"
+  },
+  {
+   "id": 295,
+   "count": 1,
+   "name": "Chery",
+   "slug": "chery"
+  },
+  {
+   "id": 223,
+   "count": 19,
+   "name": "China",
+   "slug": "china"
+  },
+  {
+   "id": 137,
+   "count": 16,
+   "name": "Citroën",
+   "slug": "citroen"
+  },
+  {
+   "id": 276,
+   "count": 3,
+   "name": "condução autónoma",
+   "slug": "conducao-autonoma"
+  },
+  {
+   "id": 283,
+   "count": 5,
+   "name": "Cupra",
+   "slug": "cupra"
+  },
+  {
+   "id": 161,
+   "count": 9,
+   "name": "Dacia",
+   "slug": "dacia"
+  },
+  {
+   "id": 180,
+   "count": 5,
+   "name": "Denza",
+   "slug": "denza"
+  },
+  {
+   "id": 285,
+   "count": 1,
+   "name": "descarbonização",
+   "slug": "descarbonizacao"
+  },
+  {
+   "id": 249,
+   "count": 8,
+   "name": "Dongfeng",
+   "slug": "dongfeng"
+  },
+  {
+   "id": 250,
+   "count": 6,
+   "name": "DS Automobiles",
+   "slug": "ds"
+  },
+  {
+   "id": 159,
+   "count": 107,
+   "name": "estudo",
+   "slug": "estudo"
+  },
+  {
+   "id": 275,
+   "count": 1,
+   "name": "EUA",
+   "slug": "eua"
+  },
+  {
+   "id": 254,
+   "count": 47,
+   "name": "Europa",
+   "slug": "europa"
+  },
+  {
+   "id": 224,
+   "count": 15,
+   "name": "Exposição",
+   "slug": "exposicao"
+  },
+  {
+   "id": 261,
+   "count": 3,
+   "name": "Farizon",
+   "slug": "farizon"
+  },
+  {
+   "id": 336,
+   "count": 1,
+   "name": "Félix da Costa",
+   "slug": "felix-da-costa"
+  },
+  {
+   "id": 231,
+   "count": 12,
+   "name": "Ferrari",
+   "slug": "ferrari"
+  },
+  {
+   "id": 236,
+   "count": 8,
+   "name": "Fiat",
+   "slug": "fiat"
+  },
+  {
+   "id": 270,
+   "count": 3,
+   "name": "Firefly",
+   "slug": "firefly"
+  },
+  {
+   "id": 178,
+   "count": 1,
+   "name": "Flexis",
+   "slug": "flexis"
+  },
+  {
+   "id": 174,
+   "count": 18,
+   "name": "Ford",
+   "slug": "ford"
+  },
+  {
+   "id": 237,
+   "count": 3,
+   "name": "Forthing",
+   "slug": "forthing"
+  },
+  {
+   "id": 222,
+   "count": 1,
+   "name": "Foton",
+   "slug": "foton"
+  },
+  {
+   "id": 253,
+   "count": 0,
+   "name": "França",
+   "slug": "franca"
+  },
+  {
+   "id": 242,
+   "count": 1,
+   "name": "frunk",
+   "slug": "frunk"
+  },
+  {
+   "id": 232,
+   "count": 5,
+   "name": "Fundo Ambiental",
+   "slug": "fundo-ambiental"
+  },
+  {
+   "id": 274,
+   "count": 0,
+   "name": "Fw",
+   "slug": "fw"
+  },
+  {
+   "id": 239,
+   "count": 2,
+   "name": "Galp",
+   "slug": "galp"
+  },
+  {
+   "id": 322,
+   "count": 7,
+   "name": "Geely",
+   "slug": "geely"
+  },
+  {
+   "id": 335,
+   "count": 4,
+   "name": "Gen4",
+   "slug": "gen4"
+  },
+  {
+   "id": 262,
+   "count": 0,
+   "name": "governo",
+   "slug": "governo"
+  },
+  {
+   "id": 323,
+   "count": 1,
+   "name": "guia",
+   "slug": "guia"
+  },
+  {
+   "id": 168,
+   "count": 4,
+   "name": "Honda",
+   "slug": "honda"
+  },
+  {
+   "id": 164,
+   "count": 25,
+   "name": "Hyundai",
+   "slug": "hyundai"
+  },
+  {
+   "id": 319,
+   "count": 4,
+   "name": "IEA",
+   "slug": "iea"
+  },
+  {
+   "id": 228,
+   "count": 1,
+   "name": "IM Motors",
+   "slug": "im-motors"
+  },
+  {
+   "id": 245,
+   "count": 23,
+   "name": "Incentivo",
+   "slug": "incentivo"
+  },
+  {
+   "id": 273,
+   "count": 3,
+   "name": "indústria",
+   "slug": "industria"
+  },
+  {
+   "id": 302,
+   "count": 1,
+   "name": "Inteligência Artiifical",
+   "slug": "inteligencia-artiifical"
+  },
+  {
+   "id": 286,
+   "count": 1,
+   "name": "Isuzu",
+   "slug": "isuzu"
+  },
+  {
+   "id": 337,
+   "count": 1,
+   "name": "Iveco",
+   "slug": "iveco"
+  },
+  {
+   "id": 294,
+   "count": 2,
+   "name": "Jaecoo",
+   "slug": "jaecoo"
+  },
+  {
+   "id": 244,
+   "count": 4,
+   "name": "Jaguar",
+   "slug": "jaguar"
+  },
+  {
+   "id": 235,
+   "count": 3,
+   "name": "Jeep",
+   "slug": "jeep"
+  },
+  {
+   "id": 243,
+   "count": 3,
+   "name": "KGM",
+   "slug": "kgm"
+  },
+  {
+   "id": 169,
+   "count": 28,
+   "name": "Kia",
+   "slug": "kia"
+  },
+  {
+   "id": 234,
+   "count": 1,
+   "name": "Lancia",
+   "slug": "lancia"
+  },
+  {
+   "id": 284,
+   "count": 2,
+   "name": "Land Rover",
+   "slug": "land-rover"
+  },
+  {
+   "id": 227,
+   "count": 20,
+   "name": "Leapmotor",
+   "slug": "leapmotor"
+  },
+  {
+   "id": 233,
+   "count": 0,
+   "name": "LG",
+   "slug": "lg"
+  },
+  {
+   "id": 300,
+   "count": 2,
+   "name": "Lisboa",
+   "slug": "lisboa"
+  },
+  {
+   "id": 265,
+   "count": 1,
+   "name": "Longbow",
+   "slug": "longbow"
+  },
+  {
+   "id": 163,
+   "count": 4,
+   "name": "Lotus",
+   "slug": "lotus"
+  },
+  {
+   "id": 282,
+   "count": 2,
+   "name": "Lucid Motors",
+   "slug": "lucid"
+  },
+  {
+   "id": 321,
+   "count": 1,
+   "name": "Lynk & Co",
+   "slug": "lynk-co"
+  },
+  {
+   "id": 183,
+   "count": 1,
+   "name": "Maserati",
+   "slug": "maserati"
+  },
+  {
+   "id": 297,
+   "count": 1,
+   "name": "Maxus",
+   "slug": "maxus"
+  },
+  {
+   "id": 173,
+   "count": 1,
+   "name": "Maybach",
+   "slug": "maybach"
+  },
+  {
+   "id": 255,
+   "count": 5,
+   "name": "Mazda",
+   "slug": "mazda"
+  },
+  {
+   "id": 315,
+   "count": 5,
+   "name": "mercado",
+   "slug": "mercado"
+  },
+  {
+   "id": 248,
+   "count": 6,
+   "name": "Mercedes-AMG",
+   "slug": "mercedes-amg"
+  },
+  {
+   "id": 141,
+   "count": 31,
+   "name": "Mercedes-Benz",
+   "slug": "mercedes-benz"
+  },
+  {
+   "id": 166,
+   "count": 12,
+   "name": "MG",
+   "slug": "mg"
+  },
+  {
+   "id": 251,
+   "count": 1,
+   "name": "Microlino",
+   "slug": "microlino"
+  },
+  {
+   "id": 221,
+   "count": 4,
+   "name": "Mini",
+   "slug": "mini"
+  },
+  {
+   "id": 272,
+   "count": 4,
+   "name": "Mitsubishi",
+   "slug": "mitsubishi"
+  },
+  {
+   "id": 182,
+   "count": 11,
+   "name": "mobilidade",
+   "slug": "mobilidade"
+  },
+  {
+   "id": 296,
+   "count": 0,
+   "name": "Musso",
+   "slug": "musso"
+  },
+  {
+   "id": 268,
+   "count": 2,
+   "name": "Nio",
+   "slug": "nio"
+  },
+  {
+   "id": 154,
+   "count": 29,
+   "name": "Nissan",
+   "slug": "nissan"
+  },
+  {
+   "id": 260,
+   "count": 2,
+   "name": "NIU",
+   "slug": "niu"
+  },
+  {
+   "id": 293,
+   "count": 2,
+   "name": "Omoda",
+   "slug": "omoda"
+  },
+  {
+   "id": 278,
+   "count": 1,
+   "name": "Omoway",
+   "slug": "omoway"
+  },
+  {
+   "id": 148,
+   "count": 24,
+   "name": "Opel",
+   "slug": "opel"
+  },
+  {
+   "id": 318,
+   "count": 7,
+   "name": "opinião",
+   "slug": "opiniao"
+  },
+  {
+   "id": 160,
+   "count": 14,
+   "name": "Peugeot",
+   "slug": "peugeot"
+  },
+  {
+   "id": 176,
+   "count": 1,
+   "name": "PHEV",
+   "slug": "phev"
+  },
+  {
+   "id": 145,
+   "count": 47,
+   "name": "Polestar",
+   "slug": "polestar"
+  },
+  {
+   "id": 238,
+   "count": 5,
+   "name": "Porsche",
+   "slug": "porsche"
+  },
+  {
+   "id": 320,
+   "count": 29,
+   "name": "Portugal",
+   "slug": "portugal"
+  },
+  {
+   "id": 143,
+   "count": 6,
+   "name": "Prémio",
+   "slug": "premio"
+  },
+  {
+   "id": 230,
+   "count": 3,
+   "name": "Range Rover",
+   "slug": "range-rover"
+  },
+  {
+   "id": 298,
+   "count": 1,
+   "name": "ranking",
+   "slug": "ranking"
+  },
+  {
+   "id": 289,
+   "count": 2,
+   "name": "recorde",
+   "slug": "recorde"
+  },
+  {
+   "id": 264,
+   "count": 1,
+   "name": "Regent",
+   "slug": "regent"
+  },
+  {
+   "id": 149,
+   "count": 5,
+   "name": "relatório",
+   "slug": "relatorio"
+  },
+  {
+   "id": 144,
+   "count": 33,
+   "name": "Renault",
+   "slug": "renault"
+  },
+  {
+   "id": 280,
+   "count": 1,
+   "name": "Rimac",
+   "slug": "rimac"
+  },
+  {
+   "id": 167,
+   "count": 2,
+   "name": "Rivian",
+   "slug": "rivian"
+  },
+  {
+   "id": 252,
+   "count": 1,
+   "name": "Rolls-Royce",
+   "slug": "rolls-royce"
+  },
+  {
+   "id": 290,
+   "count": 1,
+   "name": "Scania",
+   "slug": "scania"
+  },
+  {
+   "id": 225,
+   "count": 1,
+   "name": "Seat",
+   "slug": "seat"
+  },
+  {
+   "id": 155,
+   "count": 13,
+   "name": "segurança",
+   "slug": "seguranca"
+  },
+  {
+   "id": 170,
+   "count": 2,
+   "name": "Sines",
+   "slug": "sines"
+  },
+  {
+   "id": 257,
+   "count": 1,
+   "name": "SIXT",
+   "slug": "sixt"
+  },
+  {
+   "id": 171,
+   "count": 7,
+   "name": "Skoda",
+   "slug": "skoda"
+  },
+  {
+   "id": 267,
+   "count": 5,
+   "name": "smart",
+   "slug": "smart"
+  },
+  {
+   "id": 317,
+   "count": 1,
+   "name": "software",
+   "slug": "software"
+  },
+  {
+   "id": 179,
+   "count": 22,
+   "name": "Stellantis",
+   "slug": "stellantis"
+  },
+  {
+   "id": 247,
+   "count": 3,
+   "name": "Suzuki",
+   "slug": "suzuki"
+  },
+  {
+   "id": 325,
+   "count": 1,
+   "name": "TAPSi",
+   "slug": "tapsi"
+  },
+  {
+   "id": 158,
+   "count": 132,
+   "name": "Tesla",
+   "slug": "tesla"
+  },
+  {
+   "id": 334,
+   "count": 2,
+   "name": "testes",
+   "slug": "testes"
+  },
+  {
+   "id": 299,
+   "count": 1,
+   "name": "Togg",
+   "slug": "togg"
+  },
+  {
+   "id": 157,
+   "count": 17,
+   "name": "Toyota",
+   "slug": "toyota"
+  },
+  {
+   "id": 175,
+   "count": 1,
+   "name": "V2G",
+   "slug": "v2g"
+  },
+  {
+   "id": 138,
+   "count": 34,
+   "name": "Volkswagen",
+   "slug": "volkswagen"
+  },
+  {
+   "id": 134,
+   "count": 49,
+   "name": "Volvo",
+   "slug": "volvo"
+  },
+  {
+   "id": 279,
+   "count": 1,
+   "name": "Voyah",
+   "slug": "voyah"
+  },
+  {
+   "id": 165,
+   "count": 24,
+   "name": "Xiaomi",
+   "slug": "xiaomi"
+  },
+  {
+   "id": 240,
+   "count": 30,
+   "name": "Xpeng",
+   "slug": "xpeng"
+  },
+  {
+   "id": 256,
+   "count": 5,
+   "name": "Zeekr",
+   "slug": "zeekr"
+  }
+ ],
+ "categorias": [
+  {
+   "id": 136,
+   "count": 295,
+   "name": "Carros",
+   "slug": "automoveis"
+  },
+  {
+   "id": 266,
+   "count": 20,
+   "name": "Ensaios",
+   "slug": "ensaio"
+  },
+  {
+   "id": 229,
+   "count": 5,
+   "name": "Entrevista",
+   "slug": "entrevista"
+  },
+  {
+   "id": 139,
+   "count": 74,
+   "name": "Estrangeiro",
+   "slug": "internacional"
+  },
+  {
+   "id": 333,
+   "count": 7,
+   "name": "Fórmula E",
+   "slug": "formula-e"
+  },
+  {
+   "id": 142,
+   "count": 149,
+   "name": "Indústria",
+   "slug": "industria"
+  },
+  {
+   "id": 140,
+   "count": 165,
+   "name": "Mobilidade elétrica",
+   "slug": "mobilidade-sustentavel"
+  },
+  {
+   "id": 133,
+   "count": 747,
+   "name": "Notícias",
+   "slug": "noticias"
+  },
+  {
+   "id": 156,
+   "count": 22,
+   "name": "Opinião",
+   "slug": "opiniao"
+  }
+ ]
+}
