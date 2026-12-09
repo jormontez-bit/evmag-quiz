@@ -1,50 +1,75 @@
 {
-  "data": "2026-12-07",
-  "perguntas": [
-    {
-      "categoria": "Tecnologia",
-      "pergunta": "Qual destes elétricos teve a melhor nota de proteção em colisão no teste da Euro NCAP a carros pequenos e acessíveis?",
-      "opcoes": ["Hyundai Inster", "BYD Dolphin Surf", "Citroën ë-C3", "Leapmotor T03"],
-      "certa": 1,
-      "explicacao": "O BYD Dolphin Surf teve 83%, com 86% na frente, 84% de lado e 100% atrás. O Nissan Micra, avaliado a partir dos ensaios ao Renault 5 E-TECH, ficou logo atrás com 82%.",
-      "titulo": "Euro NCAP: elétricos baratos vão de 24% a 83% em colisão",
-      "url": "https://evmag.pt/euro-ncap-eletricos-baratos-colisao/"
-    },
-    {
-      "categoria": "Mercado",
-      "pergunta": "Qual é o carro mais vendido em Portugal nos primeiros onze meses de 2026?",
-      "opcoes": ["Peugeot 2008", "Dacia Sandero", "Renault Clio", "Tesla Model 3"],
-      "certa": 3,
-      "explicacao": "O Model 3 soma 6.793 matrículas, mais 331 do que o Peugeot 2008. A troca na liderança deu-se em novembro, mês em que o elétrico da Tesla somou 674 unidades e o SUV da Peugeot ficou pelas 226.",
-      "titulo": "Tesla Model 3 ultrapassa Peugeot 2008 e lidera vendas até novembro",
-      "url": "https://evmag.pt/tesla-model-3-carro-mais-vendido-portugal-novembro-2026/"
-    },
-    {
-      "categoria": "Legislação",
-      "pergunta": "O que muda para os elétricos na inspeção periódica com o acordo europeu de 2 de dezembro?",
-      "opcoes": ["Ganham uma secção própria para os componentes de alta tensão", "Deixam de precisar de inspeção periódica", "Ficam isentos de inspeção até aos 10 anos", "Só podem ser inspecionados nas oficinas da marca"],
-      "certa": 0,
-      "explicacao": "O acordo provisório entre o Parlamento Europeu e o Conselho da UE cria uma secção de ensaio para a alta tensão e deixa a frequência das inspeções como estava. Depois da adoção formal, os países têm três anos para passar as regras à lei nacional.",
-      "titulo": "Inspeção periódica na UE vai passar a verificar elétricos e ADAS",
-      "url": "https://evmag.pt/inspecao-periodica-eletricos-adas-ue/"
-    },
-    {
-      "categoria": "Tecnologia",
-      "pergunta": "Para quanto baixou a margem acima do limite de velocidade no Tesla Assisted Driving, com a atualização validada pela RDW?",
-      "opcoes": ["30%", "20%", "10%", "5%"],
-      "certa": 2,
-      "explicacao": "A margem era de 50%: numa estrada nacional limitada a 90 km/h, o teto desce de 135 km/h para 99 km/h. A França vai votar a favor do sistema na reunião europeia de 15 de dezembro.",
-      "titulo": "Tesla Assisted Driving ganha o sim da França e junta os três grandes da UE",
-      "url": "https://evmag.pt/tesla-assisted-driving-franca-vota-sim/"
-    },
-    {
-      "categoria": "Indústria",
-      "pergunta": "Que tarifa vai pagar, a partir de 1 de janeiro, um elétrico trocado entre a UE e o Reino Unido que não cumpra as regras de origem?",
-      "opcoes": ["5%", "10%", "20%", "35%"],
-      "certa": 1,
-      "explicacao": "A ACEA conta 82% das exportações de 2027 nessa situação. Bruxelas respondeu a 3 de dezembro com uma proposta que dá margem até ao fim de 2028, mas que ainda não foi adotada.",
-      "titulo": "Regras de origem: Bruxelas propõe margem e construtores temem tarifa de 10%",
-      "url": "https://evmag.pt/regras-de-origem-ue-reino-unido-tarifa-eletricos/"
-    }
-  ]
+ "data": "2026-12-08",
+ "perguntas": [
+  {
+   "categoria": "Indústria",
+   "pergunta": "Segundo o documento que a Tesla entregou à SEC, sobre que ponto, entre outros, as comissões da Tesla e da SpaceX não chegaram a acordo?",
+   "opcoes": [
+    "A localização da sede",
+    "A avaliação",
+    "O papel de Elon Musk",
+    "O calendário da fusão"
+   ],
+   "certa": 1,
+   "explicacao": "O formulário 8-K diz que as comissões não chegaram a acordo sobre os termos, «incluindo, entre outras coisas, quanto à avaliação». Na segunda-feira, a ação da Tesla caiu 10,36% em negociação regular, segundo a CNBC.",
+   "titulo": "Fusão Tesla SpaceX cai por falta de acordo sobre a avaliação",
+   "url": "https://evmag.pt/fusao-tesla-spacex-sem-acordo/"
+  },
+  {
+   "categoria": "Mercado",
+   "pergunta": "Que quota tiveram os carros 100% elétricos nas matrículas de ligeiros de passageiros novos em Portugal, em novembro?",
+   "opcoes": [
+    "29,6%",
+    "37,1%",
+    "52,3%",
+    "45,4%"
+   ],
+   "certa": 3,
+   "explicacao": "Com 45,4%, Portugal ficou à frente da Alemanha, da Suíça e do Reino Unido. Nos 12 maiores mercados da Europa Ocidental, a quota de elétricos chegou aos 36,6%, nas contas da EVMag.",
+   "titulo": "Elétricos valem 36,6% na Europa em novembro e Portugal bate a Alemanha",
+   "url": "https://evmag.pt/quota-de-eletricos-europa-novembro-2026/"
+  },
+  {
+   "categoria": "Fórmula E",
+   "pergunta": "No Gen4 da Fórmula E, que parte do carro é desenhada e homologada por cada fabricante?",
+   "opcoes": [
+    "O grupo motopropulsor traseiro",
+    "A bateria",
+    "A aerodinâmica",
+    "O motor dianteiro"
+   ],
+   "certa": 0,
+   "explicacao": "Motor-gerador, inversor, caixa e diferenciais traseiros são de cada construtor. A bateria, a aerodinâmica e o motor dianteiro, fornecido pela Marelli, são iguais para todas as equipas.",
+   "titulo": "Gen4: o que a FIA deixa os fabricantes desenhar na Fórmula E",
+   "url": "https://evmag.pt/gen4-formula-e-fabricantes/"
+  },
+  {
+   "categoria": "Indústria",
+   "pergunta": "Quando termina a produção do BMW iX, em todos os mercados?",
+   "opcoes": [
+    "No fim de 2027",
+    "Em meados de 2027",
+    "No fim de 2026",
+    "No fim de 2028"
+   ],
+   "certa": 2,
+   "explicacao": "A BMW vai parar a produção a 31 de dezembro e já não aceita encomendas. Em Portugal, quem quiser um iX novo depende das unidades que restam nos concessionários.",
+   "titulo": "BMW iX deixa de ser produzido no fim de 2026 em todos os mercados",
+   "url": "https://evmag.pt/bmw-ix-fim-producao-2026/"
+  },
+  {
+   "categoria": "Carregamento",
+   "pergunta": "No ensaio do EVMag, em quanto tempo passou a bateria do AION V de 7% para 80% num posto DC?",
+   "opcoes": [
+    "15 minutos",
+    "25 minutos",
+    "40 minutos",
+    "55 minutos"
+   ],
+   "certa": 1,
+   "explicacao": "Foi melhor do que os 24 minutos que a marca anuncia entre 10% e 80%. O AION V tem uma bateria de 75,26 kWh e aceita até 180 kW em corrente contínua.",
+   "titulo": "Ensaio AION V: conforto a sério com software a pedir outra volta",
+   "url": "https://evmag.pt/ensaio-aion-v-conforto-a-serio-software-pior/"
+  }
+ ]
 }
