@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-09",
+ "perguntas": [
+  {
+   "categoria": "Mercado",
+   "pergunta": "Segundo o estudo da Ayvens, que percentagem da capacidade original conservava, em média, a bateria dos elétricos usados analisados ao fim de quatro anos?",
+   "opcoes": [
+    "70%",
+    "80%",
+    "95%",
+    "87%"
+   ],
+   "certa": 2,
+   "explicacao": "A análise juntou cerca de 4.000 elétricos usados em Portugal e na Alemanha, com uma média de 59 mil quilómetros. Mais de 85% dos veículos analisados tinham a bateria com um estado de saúde superior a 90%.",
+   "titulo": "Luís Lopes, da Ayvens: “Os veículos elétricos usados representam uma oportunidade de negócio”",
+   "url": "https://evmag.pt/eletricos-usados-ayvens-luis-lopes-entrevista/"
+  },
+  {
+   "categoria": "Fórmula E",
+   "pergunta": "Quantos carros Gen4 vai a Fórmula E pôr ao serviço do seu novo programa para mulheres pilotos, o WDP?",
+   "opcoes": [
+    "Um",
+    "Dois",
+    "Seis",
+    "Doze"
+   ],
+   "certa": 1,
+   "explicacao": "Os carros são operados pelo próprio campeonato em circuitos europeus, com testes entre março e julho de 2027. Cada uma das 12 equipas oficiais pode nomear uma piloto.",
+   "titulo": "Fórmula E lança programa para levar mulheres pilotos à grelha",
+   "url": "https://evmag.pt/formula-e-programa-mulheres-pilotos/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Segundo a Pirelli, quanto peso a mais suporta um pneu com marcação HL em relação a um pneu standard das mesmas dimensões?",
+   "opcoes": [
+    "10%",
+    "35%",
+    "50%",
+    "20%"
+   ],
+   "certa": 3,
+   "explicacao": "A norma HL (high load, carga elevada) foi definida pela ETRTO e a marcação vem gravada antes da medida. Quando o fabricante do carro especifica pneus HL, a substituição tem de respeitar essa especificação.",
+   "titulo": "Pneus para carros elétricos: a marcação HL conta mais do que o símbolo EV",
+   "url": "https://evmag.pt/pneus-para-carros-eletricos-hl/"
+  },
+  {
+   "categoria": "Carregamento",
+   "pergunta": "Até que potência de carregamento em corrente contínua aceita o Polestar 3 Rear motor num posto compatível?",
+   "opcoes": [
+    "310 kW",
+    "175 kW",
+    "250 kW",
+    "400 kW"
+   ],
+   "certa": 0,
+   "explicacao": "A atualização trouxe uma arquitetura de 800 V e uma bateria de 92 kWh. Nos carregadores rápidos de 400 V, a potência máxima desce para 120 kW.",
+   "titulo": "Polestar 3: um SUV perto da perfeição",
+   "url": "https://evmag.pt/polestar-3-um-suv-perto-da-perfeicao/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "No ensaio do EVMag ao Nissan Micra, a que velocidade o modo Eco limita o carro, mesmo com o acelerador a fundo?",
+   "opcoes": [
+    "90 km/h",
+    "130 km/h",
+    "115 km/h",
+    "140 km/h"
+   ],
+   "certa": 2,
+   "explicacao": "Numa ultrapassagem, carregar a fundo no acelerador não desbloqueia o limite. Na autoestrada, a escolha certa é o modo Comfort, ou o Sport quando se quer mais resposta.",
+   "titulo": "Ensaio Nissan Micra: 1.600 km com um elétrico que prefere etapas curtas",
+   "url": "https://evmag.pt/ensaio-nissan-micra-1-600-km-eletrico-etapas-curtas/"
+  }
+ ]
+}
