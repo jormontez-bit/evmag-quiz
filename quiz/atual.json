@@ -1,75 +1,75 @@
 {
- "data": "2026-12-08",
+ "data": "2026-12-09",
  "perguntas": [
   {
-   "categoria": "Indústria",
-   "pergunta": "Segundo o documento que a Tesla entregou à SEC, sobre que ponto, entre outros, as comissões da Tesla e da SpaceX não chegaram a acordo?",
-   "opcoes": [
-    "A localização da sede",
-    "A avaliação",
-    "O papel de Elon Musk",
-    "O calendário da fusão"
-   ],
-   "certa": 1,
-   "explicacao": "O formulário 8-K diz que as comissões não chegaram a acordo sobre os termos, «incluindo, entre outras coisas, quanto à avaliação». Na segunda-feira, a ação da Tesla caiu 10,36% em negociação regular, segundo a CNBC.",
-   "titulo": "Fusão Tesla SpaceX cai por falta de acordo sobre a avaliação",
-   "url": "https://evmag.pt/fusao-tesla-spacex-sem-acordo/"
-  },
-  {
    "categoria": "Mercado",
-   "pergunta": "Que quota tiveram os carros 100% elétricos nas matrículas de ligeiros de passageiros novos em Portugal, em novembro?",
+   "pergunta": "Segundo o estudo da Ayvens, que percentagem da capacidade original conservava, em média, a bateria dos elétricos usados analisados ao fim de quatro anos?",
    "opcoes": [
-    "29,6%",
-    "37,1%",
-    "52,3%",
-    "45,4%"
+    "70%",
+    "80%",
+    "95%",
+    "87%"
    ],
-   "certa": 3,
-   "explicacao": "Com 45,4%, Portugal ficou à frente da Alemanha, da Suíça e do Reino Unido. Nos 12 maiores mercados da Europa Ocidental, a quota de elétricos chegou aos 36,6%, nas contas da EVMag.",
-   "titulo": "Elétricos valem 36,6% na Europa em novembro e Portugal bate a Alemanha",
-   "url": "https://evmag.pt/quota-de-eletricos-europa-novembro-2026/"
+   "certa": 2,
+   "explicacao": "A análise juntou cerca de 4.000 elétricos usados em Portugal e na Alemanha, com uma média de 59 mil quilómetros. Mais de 85% dos veículos analisados tinham a bateria com um estado de saúde superior a 90%.",
+   "titulo": "Luís Lopes, da Ayvens: “Os veículos elétricos usados representam uma oportunidade de negócio”",
+   "url": "https://evmag.pt/eletricos-usados-ayvens-luis-lopes-entrevista/"
   },
   {
    "categoria": "Fórmula E",
-   "pergunta": "No Gen4 da Fórmula E, que parte do carro é desenhada e homologada por cada fabricante?",
+   "pergunta": "Quantos carros Gen4 vai a Fórmula E pôr ao serviço do seu novo programa para mulheres pilotos, o WDP?",
    "opcoes": [
-    "O grupo motopropulsor traseiro",
-    "A bateria",
-    "A aerodinâmica",
-    "O motor dianteiro"
+    "Um",
+    "Dois",
+    "Seis",
+    "Doze"
    ],
-   "certa": 0,
-   "explicacao": "Motor-gerador, inversor, caixa e diferenciais traseiros são de cada construtor. A bateria, a aerodinâmica e o motor dianteiro, fornecido pela Marelli, são iguais para todas as equipas.",
-   "titulo": "Gen4: o que a FIA deixa os fabricantes desenhar na Fórmula E",
-   "url": "https://evmag.pt/gen4-formula-e-fabricantes/"
+   "certa": 1,
+   "explicacao": "Os carros são operados pelo próprio campeonato em circuitos europeus, com testes entre março e julho de 2027. Cada uma das 12 equipas oficiais pode nomear uma piloto.",
+   "titulo": "Fórmula E lança programa para levar mulheres pilotos à grelha",
+   "url": "https://evmag.pt/formula-e-programa-mulheres-pilotos/"
   },
   {
-   "categoria": "Indústria",
-   "pergunta": "Quando termina a produção do BMW iX, em todos os mercados?",
+   "categoria": "Tecnologia",
+   "pergunta": "Segundo a Pirelli, quanto peso a mais suporta um pneu com marcação HL em relação a um pneu standard das mesmas dimensões?",
    "opcoes": [
-    "No fim de 2027",
-    "Em meados de 2027",
-    "No fim de 2026",
-    "No fim de 2028"
+    "10%",
+    "35%",
+    "50%",
+    "20%"
    ],
-   "certa": 2,
-   "explicacao": "A BMW vai parar a produção a 31 de dezembro e já não aceita encomendas. Em Portugal, quem quiser um iX novo depende das unidades que restam nos concessionários.",
-   "titulo": "BMW iX deixa de ser produzido no fim de 2026 em todos os mercados",
-   "url": "https://evmag.pt/bmw-ix-fim-producao-2026/"
+   "certa": 3,
+   "explicacao": "A norma HL (high load, carga elevada) foi definida pela ETRTO e a marcação vem gravada antes da medida. Quando o fabricante do carro especifica pneus HL, a substituição tem de respeitar essa especificação.",
+   "titulo": "Pneus para carros elétricos: a marcação HL conta mais do que o símbolo EV",
+   "url": "https://evmag.pt/pneus-para-carros-eletricos-hl/"
   },
   {
    "categoria": "Carregamento",
-   "pergunta": "No ensaio do EVMag, em quanto tempo passou a bateria do AION V de 7% para 80% num posto DC?",
+   "pergunta": "Até que potência de carregamento em corrente contínua aceita o Polestar 3 Rear motor num posto compatível?",
    "opcoes": [
-    "15 minutos",
-    "25 minutos",
-    "40 minutos",
-    "55 minutos"
+    "310 kW",
+    "175 kW",
+    "250 kW",
+    "400 kW"
    ],
-   "certa": 1,
-   "explicacao": "Foi melhor do que os 24 minutos que a marca anuncia entre 10% e 80%. O AION V tem uma bateria de 75,26 kWh e aceita até 180 kW em corrente contínua.",
-   "titulo": "Ensaio AION V: conforto a sério com software a pedir outra volta",
-   "url": "https://evmag.pt/ensaio-aion-v-conforto-a-serio-software-pior/"
+   "certa": 0,
+   "explicacao": "A atualização trouxe uma arquitetura de 800 V e uma bateria de 92 kWh. Nos carregadores rápidos de 400 V, a potência máxima desce para 120 kW.",
+   "titulo": "Polestar 3: um SUV perto da perfeição",
+   "url": "https://evmag.pt/polestar-3-um-suv-perto-da-perfeicao/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "No ensaio do EVMag ao Nissan Micra, a que velocidade o modo Eco limita o carro, mesmo com o acelerador a fundo?",
+   "opcoes": [
+    "90 km/h",
+    "130 km/h",
+    "115 km/h",
+    "140 km/h"
+   ],
+   "certa": 2,
+   "explicacao": "Numa ultrapassagem, carregar a fundo no acelerador não desbloqueia o limite. Na autoestrada, a escolha certa é o modo Comfort, ou o Sport quando se quer mais resposta.",
+   "titulo": "Ensaio Nissan Micra: 1.600 km com um elétrico que prefere etapas curtas",
+   "url": "https://evmag.pt/ensaio-nissan-micra-1-600-km-eletrico-etapas-curtas/"
   }
  ]
 }
