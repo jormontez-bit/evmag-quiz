@@ -1,0 +1,50 @@
+{
+  "data": "2026-12-10",
+  "perguntas": [
+    {
+      "categoria": "Preços",
+      "pergunta": "Qual é o preço de tabela da versão de entrada do Leapmotor B03 em Portugal?",
+      "opcoes": ["17.785 euros", "22.785 euros", "27.785 euros", "31.785 euros"],
+      "certa": 1,
+      "explicacao": "A LOOK Pro tem um preço de venda ao público recomendado de 22.785 euros. Na campanha para particulares desce para 20.963 euros, sem despesas de legalização e transporte.",
+      "titulo": "Leapmotor B03 chega a Portugal a partir de 22.785 euros",
+      "url": "https://evmag.pt/leapmotor-b03-portugal-preco/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Quantos ligeiros de passageiros 100% elétricos foram matriculados em Portugal em novembro, segundo a ACAP?",
+      "opcoes": ["1.950", "3.420", "4.780", "8.364"],
+      "certa": 3,
+      "explicacao": "O mercado nacional ficou 56,6% acima dos 5.341 de novembro de 2025. Quase metade dos carros novos vendidos no mês, 45,4%, foi 100% elétrica.",
+      "titulo": "Elétricos a bateria levam vendas globais ao máximo de 2026 em novembro",
+      "url": "https://evmag.pt/vendas-globais-eletricos-novembro-2026/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Segundo o ADAC, o que causou perto de metade das avarias de carros 100% elétricos assistidas pelo clube em 2025?",
+      "opcoes": ["A bateria de arranque", "Os pneus", "O motor elétrico", "O carregador de bordo"],
+      "certa": 0,
+      "explicacao": "A assistência do ADAC foi chamada 50.445 vezes por avarias em elétricos. Se esta bateria, normalmente de 12 volts, descarregar, o carro não liga, mesmo com a bateria de tração a 80%.",
+      "titulo": "Carro elétrico parado: o que acontece às baterias, aos travões e aos pneus",
+      "url": "https://evmag.pt/carro-eletrico-parado/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "No ensaio do BMW i3, a que capacidade útil equivale a bateria de 120 Ah?",
+      "opcoes": ["18 kWh", "28 kWh", "38 kWh", "58 kWh"],
+      "certa": 2,
+      "explicacao": "Com consumos em cidade à volta dos 14 kWh/100 km, isso traduz-se numa autonomia superior a 250 km reais. Em carregamento rápido, o i3 não excede os 50 kW.",
+      "titulo": "Em 2026, o BMW i3 ainda é o carro de cidade perfeito",
+      "url": "https://evmag.pt/em-2026-o-bmw-i3-ainda-e-o-carro-de-cidade-perfeito/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Que potência atinge o Mini Countryman SE All4 com o boost de 10 segundos acionado pela patilha no volante?",
+      "opcoes": ["190 cv", "313 cv", "408 cv", "476 cv"],
+      "certa": 1,
+      "explicacao": "Nesse momento, os 494 Nm de binário lançam o carro pelo asfalto. No modo Go Kart, a direção fica mais direta e o acelerador mais imediato.",
+      "titulo": "Mini Countryman SE All4: o prazer da condução",
+      "url": "https://evmag.pt/mini-countryman-se-all4-o-prazer-da-conducao/"
+    }
+  ]
+}
