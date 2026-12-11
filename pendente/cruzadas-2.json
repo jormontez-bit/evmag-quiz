@@ -1,0 +1,25 @@
+{
+ "edicao": 2,
+ "periodo": "7 a 11 de dezembro de 2026",
+ "palavras": [
+  {"palavra": "França", "pista": "País da Torre Eiffel, que vai votar a favor do Tesla Assisted Driving a 15 de dezembro", "url": "https://evmag.pt/tesla-assisted-driving-franca-vota-sim/"},
+  {"palavra": "Inspeção", "pista": "Verificação técnica periódica dos carros, que na UE vai ganhar uma secção própria para a alta tensão dos elétricos", "url": "https://evmag.pt/inspecao-periodica-eletricos-adas-ue/"},
+  {"palavra": "Fusão", "pista": "Junção de duas empresas numa só, que a Tesla e a SpaceX não conseguiram acordar por falta de entendimento sobre a avaliação", "url": "https://evmag.pt/fusao-tesla-spacex-sem-acordo/"},
+  {"palavra": "Dinamarca", "pista": "País de Copenhaga, onde os elétricos passaram pela primeira vez os 90% dos carros novos matriculados em novembro", "url": "https://evmag.pt/quota-de-eletricos-europa-novembro-2026/"},
+  {"palavra": "Tóquio", "pista": "Capital japonesa onde termina, a 25 de julho de 2027, a temporada da Fórmula E que estreia o Gen4", "url": "https://evmag.pt/gen4-formula-e-fabricantes/"},
+  {"palavra": "Berlina", "pista": "Carroçaria de três volumes, como a do Tesla Model 3, o carro mais vendido em Portugal até novembro", "url": "https://evmag.pt/tesla-model-3-carro-mais-vendido-portugal-novembro-2026/"},
+  {"palavra": "Saragoça", "pista": "Capital de Aragão, perto da qual se produz o Leapmotor B03, que chega a Portugal desde 22.785 euros", "url": "https://evmag.pt/leapmotor-b03-portugal-preco/"},
+  {"palavra": "Ferrugem", "pista": "Óxido que se forma nos discos de travão de um elétrico parado durante semanas ao ar livre", "url": "https://evmag.pt/carro-eletrico-parado/"},
+  {"palavra": "Leão", "pista": "Animal do emblema da Peugeot, marca que mudou a gama e pôs o E-208 a arrancar nos 34.310 euros", "url": "https://evmag.pt/precos-peugeot-eletricos/"},
+  {"palavra": "Flanco", "pista": "Parede lateral do pneu, onde vem gravada a marcação HL, que num elétrico conta mais do que o símbolo EV", "url": "https://evmag.pt/pneus-para-carros-eletricos-hl/"},
+  {"palavra": "Usados", "pista": "Elétricos em segunda mão, que Luís Lopes, da Ayvens, vê como uma oportunidade de negócio", "url": "https://evmag.pt/eletricos-usados-ayvens-luis-lopes-entrevista/"},
+  {"palavra": "Lítio", "pista": "Metal mais leve da tabela periódica, que dá nome às baterias de iões dos carros elétricos"},
+  {"palavra": "Tomada", "pista": "Ponto da parede ou do posto onde se liga a ficha para carregar o carro"},
+  {"palavra": "Ampere", "pista": "Unidade de intensidade da corrente elétrica, com nome de físico francês"},
+  {"palavra": "Volta", "pista": "Físico italiano, inventor da pilha, que deu nome à unidade de tensão elétrica"},
+  {"palavra": "Cátodo", "pista": "Elétrodo positivo da bateria, onde estão materiais como o níquel, o manganês e o cobalto"},
+  {"palavra": "Inversor", "pista": "Componente que converte a corrente contínua da bateria em corrente alternada para o motor"},
+  {"palavra": "Autonomia", "pista": "Distância que um elétrico consegue percorrer com uma carga completa"},
+  {"palavra": "Ohm", "pista": "Unidade de resistência elétrica, com nome de físico alemão"}
+ ]
+}
