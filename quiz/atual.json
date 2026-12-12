@@ -1,75 +1,75 @@
 {
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "perguntas": [
     {
-      "categoria": "Lançamentos",
-      "pergunta": "Que potência máxima anunciam os dois motores do novo Mercedes-AMG C 53 elétrico?",
+      "categoria": "Mercado",
+      "pergunta": "O Volvo EX30 foi o quarto elétrico mais vendido em 2025. Quantas unidades foram matriculadas?",
       "opcoes": [
-        "544 cv",
-        "600 cv",
-        "680 cv",
-        "760 cv"
+        "1.807",
+        "807",
+        "3.150",
+        "5.420"
+      ],
+      "certa": 0,
+      "explicacao": "O EX30 foi o quarto carro elétrico mais vendido em 2025, com um total de 1.807 unidades matriculadas. A versão ensaiada, Plus Single Motor, tem 272 cv e bateria de 51 kWh.",
+      "titulo": "EX30: ao volante do mais giro dos Volvo",
+      "url": "https://evmag.pt/ex30-ao-volante-do-mais-giro-dos-volvo/"
+    },
+    {
+      "categoria": "Carregamento",
+      "pergunta": "No ensaio do EVMag, quanto tempo levou o Nissan Ariya a carregar de 20% a 80%, mesmo em postos de 150 kW?",
+      "opcoes": [
+        "Cerca de 20 minutos",
+        "Cerca de meia hora",
+        "Cerca de 40 minutos",
+        "Cerca de uma hora"
+      ],
+      "certa": 3,
+      "explicacao": "O EVMag escreve que é preciso contar uma hora bem contada para carregar dos 20% aos 80%. A ficha do modelo indica carregamento DC até 130 kW.",
+      "titulo": "Nissan Ariya: um bom SUV com um senão",
+      "url": "https://evmag.pt/nissan-ariya-evolve-87kwh-e-4orce-bom-suv-com-um-senao/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Que parte das vendas da Polestar em Portugal cabe ao Polestar 4, segundo o diretor-geral da marca?",
+      "opcoes": [
+        "30%",
+        "50%",
+        "70%",
+        "90%"
       ],
       "certa": 2,
-      "explicacao": "Os dois motores, um em cada eixo, entregam em pico 500 kW, ou 680 cv, e 1.080 Nm. A berlina faz dos 0 aos 100 km/h em 3,2 segundos.",
-      "titulo": "Mercedes-AMG C 53 elétrico chega com 680 cv e até 658 km",
-      "url": "https://evmag.pt/mercedes-amg-c-53-eletrico/"
+      "explicacao": "Miguel Pinto, diretor-geral da Polestar Portugal, disse ao EVMag que o Polestar 4 é responsável por 70% das vendas da marca no país. A versão Single Motor anuncia 620 km de autonomia WLTP.",
+      "titulo": "Polestar 4: a marca sueca ouviu os clientes",
+      "url": "https://evmag.pt/polestar-4-a-marca-sueca-ouviu-os-clientes/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Que capacidade tem o frunk, a bagageira dianteira, do Firefly, a sub-marca da NIO?",
+      "opcoes": [
+        "25 litros",
+        "92 litros",
+        "140 litros",
+        "180 litros"
+      ],
+      "certa": 1,
+      "explicacao": "Segundo o ensaio, é o maior frunk da indústria automóvel num carro deste tamanho. A bagageira traseira tem 404 litros.",
+      "titulo": "Firefly: urbano e familiar",
+      "url": "https://evmag.pt/firefly-urbano-e-familiar/"
     },
     {
       "categoria": "Preços",
-      "pergunta": "Com a nova tabela da Peugeot, a partir de que preço se compra um E-208 em Portugal?",
+      "pergunta": "Quanto custava a versão de entrada do Hyundai INSTER, a Confort, segundo o ensaio do EVMag?",
       "opcoes": [
-        "29.990 euros",
-        "34.310 euros",
-        "37.850 euros",
-        "41.200 euros"
+        "19.900 euros",
+        "24.900 euros",
+        "32.900 euros",
+        "38.500 euros"
       ],
       "certa": 1,
-      "explicacao": "É o preço do E-208 Style com o motor de 136 cv e a bateria de 46 kWh. No outro extremo da família elétrica, o E-5008 vai dos 51.205 aos 62.405 euros.",
-      "titulo": "Novos preços dos Peugeot elétricos: E-208 arranca nos 34.310 euros",
-      "url": "https://evmag.pt/precos-peugeot-eletricos/"
-    },
-    {
-      "categoria": "Tecnologia",
-      "pergunta": "Que nota teve o Mercedes VLE na prevenção de colisões do Euro NCAP, a mais alta de sempre nessa categoria?",
-      "opcoes": [
-        "68%",
-        "72%",
-        "79%",
-        "91%"
-      ],
-      "certa": 3,
-      "explicacao": "O VLE saiu com cinco estrelas, à frente do Lexus ES (85%) e do Jaecoo 5 (82%). Para avaliar a assistência à velocidade, o Euro NCAP fez um percurso de 2.000 km em França, Portugal e Espanha.",
-      "titulo": "Euro NCAP testou elétricos em estradas portuguesas e o VLE saiu com a nota mais alta",
-      "url": "https://evmag.pt/euro-ncap-mercedes-vle-recorde-prevencao/"
-    },
-    {
-      "categoria": "Lançamentos",
-      "pergunta": "Que capacidade tem a única bateria do Mazda6e 2027, à venda em Portugal desde 23 de novembro?",
-      "opcoes": [
-        "78 kWh",
-        "60 kWh",
-        "90 kWh",
-        "100 kWh"
-      ],
-      "certa": 0,
-      "explicacao": "A bateria de fosfato de ferro e lítio substitui as anteriores de 68,8 e 80 kWh. O Mazda6e 2027 anuncia até 560 km WLTP e carrega até 200 kW em corrente contínua.",
-      "titulo": "Mazda6e serve de tela à caligrafia japonesa de Taró Nordberg",
-      "url": "https://evmag.pt/mazda6e-tela-taro-nordberg/"
-    },
-    {
-      "categoria": "Tecnologia",
-      "pergunta": "No ensaio do EVMag ao Polestar 2 MY 2026, que processador está por trás da melhoria do software?",
-      "opcoes": [
-        "Nvidia Drive Orin",
-        "Qualcomm Snapdragon",
-        "MediaTek Dimensity",
-        "Intel Atom"
-      ],
-      "certa": 1,
-      "explicacao": "O processador faz brilhar o sistema Android Automotive OS no ecrã vertical de 11,2 polegadas, que responde muito mais depressa. A navegação já planeia sozinha as paragens para carregar.",
-      "titulo": "Ensaio: o Polestar 2 MY 2026 está ainda melhor",
-      "url": "https://evmag.pt/ensaio-o-polestar-2-my-2026-esta-ainda-melhor/"
+      "explicacao": "A versão ensaiada, Stylus Plus com bateria de 49 kWh, custava 29.450 euros. No ensaio, o INSTER fez cerca de 340 km com um consumo médio de 14,5 kWh/100 km.",
+      "titulo": "Pequeno Hyundai INSTER é grande aposta ganha",
+      "url": "https://evmag.pt/pequeno-hyundai-inster-e-grande-aposta-ganha/"
     }
   ]
 }
