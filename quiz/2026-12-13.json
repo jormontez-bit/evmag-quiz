@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-13",
+  "perguntas": [
+    {
+      "categoria": "Carregamento",
+      "pergunta": "No ensaio do EVMag, que potência de carregamento DC traz de série o Leapmotor T03?",
+      "opcoes": [
+        "60 kW",
+        "100 kW",
+        "45 kW",
+        "75 kW"
+      ],
+      "certa": 2,
+      "explicacao": "O carregamento DC de 45 kW vem integrado no T03, enquanto no Dacia Spring é uma opção de 600€ e fica pelos 30 kW. O T03 tem bateria de 37,3 kWh e motor de 95 cavalos (70 kW).",
+      "titulo": "Leapmotor T03: o EV sem concorrência",
+      "url": "https://evmag.pt/leapmotor-t03-o-ev-sem-concorrencia/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Que autonomia WLTP em modo misto anuncia o Volvo EC40 Black Edition ensaiado pelo EVMag?",
+      "opcoes": [
+        "573 km",
+        "412 km",
+        "480 km",
+        "655 km"
+      ],
+      "certa": 0,
+      "explicacao": "A bateria de 82 kWh (79 utilizáveis) garante 573 km em modo misto e mais de 740 km só em cidade, segundo os números WLTP. Carrega de 10% a 80% em menos de meia hora, com até 175 kW em DC.",
+      "titulo": "Volvo EC40 Black Edition: o oposto de ser discreto",
+      "url": "https://evmag.pt/volvo-ec40-black-edition-o-oposto-de-ser-discreto/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Que garantia oferece a KGM para a bateria do Torres EVX?",
+      "opcoes": [
+        "5 anos ou 100 mil km",
+        "8 anos ou 160 mil km",
+        "12 anos ou 300 mil km",
+        "10 anos ou um milhão de km"
+      ],
+      "certa": 3,
+      "explicacao": "A KGM dá 7 anos de garantia a todo o veículo e mais 10 anos ou um milhão de quilómetros especificamente para a bateria, de 73,4 kWh.",
+      "titulo": "KGM Torres EVX: o regresso do sul-coreano esquecido",
+      "url": "https://evmag.pt/kgm-torres-evx-o-regresso-do-sul-coreano-esquecido/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Que autonomia WLTP oferece o Peugeot E-3008 com bateria de 73 kWh, segundo o ensaio do EVMag?",
+      "opcoes": [
+        "395 km",
+        "525 km",
+        "450 km",
+        "610 km"
+      ],
+      "certa": 1,
+      "explicacao": "Com a bateria de 73 kWh, o E-3008 anuncia 525 km WLTP e carrega em DC até 160 kW. Há ainda uma versão Long Range com cerca de 700 km a partir de uma bateria de mais de 96 kWh.",
+      "titulo": "Peugeot E-3008: cordeiro em pele de lobo",
+      "url": "https://evmag.pt/peugeot-e-3008-cordeiro-em-pele-de-lobo/"
+    },
+    {
+      "categoria": "Carregamento",
+      "pergunta": "Qual é o limite de carregamento em corrente alternada (AC) do Dongfeng Box?",
+      "opcoes": [
+        "11 kW",
+        "22 kW",
+        "6,6 kW",
+        "3,7 kW"
+      ],
+      "certa": 2,
+      "explicacao": "O limite de 6,6 kW em AC não permite tirar partido dos carregadores trifásicos. Em DC, o Box carrega até 87,8 kW, com uma bateria LFP de 42 kWh.",
+      "titulo": "Dongfeng Box: uma caixinha de surpresas",
+      "url": "https://evmag.pt/dongfeng-box-uma-caixinha-de-surpresas/"
+    }
+  ]
+}
