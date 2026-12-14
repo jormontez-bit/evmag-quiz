@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-14",
+  "perguntas": [
+    {
+      "categoria": "Legislação",
+      "pergunta": "A maioria qualificada necessária para aprovar o Tesla Assisted Driving na UE exige, no mínimo, quantos Estados-Membros?",
+      "opcoes": [
+        "10",
+        "15",
+        "18",
+        "21"
+      ],
+      "certa": 1,
+      "explicacao": "Os Estados-Membros a favor têm ainda de representar pelo menos 65% da população da UE. Com a Alemanha e a França, o bloco favorável soma 14 Estados e 62,37%, nas contas do EVMag.",
+      "titulo": "Tesla Assisted Driving vai a votos em Bruxelas: três cenários",
+      "url": "https://evmag.pt/tesla-assisted-driving-votacao-cenarios/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Que contração da procura mundial de petróleo prevê a IEA para o conjunto de 2026?",
+      "opcoes": [
+        "0,5 milhões de barris por dia",
+        "1 milhão de barris por dia",
+        "1,5 milhões de barris por dia",
+        "2,7 milhões de barris por dia"
+      ],
+      "certa": 3,
+      "explicacao": "É a previsão do relatório de dezembro da IEA, publicado a 11 de dezembro. Para 2027, a agência prevê uma recuperação de 2,2 milhões de barris por dia, que mesmo assim deixa a procura abaixo do registado em 2025.",
+      "titulo": "Procura de petróleo cai em 2026 e a gasolina já sente os elétricos",
+      "url": "https://evmag.pt/procura-de-petroleo-cai-2026-iea/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Quantas unidades das duas edições de lançamento do Audi A2 e-tron estão destinadas a Portugal?",
+      "opcoes": [
+        "120",
+        "60",
+        "250",
+        "500"
+      ],
+      "certa": 0,
+      "explicacao": "A Launch custa 39.365 euros e a Launch Design 40.595 euros. As primeiras Launch Edition estão previstas para fevereiro de 2027.",
+      "titulo": "Audi A2 e-tron já se encomenda em Portugal desde 38.999 euros",
+      "url": "https://evmag.pt/audi-a2-e-tron-portugal-precos/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Qual é a capacidade usável da bateria LFP do Citroën ë-C3?",
+      "opcoes": [
+        "37 kWh",
+        "54 kWh",
+        "44 kWh",
+        "60 kWh"
+      ],
+      "certa": 2,
+      "explicacao": "A bateria alimenta um motor elétrico de 83 kW (113 cv) e aceita carregamento rápido até 100 kW. A autonomia WLTP oficial é de 320 km.",
+      "titulo": "Citroën ë-C3: custou, mas foi",
+      "url": "https://evmag.pt/citroen-e-c3-custou-mas-foi/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Em que fábrica portuguesa da Stellantis é produzido o Citroën ë-Berlingo?",
+      "opcoes": [
+        "Ovar",
+        "Mangualde",
+        "Aveiro",
+        "Setúbal"
+      ],
+      "certa": 1,
+      "explicacao": "A fábrica, onde o lendário «Dois Cavalos» inaugurou a linha de montagem em 1962, foi totalmente requalificada e modernizada pela Stellantis para produzir veículos elétricos.",
+      "titulo": "Citroën ë-Berlingo: conforto em família",
+      "url": "https://evmag.pt/citroen-e-berlingo-conforto-em-familia/"
+    }
+  ]
+}

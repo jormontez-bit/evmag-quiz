@@ -1,75 +1,75 @@
 {
-  "data": "2026-12-13",
+  "data": "2026-12-14",
   "perguntas": [
     {
-      "categoria": "Carregamento",
-      "pergunta": "No ensaio do EVMag, que potência de carregamento DC traz de série o Leapmotor T03?",
+      "categoria": "Legislação",
+      "pergunta": "A maioria qualificada necessária para aprovar o Tesla Assisted Driving na UE exige, no mínimo, quantos Estados-Membros?",
       "opcoes": [
-        "60 kW",
-        "100 kW",
-        "45 kW",
-        "75 kW"
+        "10",
+        "15",
+        "18",
+        "21"
       ],
-      "certa": 2,
-      "explicacao": "O carregamento DC de 45 kW vem integrado no T03, enquanto no Dacia Spring é uma opção de 600€ e fica pelos 30 kW. O T03 tem bateria de 37,3 kWh e motor de 95 cavalos (70 kW).",
-      "titulo": "Leapmotor T03: o EV sem concorrência",
-      "url": "https://evmag.pt/leapmotor-t03-o-ev-sem-concorrencia/"
+      "certa": 1,
+      "explicacao": "Os Estados-Membros a favor têm ainda de representar pelo menos 65% da população da UE. Com a Alemanha e a França, o bloco favorável soma 14 Estados e 62,37%, nas contas do EVMag.",
+      "titulo": "Tesla Assisted Driving vai a votos em Bruxelas: três cenários",
+      "url": "https://evmag.pt/tesla-assisted-driving-votacao-cenarios/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Que contração da procura mundial de petróleo prevê a IEA para o conjunto de 2026?",
+      "opcoes": [
+        "0,5 milhões de barris por dia",
+        "1 milhão de barris por dia",
+        "1,5 milhões de barris por dia",
+        "2,7 milhões de barris por dia"
+      ],
+      "certa": 3,
+      "explicacao": "É a previsão do relatório de dezembro da IEA, publicado a 11 de dezembro. Para 2027, a agência prevê uma recuperação de 2,2 milhões de barris por dia, que mesmo assim deixa a procura abaixo do registado em 2025.",
+      "titulo": "Procura de petróleo cai em 2026 e a gasolina já sente os elétricos",
+      "url": "https://evmag.pt/procura-de-petroleo-cai-2026-iea/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Quantas unidades das duas edições de lançamento do Audi A2 e-tron estão destinadas a Portugal?",
+      "opcoes": [
+        "120",
+        "60",
+        "250",
+        "500"
+      ],
+      "certa": 0,
+      "explicacao": "A Launch custa 39.365 euros e a Launch Design 40.595 euros. As primeiras Launch Edition estão previstas para fevereiro de 2027.",
+      "titulo": "Audi A2 e-tron já se encomenda em Portugal desde 38.999 euros",
+      "url": "https://evmag.pt/audi-a2-e-tron-portugal-precos/"
     },
     {
       "categoria": "Tecnologia",
-      "pergunta": "Que autonomia WLTP em modo misto anuncia o Volvo EC40 Black Edition ensaiado pelo EVMag?",
+      "pergunta": "Qual é a capacidade usável da bateria LFP do Citroën ë-C3?",
       "opcoes": [
-        "573 km",
-        "412 km",
-        "480 km",
-        "655 km"
+        "37 kWh",
+        "54 kWh",
+        "44 kWh",
+        "60 kWh"
       ],
-      "certa": 0,
-      "explicacao": "A bateria de 82 kWh (79 utilizáveis) garante 573 km em modo misto e mais de 740 km só em cidade, segundo os números WLTP. Carrega de 10% a 80% em menos de meia hora, com até 175 kW em DC.",
-      "titulo": "Volvo EC40 Black Edition: o oposto de ser discreto",
-      "url": "https://evmag.pt/volvo-ec40-black-edition-o-oposto-de-ser-discreto/"
+      "certa": 2,
+      "explicacao": "A bateria alimenta um motor elétrico de 83 kW (113 cv) e aceita carregamento rápido até 100 kW. A autonomia WLTP oficial é de 320 km.",
+      "titulo": "Citroën ë-C3: custou, mas foi",
+      "url": "https://evmag.pt/citroen-e-c3-custou-mas-foi/"
     },
     {
       "categoria": "Indústria",
-      "pergunta": "Que garantia oferece a KGM para a bateria do Torres EVX?",
+      "pergunta": "Em que fábrica portuguesa da Stellantis é produzido o Citroën ë-Berlingo?",
       "opcoes": [
-        "5 anos ou 100 mil km",
-        "8 anos ou 160 mil km",
-        "12 anos ou 300 mil km",
-        "10 anos ou um milhão de km"
-      ],
-      "certa": 3,
-      "explicacao": "A KGM dá 7 anos de garantia a todo o veículo e mais 10 anos ou um milhão de quilómetros especificamente para a bateria, de 73,4 kWh.",
-      "titulo": "KGM Torres EVX: o regresso do sul-coreano esquecido",
-      "url": "https://evmag.pt/kgm-torres-evx-o-regresso-do-sul-coreano-esquecido/"
-    },
-    {
-      "categoria": "Tecnologia",
-      "pergunta": "Que autonomia WLTP oferece o Peugeot E-3008 com bateria de 73 kWh, segundo o ensaio do EVMag?",
-      "opcoes": [
-        "395 km",
-        "525 km",
-        "450 km",
-        "610 km"
+        "Ovar",
+        "Mangualde",
+        "Aveiro",
+        "Setúbal"
       ],
       "certa": 1,
-      "explicacao": "Com a bateria de 73 kWh, o E-3008 anuncia 525 km WLTP e carrega em DC até 160 kW. Há ainda uma versão Long Range com cerca de 700 km a partir de uma bateria de mais de 96 kWh.",
-      "titulo": "Peugeot E-3008: cordeiro em pele de lobo",
-      "url": "https://evmag.pt/peugeot-e-3008-cordeiro-em-pele-de-lobo/"
-    },
-    {
-      "categoria": "Carregamento",
-      "pergunta": "Qual é o limite de carregamento em corrente alternada (AC) do Dongfeng Box?",
-      "opcoes": [
-        "11 kW",
-        "22 kW",
-        "6,6 kW",
-        "3,7 kW"
-      ],
-      "certa": 2,
-      "explicacao": "O limite de 6,6 kW em AC não permite tirar partido dos carregadores trifásicos. Em DC, o Box carrega até 87,8 kW, com uma bateria LFP de 42 kWh.",
-      "titulo": "Dongfeng Box: uma caixinha de surpresas",
-      "url": "https://evmag.pt/dongfeng-box-uma-caixinha-de-surpresas/"
+      "explicacao": "A fábrica, onde o lendário «Dois Cavalos» inaugurou a linha de montagem em 1962, foi totalmente requalificada e modernizada pela Stellantis para produzir veículos elétricos.",
+      "titulo": "Citroën ë-Berlingo: conforto em família",
+      "url": "https://evmag.pt/citroen-e-berlingo-conforto-em-familia/"
     }
   ]
 }
