@@ -1,75 +1,75 @@
 {
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "perguntas": [
     {
-      "categoria": "Legislação",
-      "pergunta": "A maioria qualificada necessária para aprovar o Tesla Assisted Driving na UE exige, no mínimo, quantos Estados-Membros?",
+      "categoria": "Preços",
+      "pergunta": "Quanto passa a custar a versão de entrada do Alfa Romeo Junior Elettrica?",
       "opcoes": [
-        "10",
-        "15",
-        "18",
-        "21"
+        "38.990 euros",
+        "42.550 euros",
+        "46.200 euros",
+        "51.300 euros"
       ],
       "certa": 1,
-      "explicacao": "Os Estados-Membros a favor têm ainda de representar pelo menos 65% da população da UE. Com a Alemanha e a França, o bloco favorável soma 14 Estados e 62,37%, nas contas do EVMag.",
-      "titulo": "Tesla Assisted Driving vai a votos em Bruxelas: três cenários",
-      "url": "https://evmag.pt/tesla-assisted-driving-votacao-cenarios/"
+      "explicacao": "São mais 450 euros do que em junho. A renovação muda o interior e as jantes, mas não a mecânica: a bateria continua a ser de 54 kWh.",
+      "titulo": "Alfa Romeo Junior Elettrica muda o interior e ganha jantes novas",
+      "url": "https://evmag.pt/alfa-romeo-junior-elettrica-novo-interior/"
     },
     {
       "categoria": "Mercado",
-      "pergunta": "Que contração da procura mundial de petróleo prevê a IEA para o conjunto de 2026?",
+      "pergunta": "Que modelo lidera as vendas de automóveis em Portugal em 2026, somando todas as motorizações?",
       "opcoes": [
-        "0,5 milhões de barris por dia",
-        "1 milhão de barris por dia",
-        "1,5 milhões de barris por dia",
-        "2,7 milhões de barris por dia"
+        "Peugeot 2008",
+        "Renault Clio",
+        "Dacia Sandero",
+        "Tesla Model 3"
       ],
       "certa": 3,
-      "explicacao": "É a previsão do relatório de dezembro da IEA, publicado a 11 de dezembro. Para 2027, a agência prevê uma recuperação de 2,2 milhões de barris por dia, que mesmo assim deixa a procura abaixo do registado em 2025.",
-      "titulo": "Procura de petróleo cai em 2026 e a gasolina já sente os elétricos",
-      "url": "https://evmag.pt/procura-de-petroleo-cai-2026-iea/"
+      "explicacao": "O Tesla Model 3 ultrapassou o Peugeot 2008 em novembro e soma 6.793 matrículas desde janeiro. É a primeira vez que um elétrico é o carro mais vendido do país.",
+      "titulo": "2026: o ano em que os elétricos se tornaram mainstream",
+      "url": "https://evmag.pt/eletricos-em-2026-balanco-do-ano/"
     },
     {
-      "categoria": "Lançamentos",
-      "pergunta": "Quantas unidades das duas edições de lançamento do Audi A2 e-tron estão destinadas a Portugal?",
+      "categoria": "Legislação",
+      "pergunta": "Quando vai a Comissão Europeia adotar a decisão que autoriza o Tesla Assisted Driving na UE?",
       "opcoes": [
-        "120",
-        "60",
-        "250",
-        "500"
+        "Em janeiro",
+        "Ainda em dezembro",
+        "Em março",
+        "Só no verão"
       ],
       "certa": 0,
-      "explicacao": "A Launch custa 39.365 euros e a Launch Design 40.595 euros. As primeiras Launch Edition estão previstas para fevereiro de 2027.",
-      "titulo": "Audi A2 e-tron já se encomenda em Portugal desde 38.999 euros",
-      "url": "https://evmag.pt/audi-a2-e-tron-portugal-precos/"
+      "explicacao": "Os Estados-membros votaram a favor a 15 de dezembro, mas em Portugal o sistema só pode ser ativado depois da decisão formal e da publicação no Jornal Oficial.",
+      "titulo": "Estados-membros aprovam Tesla Assisted Driving",
+      "url": "https://evmag.pt/tesla-assisted-driving-aprovado-estados-membros/"
     },
     {
       "categoria": "Tecnologia",
-      "pergunta": "Qual é a capacidade usável da bateria LFP do Citroën ë-C3?",
+      "pergunta": "Segundo a Swiss Re, quantos menos sinistros com feridos causaram os robotáxis da Waymo do que os condutores humanos das mesmas zonas?",
       "opcoes": [
-        "37 kWh",
-        "54 kWh",
-        "44 kWh",
-        "60 kWh"
+        "40,8%",
+        "62,5%",
+        "95,2%",
+        "33,1%"
       ],
       "certa": 2,
-      "explicacao": "A bateria alimenta um motor elétrico de 83 kW (113 cv) e aceita carregamento rápido até 100 kW. A autonomia WLTP oficial é de 320 km.",
-      "titulo": "Citroën ë-C3: custou, mas foi",
-      "url": "https://evmag.pt/citroen-e-c3-custou-mas-foi/"
+      "explicacao": "O estudo analisou mais de 355 milhões de quilómetros sem ninguém ao volante em cinco cidades dos EUA. Nos danos materiais, a Waymo ficou 93,7% abaixo.",
+      "titulo": "Waymo: robotáxis têm 95% menos sinistros com feridos do que humanos",
+      "url": "https://evmag.pt/waymo-swiss-re-sinistros-robotaxis/"
     },
     {
-      "categoria": "Indústria",
-      "pergunta": "Em que fábrica portuguesa da Stellantis é produzido o Citroën ë-Berlingo?",
+      "categoria": "Carregamento",
+      "pergunta": "A partir de quanto custa a oferta de carregamento bidirecional da Renault e da Tohmo para prédios em França?",
       "opcoes": [
-        "Ovar",
-        "Mangualde",
-        "Aveiro",
-        "Setúbal"
+        "399 euros",
+        "799 euros",
+        "1.490 euros",
+        "2.490 euros"
       ],
       "certa": 1,
-      "explicacao": "A fábrica, onde o lendário «Dois Cavalos» inaugurou a linha de montagem em 1962, foi totalmente requalificada e modernizada pela Stellantis para produzir veículos elétricos.",
-      "titulo": "Citroën ë-Berlingo: conforto em família",
-      "url": "https://evmag.pt/citroen-e-berlingo-conforto-em-familia/"
+      "explicacao": "O condomínio não paga nada: só os coproprietários interessados. A Renault estima uma poupança de 120 euros por ano com o carro ligado 13 horas por dia.",
+      "titulo": "Renault leva o carregamento bidirecional aos prédios em França",
+      "url": "https://evmag.pt/carregamento-bidirecional-predios-renault/"
     }
   ]
 }
