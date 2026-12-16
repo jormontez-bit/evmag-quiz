@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-16",
+  "perguntas": [
+    {
+      "categoria": "Preços",
+      "pergunta": "Quanto vai custar por mês em Portugal, com IVA, a subscrição do Tesla Assisted Driving?",
+      "opcoes": [
+        "49 euros",
+        "149 euros",
+        "99 euros",
+        "199 euros"
+      ],
+      "certa": 2,
+      "explicacao": "O preço já foi publicado pela Tesla Portugal e o sistema só se vende por subscrição, sem compra definitiva. Recebem-no apenas os Tesla com computador HW4 ou posterior.",
+      "titulo": "Mais de 18 mil Tesla em Portugal à espera do Tesla Assisted Driving",
+      "url": "https://evmag.pt/tesla-assisted-driving-carros-hw4-portugal/"
+    },
+    {
+      "categoria": "Carregamento",
+      "pergunta": "Que cupão dá a Moeve, até 15 de janeiro de 2027, por cada carregamento de 10 euros ou mais pago com a app ou o cartão da marca?",
+      "opcoes": [
+        "3 euros",
+        "1 euro",
+        "5 euros",
+        "6 euros"
+      ],
+      "certa": 0,
+      "explicacao": "A campanha vale em qualquer ponto da rede pública, seja qual for o operador, e repete a mecânica da campanha de verão da Moeve.",
+      "titulo": "Moeve dá cupão de 3 euros por carregamento elétrico em toda a rede pública",
+      "url": "https://evmag.pt/moeve-cupao-carregamento-rede-publica/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Qual é a autonomia WLTP, ainda provisória, anunciada para o Mercedes-AMG GLC 53 elétrico?",
+      "opcoes": [
+        "480 km",
+        "540 km",
+        "710 km",
+        "621 km"
+      ],
+      "certa": 3,
+      "explicacao": "O SUV tem dois motores com 500 kW (680 cv) e uma bateria de 94 kWh, e carrega de 10 a 80% em 22 minutos, com picos até 330 kW.",
+      "titulo": "Mercedes-AMG GLC 53 elétrico: 680 cv, 94 kWh e até 621 km WLTP",
+      "url": "https://evmag.pt/mercedes-amg-glc-53-eletrico/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Quantos XPENG L03 foram matriculados em Portugal em novembro, o mês em que o modelo chegou ao país?",
+      "opcoes": [
+        "9",
+        "57",
+        "124",
+        "310"
+      ],
+      "certa": 1,
+      "explicacao": "Apresentado em Lisboa a 19 de novembro, o SUV coupé passou a ser a porta de entrada da gama XPENG, abaixo do G6 e do G9.",
+      "titulo": "XPENG L03 soma 57 matrículas no mês em que chegou a Portugal",
+      "url": "https://evmag.pt/eletricos-mais-vendidos-novembro-2026/"
+    },
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Quantas estrelas teve o Renault Twingo E-Tech nos testes de dezembro do Euro NCAP?",
+      "opcoes": [
+        "Uma",
+        "Duas",
+        "Três",
+        "Quatro"
+      ],
+      "certa": 1,
+      "explicacao": "Foi o único resultado abaixo das quatro estrelas entre os sete modelos avaliados. O citadino perdeu sobretudo na condução segura (33%) e na prevenção de colisões (43%).",
+      "titulo": "Renault Twingo fica com duas estrelas Euro NCAP",
+      "url": "https://evmag.pt/twingo-euro-ncap-duas-estrelas/"
+    }
+  ]
+}
