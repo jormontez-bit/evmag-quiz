@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-17",
+ "perguntas": [
+  {
+   "categoria": "Carregamento",
+   "pergunta": "Quantos postos tem o novo Supercharger da Tesla em Caldas da Rainha?",
+   "opcoes": [
+    "6",
+    "12",
+    "18",
+    "24"
+   ],
+   "certa": 1,
+   "explicacao": "A estação tem 12 postos até 250 kW no parque do E.Leclerc e é o primeiro Supercharger da marca na região Oeste, na A8 entre Lisboa e Leiria. Também aceita elétricos de outras marcas com tomada CCS.",
+   "titulo": "Tesla abre Supercharger de Caldas da Rainha e prepara mais 11",
+   "url": "https://evmag.pt/supercharger-caldas-da-rainha-tesla-proximos/"
+  },
+  {
+   "categoria": "Carregamento",
+   "pergunta": "No ensaio do EVMag ao Renault 5 E-TECH, qual é a potência máxima de carregamento em corrente contínua (DC)?",
+   "opcoes": [
+    "50 kW",
+    "150 kW",
+    "200 kW",
+    "100 kW"
+   ],
+   "certa": 3,
+   "explicacao": "O Renault 5 E-TECH carrega a um máximo de 11 kW em AC trifásico e 100 kW em DC. Todos os modelos da gama suportam V2L.",
+   "titulo": "Renault 5 E-TECH: unanimidade merecida",
+   "url": "https://evmag.pt/renault-5-e-tech-unanimidade-merecida/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Que autonomia WLTP anuncia o Polestar 2 (2024) ensaiado pelo EVMag?",
+   "opcoes": [
+    "Até 659 km",
+    "Até 480 km",
+    "Até 551 km",
+    "Até 740 km"
+   ],
+   "certa": 0,
+   "explicacao": "A versão Long Range Single Motor ganhou uma bateria de 82 kWh e um motor de 220 kW na traseira. No ensaio, fez mais de 1.200 quilómetros sem qualquer problema.",
+   "titulo": "Ensaio Polestar 2 (2024): mais argumentos num estradista de respeito",
+   "url": "https://evmag.pt/teste-polestar-2-2024-argumentos-estradista-respeito/"
+  },
+  {
+   "categoria": "Mercado",
+   "pergunta": "Que quota de mercado tiveram os carros 100% elétricos nos ligeiros de passageiros novos em Portugal, em novembro?",
+   "opcoes": [
+    "38,2%",
+    "29,8%",
+    "45,4%",
+    "52,6%"
+   ],
+   "certa": 2,
+   "explicacao": "Foram 8.364 carros elétricos, segundo a ACAP, o segundo melhor mês de sempre depois dos 47,7% de setembro. A Tesla voltou ao primeiro lugar, com 1.233 matrículas.",
+   "titulo": "Carros elétricos valem 45,4% do mercado e Tesla quase triplica em novembro",
+   "url": "https://evmag.pt/carros-eletricos-novembro-2026/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Quantos joules de impacto por baixo suporta a nova bateria Magazine 3.0 da GAC?",
+   "opcoes": [
+    "750",
+    "2.000",
+    "5.000",
+    "12.000"
+   ],
+   "certa": 1,
+   "explicacao": "A bateria tem sete camadas de proteção na zona inferior e suporta 2.000 joules, 13 vezes o mínimo de 150 joules exigido pela norma chinesa. Num ensaio com o CAERI, resistiu a uma granada de mão sem pegar fogo.",
+   "titulo": "Bateria Magazine 3.0 da GAC resiste a granada",
+   "url": "https://evmag.pt/bateria-magazine-3-gac-granada/"
+  }
+ ]
+}
