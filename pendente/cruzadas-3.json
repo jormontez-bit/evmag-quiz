@@ -1,0 +1,26 @@
+{
+ "edicao": 3,
+ "periodo": "14 a 18 de dezembro de 2026",
+ "palavras": [
+  {"palavra": "Suécia", "pista": "País nórdico que pediu à UE para votar contra o Tesla Assisted Driving", "url": "https://evmag.pt/tesla-assisted-driving-votacao-cenarios/"},
+  {"palavra": "Barril", "pista": "Unidade de medida do petróleo; a IEA prevê que a procura caia 2,7 milhões destes por dia em 2026", "url": "https://evmag.pt/procura-de-petroleo-cai-2026-iea/"},
+  {"palavra": "Ingolstadt", "pista": "Cidade da Baviera, casa da Audi, onde é produzido o novo A2 e-tron", "url": "https://evmag.pt/audi-a2-e-tron-portugal-precos/"},
+  {"palavra": "Vela", "pista": "Desporto náutico que inspira a Edizione Luna Rossa do Alfa Romeo Junior Elettrica", "url": "https://evmag.pt/alfa-romeo-junior-elettrica-novo-interior/"},
+  {"palavra": "Ormuz", "pista": "Estreito do golfo Pérsico cujo fecho pelo Irão pôs o gasóleo acima dos 2 euros em 2026", "url": "https://evmag.pt/eletricos-em-2026-balanco-do-ano/"},
+  {"palavra": "Suíça", "pista": "País alpino da resseguradora que concluiu que os robotáxis da Waymo têm 95% menos sinistros com feridos do que os humanos", "url": "https://evmag.pt/waymo-swiss-re-sinistros-robotaxis/"},
+  {"palavra": "Condomínio", "pista": "Conjunto dos donos de um prédio; na oferta de carregamento bidirecional da Renault em França, não paga nada", "url": "https://evmag.pt/carregamento-bidirecional-predios-renault/"},
+  {"palavra": "Cupão", "pista": "Vale de desconto; a Moeve dá um de 3 euros por cada carregamento de 10 euros ou mais", "url": "https://evmag.pt/moeve-cupao-carregamento-rede-publica/"},
+  {"palavra": "Estrela", "pista": "Unidade da classificação Euro NCAP; o Renault Twingo E-Tech ficou só com duas", "url": "https://evmag.pt/twingo-euro-ncap-duas-estrelas/"},
+  {"palavra": "Oeste", "pista": "Região das Caldas da Rainha, que acaba de receber o primeiro Supercharger da Tesla", "url": "https://evmag.pt/supercharger-caldas-da-rainha-tesla-proximos/"},
+  {"palavra": "Simulador", "pista": "Aparelho que imita a condução real; é nele que Noah Monteiro fará grande parte do trabalho na academia da Jaguar na Fórmula E", "url": "https://evmag.pt/jaguar-tcs-racing-academy-noah-monteiro/"},
+  {"palavra": "Maubeuge", "pista": "Cidade do norte de França de cuja fábrica sai o Renault Kangoo elétrico", "url": "https://evmag.pt/renault-kangoo-eletrico-52-kwh-precos/"},
+  {"palavra": "Ânodo", "pista": "Elétrodo negativo de uma bateria de iões de lítio, quase sempre de grafite"},
+  {"palavra": "Cobalto", "pista": "Metal dos cátodos NMC, extraído sobretudo na República Democrática do Congo"},
+  {"palavra": "Sódio", "pista": "Metal alcalino do sal de cozinha que dá nome a baterias alternativas às de lítio"},
+  {"palavra": "Watt", "pista": "Unidade de potência, com o nome do inventor escocês que aperfeiçoou a máquina a vapor"},
+  {"palavra": "Rotor", "pista": "Parte que gira dentro de um motor elétrico"},
+  {"palavra": "Tensão", "pista": "Diferença de potencial elétrico, medida em volts"},
+  {"palavra": "Íman", "pista": "Peça com campo magnético permanente; nos motores síncronos leva muitas vezes neodímio"},
+  {"palavra": "Posto", "pista": "Estação de carregamento na via pública, com uma ou mais tomadas"}
+ ]
+}
