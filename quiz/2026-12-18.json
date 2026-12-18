@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-18",
+ "perguntas": [
+  {
+   "categoria": "Fórmula E",
+   "pergunta": "Noah Monteiro entrou no grupo fundador da academia de que equipa de Fórmula E?",
+   "opcoes": [
+    "Porsche",
+    "Jaguar TCS Racing",
+    "Nissan",
+    "Mahindra"
+   ],
+   "certa": 1,
+   "explicacao": "O piloto português, de 17 anos, junta-se a Fernando Barrichello e a Maya Weug na Jaguar TCS Racing Academy, apresentada a 16 de dezembro. Grande parte do trabalho vai ser feito no simulador, com os engenheiros e analistas da equipa.",
+   "titulo": "Noah Monteiro entra na academia da Jaguar TCS Racing na Fórmula E",
+   "url": "https://evmag.pt/jaguar-tcs-racing-academy-noah-monteiro/"
+  },
+  {
+   "categoria": "Mercado",
+   "pergunta": "Quantos carros elétricos usados importados foram matriculados em Portugal em novembro, segundo a UVE?",
+   "opcoes": [
+    "2.450",
+    "3.150",
+    "4.102",
+    "5.300"
+   ],
+   "certa": 2,
+   "explicacao": "É o máximo de 2026, acima dos 4.011 de outubro. Até novembro, as importações somam 36.234 elétricos usados, mais 41% do que em todo o ano de 2025.",
+   "titulo": "Carros elétricos usados: importações batem novo máximo em novembro",
+   "url": "https://evmag.pt/carros-eletricos-usados-importacoes-novembro/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Qual é a capacidade da nova bateria do Renault Kangoo elétrico?",
+   "opcoes": [
+    "52 kWh",
+    "40 kWh",
+    "64 kWh",
+    "75 kWh"
+   ],
+   "certa": 0,
+   "explicacao": "É a mesma bateria NMC das versões de 52 kWh do Renault 5 e do Renault 4 E-Tech, e a autonomia anunciada chega aos 354 km WLTP, ainda a aguardar homologação. Os preços começam nos 35.880 euros.",
+   "titulo": "Renault Kangoo elétrico ganha bateria de 52 kWh e até 354 km WLTP",
+   "url": "https://evmag.pt/renault-kangoo-eletrico-52-kwh-precos/"
+  },
+  {
+   "categoria": "Mercado",
+   "pergunta": "Que modelo foi o carro novo mais vendido em França em novembro, com qualquer motorização?",
+   "opcoes": [
+    "Peugeot 208",
+    "Renault Clio",
+    "Citroën C3",
+    "Tesla Model Y"
+   ],
+   "certa": 3,
+   "explicacao": "O Model Y somou 8.692 matrículas, à frente do Peugeot 208 (6.525) e do Citroën C3 (5.458). No total, a Tesla matriculou 9.211 carros em França, contra 1.591 em novembro de 2025.",
+   "titulo": "Tesla na Europa: França dispara e Noruega trava em novembro",
+   "url": "https://evmag.pt/tesla-na-europa-novembro-franca-noruega/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Quanto tempo depois de detetar o rebentamento de um pneu pode entrar em ação o novo controlo de estabilidade da Leapmotor?",
+   "opcoes": [
+    "50 milissegundos",
+    "2 segundos",
+    "500 milissegundos",
+    "5 segundos"
+   ],
+   "certa": 2,
+   "explicacao": "O sistema trava cada roda em separado e corrige o binário da direção para contrariar a força que puxa o carro para o lado do pneu danificado. Dá o melhor resultado entre os 60 e os 140 km/h.",
+   "titulo": "Leapmotor trava roda a roda para segurar o carro num rebentamento de pneu",
+   "url": "https://evmag.pt/leapmotor-controlo-estabilidade-rebentamento-pneu/"
+  }
+ ]
+}
