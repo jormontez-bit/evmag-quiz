@@ -1,75 +1,75 @@
 {
- "data": "2026-12-18",
+ "data": "2026-12-19",
  "perguntas": [
   {
-   "categoria": "Fórmula E",
-   "pergunta": "Noah Monteiro entrou no grupo fundador da academia de que equipa de Fórmula E?",
+   "categoria": "Mercado",
+   "pergunta": "Segundo a Cox Automotive, que parte dos carros novos vendidos no Reino Unido em 2027 poderá ser de marcas chinesas?",
    "opcoes": [
-    "Porsche",
-    "Jaguar TCS Racing",
-    "Nissan",
-    "Mahindra"
+    "Um em cada dez",
+    "Um em cada quatro",
+    "Metade",
+    "Três em cada quatro"
    ],
    "certa": 1,
-   "explicacao": "O piloto português, de 17 anos, junta-se a Fernando Barrichello e a Maya Weug na Jaguar TCS Racing Academy, apresentada a 16 de dezembro. Grande parte do trabalho vai ser feito no simulador, com os engenheiros e analistas da equipa.",
-   "titulo": "Noah Monteiro entra na academia da Jaguar TCS Racing na Fórmula E",
-   "url": "https://evmag.pt/jaguar-tcs-racing-academy-noah-monteiro/"
+   "explicacao": "A previsão de base dá às marcas chinesas 25,16% do mercado britânico em 2027, contra 4,8% em 2024. Philip Nothard, da Cox Automotive, vê o Reino Unido como «um indicador precoce do que pode acontecer no resto da Europa».",
+   "titulo": "Reino Unido antecipa avanço das marcas chinesas na Europa",
+   "url": "https://evmag.pt/marcas-chinesas-europa-reino-unido-cox-automotive/"
   },
   {
-   "categoria": "Mercado",
-   "pergunta": "Quantos carros elétricos usados importados foram matriculados em Portugal em novembro, segundo a UVE?",
+   "categoria": "Legislação",
+   "pergunta": "Depois da atualização validada a 3 de novembro, que margem acima do limite de velocidade permite o Tesla Assisted Driving?",
    "opcoes": [
-    "2.450",
-    "3.150",
-    "4.102",
-    "5.300"
-   ],
-   "certa": 2,
-   "explicacao": "É o máximo de 2026, acima dos 4.011 de outubro. Até novembro, as importações somam 36.234 elétricos usados, mais 41% do que em todo o ano de 2025.",
-   "titulo": "Carros elétricos usados: importações batem novo máximo em novembro",
-   "url": "https://evmag.pt/carros-eletricos-usados-importacoes-novembro/"
-  },
-  {
-   "categoria": "Lançamentos",
-   "pergunta": "Qual é a capacidade da nova bateria do Renault Kangoo elétrico?",
-   "opcoes": [
-    "52 kWh",
-    "40 kWh",
-    "64 kWh",
-    "75 kWh"
+    "10%",
+    "20%",
+    "30%",
+    "40%"
    ],
    "certa": 0,
-   "explicacao": "É a mesma bateria NMC das versões de 52 kWh do Renault 5 e do Renault 4 E-Tech, e a autonomia anunciada chega aos 354 km WLTP, ainda a aguardar homologação. Os preços começam nos 35.880 euros.",
-   "titulo": "Renault Kangoo elétrico ganha bateria de 52 kWh e até 354 km WLTP",
-   "url": "https://evmag.pt/renault-kangoo-eletrico-52-kwh-precos/"
+   "explicacao": "Na versão homologada pelo RDW a 10 de abril, a margem podia chegar a 50%. Numa zona de 30 km/h, o carro passa a não ultrapassar os 33 km/h.",
+   "titulo": "Tesla Assisted Driving: Bruxelas quer alterações antes de votar",
+   "url": "https://evmag.pt/tesla-assisted-driving-alteracoes-bruxelas/"
+  },
+  {
+   "categoria": "Indústria",
+   "pergunta": "Quando deixam o Ford Explorer e o Ford Capri elétricos de ser fabricados em Colónia?",
+   "opcoes": [
+    "Dezembro de 2026",
+    "Junho de 2027",
+    "Junho de 2028",
+    "Junho de 2030"
+   ],
+   "certa": 2,
+   "explicacao": "A Ford vai acabar com toda a produção automóvel na fábrica alemã, a única onde são construídos os dois modelos, e eliminar 2.300 postos de trabalho. Os sucessores serão produzidos em Valência.",
+   "titulo": "Ford Explorer e Capri deixam de ser fabricados em Colónia em 2028",
+   "url": "https://evmag.pt/ford-explorer-e-capri-colonia-2028/"
   },
   {
    "categoria": "Mercado",
-   "pergunta": "Que modelo foi o carro novo mais vendido em França em novembro, com qualquer motorização?",
+   "pergunta": "Que modelo foi eleito Carro Frota do Ano na 22.ª edição dos Prémios Carro Frota, promovidos pela Ayvens?",
    "opcoes": [
-    "Peugeot 208",
-    "Renault Clio",
-    "Citroën C3",
-    "Tesla Model Y"
+    "Škoda Elroq",
+    "BMW iX1 eDrive20",
+    "Renault 5 E-Tech",
+    "Kia EV3"
    ],
-   "certa": 3,
-   "explicacao": "O Model Y somou 8.692 matrículas, à frente do Peugeot 208 (6.525) e do Citroën C3 (5.458). No total, a Tesla matriculou 9.211 carros em França, contra 1.591 em novembro de 2025.",
-   "titulo": "Tesla na Europa: França dispara e Noruega trava em novembro",
-   "url": "https://evmag.pt/tesla-na-europa-novembro-franca-noruega/"
+   "certa": 1,
+   "explicacao": "Na 22.ª edição, todos os segmentos foram conquistados por modelos 100% elétricos. O Prémio Revelação, uma distinção nova, foi atribuído ao BYD Sealion 7.",
+   "titulo": "Frota automóvel: o veículo é apenas o ponto de partida",
+   "url": "https://evmag.pt/frota-automovel-o-veiculo-e-apenas-o-ponto-de-partida/"
   },
   {
-   "categoria": "Tecnologia",
-   "pergunta": "Quanto tempo depois de detetar o rebentamento de um pneu pode entrar em ação o novo controlo de estabilidade da Leapmotor?",
+   "categoria": "Mercado",
+   "pergunta": "Segundo a SIVA, quanto tempo espera um cliente português por um Volkswagen ID. Polo encomendado hoje?",
    "opcoes": [
-    "50 milissegundos",
-    "2 segundos",
-    "500 milissegundos",
-    "5 segundos"
+    "Cerca de oito meses",
+    "Cerca de um ano",
+    "Mais de um ano e meio",
+    "Menos de cinco meses"
    ],
-   "certa": 2,
-   "explicacao": "O sistema trava cada roda em separado e corrige o binário da direção para contrariar a força que puxa o carro para o lado do pneu danificado. Dá o melhor resultado entre os 60 e os 140 km/h.",
-   "titulo": "Leapmotor trava roda a roda para segurar o carro num rebentamento de pneu",
-   "url": "https://evmag.pt/leapmotor-controlo-estabilidade-rebentamento-pneu/"
+   "certa": 3,
+   "explicacao": "Na Alemanha, a espera pelo mesmo elétrico chega aos 16 meses, segundo a análise da Carwow publicada pelo Handelsblatt. A SIVA diz que «já antecipávamos esta procura».",
+   "titulo": "Prazos de entrega do ID. Polo em Portugal ficam abaixo dos cinco meses",
+   "url": "https://evmag.pt/prazos-de-entrega-id-polo-portugal/"
   }
  ]
 }

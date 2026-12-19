@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-19",
+ "perguntas": [
+  {
+   "categoria": "Mercado",
+   "pergunta": "Segundo a Cox Automotive, que parte dos carros novos vendidos no Reino Unido em 2027 poderá ser de marcas chinesas?",
+   "opcoes": [
+    "Um em cada dez",
+    "Um em cada quatro",
+    "Metade",
+    "Três em cada quatro"
+   ],
+   "certa": 1,
+   "explicacao": "A previsão de base dá às marcas chinesas 25,16% do mercado britânico em 2027, contra 4,8% em 2024. Philip Nothard, da Cox Automotive, vê o Reino Unido como «um indicador precoce do que pode acontecer no resto da Europa».",
+   "titulo": "Reino Unido antecipa avanço das marcas chinesas na Europa",
+   "url": "https://evmag.pt/marcas-chinesas-europa-reino-unido-cox-automotive/"
+  },
+  {
+   "categoria": "Legislação",
+   "pergunta": "Depois da atualização validada a 3 de novembro, que margem acima do limite de velocidade permite o Tesla Assisted Driving?",
+   "opcoes": [
+    "10%",
+    "20%",
+    "30%",
+    "40%"
+   ],
+   "certa": 0,
+   "explicacao": "Na versão homologada pelo RDW a 10 de abril, a margem podia chegar a 50%. Numa zona de 30 km/h, o carro passa a não ultrapassar os 33 km/h.",
+   "titulo": "Tesla Assisted Driving: Bruxelas quer alterações antes de votar",
+   "url": "https://evmag.pt/tesla-assisted-driving-alteracoes-bruxelas/"
+  },
+  {
+   "categoria": "Indústria",
+   "pergunta": "Quando deixam o Ford Explorer e o Ford Capri elétricos de ser fabricados em Colónia?",
+   "opcoes": [
+    "Dezembro de 2026",
+    "Junho de 2027",
+    "Junho de 2028",
+    "Junho de 2030"
+   ],
+   "certa": 2,
+   "explicacao": "A Ford vai acabar com toda a produção automóvel na fábrica alemã, a única onde são construídos os dois modelos, e eliminar 2.300 postos de trabalho. Os sucessores serão produzidos em Valência.",
+   "titulo": "Ford Explorer e Capri deixam de ser fabricados em Colónia em 2028",
+   "url": "https://evmag.pt/ford-explorer-e-capri-colonia-2028/"
+  },
+  {
+   "categoria": "Mercado",
+   "pergunta": "Que modelo foi eleito Carro Frota do Ano na 22.ª edição dos Prémios Carro Frota, promovidos pela Ayvens?",
+   "opcoes": [
+    "Škoda Elroq",
+    "BMW iX1 eDrive20",
+    "Renault 5 E-Tech",
+    "Kia EV3"
+   ],
+   "certa": 1,
+   "explicacao": "Na 22.ª edição, todos os segmentos foram conquistados por modelos 100% elétricos. O Prémio Revelação, uma distinção nova, foi atribuído ao BYD Sealion 7.",
+   "titulo": "Frota automóvel: o veículo é apenas o ponto de partida",
+   "url": "https://evmag.pt/frota-automovel-o-veiculo-e-apenas-o-ponto-de-partida/"
+  },
+  {
+   "categoria": "Mercado",
+   "pergunta": "Segundo a SIVA, quanto tempo espera um cliente português por um Volkswagen ID. Polo encomendado hoje?",
+   "opcoes": [
+    "Cerca de oito meses",
+    "Cerca de um ano",
+    "Mais de um ano e meio",
+    "Menos de cinco meses"
+   ],
+   "certa": 3,
+   "explicacao": "Na Alemanha, a espera pelo mesmo elétrico chega aos 16 meses, segundo a análise da Carwow publicada pelo Handelsblatt. A SIVA diz que «já antecipávamos esta procura».",
+   "titulo": "Prazos de entrega do ID. Polo em Portugal ficam abaixo dos cinco meses",
+   "url": "https://evmag.pt/prazos-de-entrega-id-polo-portugal/"
+  }
+ ]
+}
