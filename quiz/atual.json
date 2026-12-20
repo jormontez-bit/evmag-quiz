@@ -1,75 +1,75 @@
 {
- "data": "2026-12-19",
+ "data": "2026-12-20",
  "perguntas": [
   {
-   "categoria": "Mercado",
-   "pergunta": "Segundo a Cox Automotive, que parte dos carros novos vendidos no Reino Unido em 2027 poderá ser de marcas chinesas?",
+   "categoria": "Preços",
+   "pergunta": "Por quanto se pode encomendar o Opel Corsa GSE em Portugal, no preço de campanha válido até 31 de dezembro?",
    "opcoes": [
-    "Um em cada dez",
-    "Um em cada quatro",
-    "Metade",
-    "Três em cada quatro"
+    "34.990 euros",
+    "39.990 euros",
+    "46.990 euros",
+    "52.990 euros"
    ],
    "certa": 1,
-   "explicacao": "A previsão de base dá às marcas chinesas 25,16% do mercado britânico em 2027, contra 4,8% em 2024. Philip Nothard, da Cox Automotive, vê o Reino Unido como «um indicador precoce do que pode acontecer no resto da Europa».",
-   "titulo": "Reino Unido antecipa avanço das marcas chinesas na Europa",
-   "url": "https://evmag.pt/marcas-chinesas-europa-reino-unido-cox-automotive/"
+   "explicacao": "Sem campanha, o preço de venda recomendado é de 42.740 euros, e com 1.353 euros de custos e serviços o preço final fica em 41.343 euros. Com 207 kW (281 cv), é o Corsa de produção mais potente que a Opel alguma vez fez.",
+   "titulo": "Opel Corsa GSE chega a Portugal por 39.990 euros com 281 cv",
+   "url": "https://evmag.pt/opel-corsa-gse-chega-a-portugal/"
   },
   {
-   "categoria": "Legislação",
-   "pergunta": "Depois da atualização validada a 3 de novembro, que margem acima do limite de velocidade permite o Tesla Assisted Driving?",
+   "categoria": "Carregamento",
+   "pergunta": "Entre 12 e 28 de novembro, que percentagem das tomadas da rede pública de carregamento esteve, em média, fora de serviço?",
    "opcoes": [
-    "10%",
-    "20%",
-    "30%",
-    "40%"
-   ],
-   "certa": 0,
-   "explicacao": "Na versão homologada pelo RDW a 10 de abril, a margem podia chegar a 50%. Numa zona de 30 km/h, o carro passa a não ultrapassar os 33 km/h.",
-   "titulo": "Tesla Assisted Driving: Bruxelas quer alterações antes de votar",
-   "url": "https://evmag.pt/tesla-assisted-driving-alteracoes-bruxelas/"
-  },
-  {
-   "categoria": "Indústria",
-   "pergunta": "Quando deixam o Ford Explorer e o Ford Capri elétricos de ser fabricados em Colónia?",
-   "opcoes": [
-    "Dezembro de 2026",
-    "Junho de 2027",
-    "Junho de 2028",
-    "Junho de 2030"
+    "0,6%",
+    "3,6%",
+    "6,3%",
+    "26,3%"
    ],
    "certa": 2,
-   "explicacao": "A Ford vai acabar com toda a produção automóvel na fábrica alemã, a única onde são construídos os dois modelos, e eliminar 2.300 postos de trabalho. Os sucessores serão produzidos em Valência.",
-   "titulo": "Ford Explorer e Capri deixam de ser fabricados em Colónia em 2028",
-   "url": "https://evmag.pt/ford-explorer-e-capri-colonia-2028/"
+   "explicacao": "O valor equivale a 1.158 das cerca de 18.250 tomadas ligadas à plataforma gerida pela MOBI.E. Juntando as que não comunicavam com a plataforma, 13,6% não tinham funcionamento garantido.",
+   "titulo": "Rede pública teve 6,3% das tomadas fora de serviço em novembro",
+   "url": "https://evmag.pt/tomadas-fora-de-servico-rede-publica/"
   },
   {
-   "categoria": "Mercado",
-   "pergunta": "Que modelo foi eleito Carro Frota do Ano na 22.ª edição dos Prémios Carro Frota, promovidos pela Ayvens?",
+   "categoria": "Fórmula E",
+   "pergunta": "Que potência máxima tem o Gen4, o novo carro da Fórmula E que se estreia na Cidade do México?",
    "opcoes": [
-    "Škoda Elroq",
-    "BMW iX1 eDrive20",
-    "Renault 5 E-Tech",
-    "Kia EV3"
+    "400 kW",
+    "500 kW",
+    "600 kW",
+    "800 kW"
    ],
-   "certa": 1,
-   "explicacao": "Na 22.ª edição, todos os segmentos foram conquistados por modelos 100% elétricos. O Prémio Revelação, uma distinção nova, foi atribuído ao BYD Sealion 7.",
-   "titulo": "Frota automóvel: o veículo é apenas o ponto de partida",
-   "url": "https://evmag.pt/frota-automovel-o-veiculo-e-apenas-o-ponto-de-partida/"
+   "certa": 2,
+   "explicacao": "Os 600 kW, mais de 815 cv, ficam para a qualificação e para o Attack Mode. Em modo de corrida, os pilotos passam a ter 450 kW, mais 50% do que no Gen3 Evo.",
+   "titulo": "Gen4: o que muda no carro da Fórmula E que se estreia no México",
+   "url": "https://evmag.pt/gen4-formula-e-o-que-muda/"
   },
   {
-   "categoria": "Mercado",
-   "pergunta": "Segundo a SIVA, quanto tempo espera um cliente português por um Volkswagen ID. Polo encomendado hoje?",
+   "categoria": "Carregamento",
+   "pergunta": "Que operador, dono da maior rede de carregamento do país, juntou uma em cada quatro avarias da contagem?",
    "opcoes": [
-    "Cerca de oito meses",
-    "Cerca de um ano",
-    "Mais de um ano e meio",
-    "Menos de cinco meses"
+    "EDP",
+    "Power Dot",
+    "Atlante",
+    "Galp"
    ],
    "certa": 3,
-   "explicacao": "Na Alemanha, a espera pelo mesmo elétrico chega aos 16 meses, segundo a análise da Carwow publicada pelo Handelsblatt. A SIVA diz que «já antecipávamos esta procura».",
-   "titulo": "Prazos de entrega do ID. Polo em Portugal ficam abaixo dos cinco meses",
-   "url": "https://evmag.pt/prazos-de-entrega-id-polo-portugal/"
+   "explicacao": "Com cerca de 4.000 tomadas, a Galp teve em média 8% das tomadas paradas. No outro extremo, a Wowplug ficou nos 0,9%.",
+   "titulo": "Rede pública teve 6,3% das tomadas fora de serviço em novembro",
+   "url": "https://evmag.pt/tomadas-fora-de-servico-rede-publica/"
+  },
+  {
+   "categoria": "Fórmula E",
+   "pergunta": "Que marca passa a fornecer os pneus da Fórmula E com o Gen4?",
+   "opcoes": [
+    "Bridgestone",
+    "Michelin",
+    "Pirelli",
+    "Continental"
+   ],
+   "certa": 0,
+   "explicacao": "É o primeiro fornecedor novo na história da Fórmula E, com um pneu ranhurado para todo o tempo e outro para chuva intensa.",
+   "titulo": "Gen4: o que muda no carro da Fórmula E que se estreia no México",
+   "url": "https://evmag.pt/gen4-formula-e-o-que-muda/"
   }
  ]
 }

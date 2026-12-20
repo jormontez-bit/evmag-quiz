@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-20",
+ "perguntas": [
+  {
+   "categoria": "Preços",
+   "pergunta": "Por quanto se pode encomendar o Opel Corsa GSE em Portugal, no preço de campanha válido até 31 de dezembro?",
+   "opcoes": [
+    "34.990 euros",
+    "39.990 euros",
+    "46.990 euros",
+    "52.990 euros"
+   ],
+   "certa": 1,
+   "explicacao": "Sem campanha, o preço de venda recomendado é de 42.740 euros, e com 1.353 euros de custos e serviços o preço final fica em 41.343 euros. Com 207 kW (281 cv), é o Corsa de produção mais potente que a Opel alguma vez fez.",
+   "titulo": "Opel Corsa GSE chega a Portugal por 39.990 euros com 281 cv",
+   "url": "https://evmag.pt/opel-corsa-gse-chega-a-portugal/"
+  },
+  {
+   "categoria": "Carregamento",
+   "pergunta": "Entre 12 e 28 de novembro, que percentagem das tomadas da rede pública de carregamento esteve, em média, fora de serviço?",
+   "opcoes": [
+    "0,6%",
+    "3,6%",
+    "6,3%",
+    "26,3%"
+   ],
+   "certa": 2,
+   "explicacao": "O valor equivale a 1.158 das cerca de 18.250 tomadas ligadas à plataforma gerida pela MOBI.E. Juntando as que não comunicavam com a plataforma, 13,6% não tinham funcionamento garantido.",
+   "titulo": "Rede pública teve 6,3% das tomadas fora de serviço em novembro",
+   "url": "https://evmag.pt/tomadas-fora-de-servico-rede-publica/"
+  },
+  {
+   "categoria": "Fórmula E",
+   "pergunta": "Que potência máxima tem o Gen4, o novo carro da Fórmula E que se estreia na Cidade do México?",
+   "opcoes": [
+    "400 kW",
+    "500 kW",
+    "600 kW",
+    "800 kW"
+   ],
+   "certa": 2,
+   "explicacao": "Os 600 kW, mais de 815 cv, ficam para a qualificação e para o Attack Mode. Em modo de corrida, os pilotos passam a ter 450 kW, mais 50% do que no Gen3 Evo.",
+   "titulo": "Gen4: o que muda no carro da Fórmula E que se estreia no México",
+   "url": "https://evmag.pt/gen4-formula-e-o-que-muda/"
+  },
+  {
+   "categoria": "Carregamento",
+   "pergunta": "Que operador, dono da maior rede de carregamento do país, juntou uma em cada quatro avarias da contagem?",
+   "opcoes": [
+    "EDP",
+    "Power Dot",
+    "Atlante",
+    "Galp"
+   ],
+   "certa": 3,
+   "explicacao": "Com cerca de 4.000 tomadas, a Galp teve em média 8% das tomadas paradas. No outro extremo, a Wowplug ficou nos 0,9%.",
+   "titulo": "Rede pública teve 6,3% das tomadas fora de serviço em novembro",
+   "url": "https://evmag.pt/tomadas-fora-de-servico-rede-publica/"
+  },
+  {
+   "categoria": "Fórmula E",
+   "pergunta": "Que marca passa a fornecer os pneus da Fórmula E com o Gen4?",
+   "opcoes": [
+    "Bridgestone",
+    "Michelin",
+    "Pirelli",
+    "Continental"
+   ],
+   "certa": 0,
+   "explicacao": "É o primeiro fornecedor novo na história da Fórmula E, com um pneu ranhurado para todo o tempo e outro para chuva intensa.",
+   "titulo": "Gen4: o que muda no carro da Fórmula E que se estreia no México",
+   "url": "https://evmag.pt/gen4-formula-e-o-que-muda/"
+  }
+ ]
+}
