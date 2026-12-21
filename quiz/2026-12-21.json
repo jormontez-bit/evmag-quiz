@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-21",
+ "perguntas": [
+  {
+   "categoria": "Carregamento",
+   "pergunta": "Quantos carregadores tem o projeto-piloto de carregamento lento na rua inaugurado em Coruche?",
+   "opcoes": [
+    "Dois",
+    "Oito",
+    "Cinco",
+    "Quinze"
+   ],
+   "certa": 2,
+   "explicacao": "São cinco os carregadores instalados em Coruche e cada um serve dois lugares, num total de dez. Os cabos passam dentro do lancil e uma unidade central ajusta a carga ao que a rede elétrica local aguenta.",
+   "titulo": "Coruche testa carregamento lento na rua para quem não tem garagem",
+   "url": "https://evmag.pt/carregamento-lento-na-rua-coruche/"
+  },
+  {
+   "categoria": "Indústria",
+   "pergunta": "Quantos carros da BYD arderam no porto de Gijón, na madrugada de 20 de dezembro, segundo o balanço provisório?",
+   "opcoes": [
+    "255",
+    "90",
+    "600",
+    "1.200"
+   ],
+   "certa": 0,
+   "explicacao": "Arderam 255 carros da BYD e cerca de 70 ficaram amolgados, num balanço provisório e sem feridos. A causa do incêndio está a ser investigada pela Guardia Civil.",
+   "titulo": "BYD em Gijón: 255 carros ardem no porto e imagens mostram híbridos",
+   "url": "https://evmag.pt/carros-da-byd-ardem-em-gijon/"
+  },
+  {
+   "categoria": "Carregamento",
+   "pergunta": "Quantos modelos elétricos da Volvo são compatíveis com os Superchargers da Tesla através da app Volvo Cars?",
+   "opcoes": [
+    "Dois",
+    "Quatro",
+    "Oito",
+    "Seis"
+   ],
+   "certa": 3,
+   "explicacao": "A lista reúne EX30, EX40, EC40, EX60, EX90 e ES90, que carregam sem adaptador porque trazem de fábrica a tomada CCS2. O custo entra na fatura habitual do Volvo Public Charging Service.",
+   "titulo": "Volvo já carrega nos Superchargers da Tesla em Portugal através da app",
+   "url": "https://evmag.pt/superchargers-da-tesla-volvo-app-portugal/"
+  },
+  {
+   "categoria": "Preços",
+   "pergunta": "Por quanto foi anunciado o novo Dacia Spring em Portugal, na versão de entrada Expression?",
+   "opcoes": [
+    "13.900 euros",
+    "17.900 euros",
+    "22.900 euros",
+    "26.900 euros"
+   ],
+   "certa": 1,
+   "explicacao": "O novo Spring custa 17.900 euros na versão Expression e 19.400 na Journey, e passa a ser fabricado em Novo Mesto, na Eslovénia, com uma bateria LFP de 27,5 kWh e 250 km de autonomia WLTP.",
+   "titulo": "Carros elétricos que chegam em 2027: há para todos os gostos",
+   "url": "https://evmag.pt/carros-eletricos-que-chegam-em-2027/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Entre os oito elétricos que chegam em 2027 a Portugal com preço já anunciado, qual é o mais caro?",
+   "opcoes": [
+    "Škoda Peaq",
+    "BMW iX4",
+    "Peugeot E-208 GTi",
+    "BMW iX5"
+   ],
+   "certa": 3,
+   "explicacao": "A lista vai dos 17.900 euros do Dacia Spring aos 96.500 do BMW iX5, que fica para a primavera. A versão 60 xDrive soma 578 cv e carrega dos 10 aos 80% em 22 minutos.",
+   "titulo": "Carros elétricos que chegam em 2027: há para todos os gostos",
+   "url": "https://evmag.pt/carros-eletricos-que-chegam-em-2027/"
+  }
+ ]
+}
