@@ -1,75 +1,50 @@
 {
- "data": "2026-12-21",
+ "data": "2026-12-22",
  "perguntas": [
   {
-   "categoria": "Carregamento",
-   "pergunta": "Quantos carregadores tem o projeto-piloto de carregamento lento na rua inaugurado em Coruche?",
-   "opcoes": [
-    "Dois",
-    "Oito",
-    "Cinco",
-    "Quinze"
-   ],
+   "categoria": "Mercado",
+   "pergunta": "Em que lugar ficou Portugal na quota de carros elétricos entre os 27 países da UE em novembro?",
+   "opcoes": ["Segundo", "Quarto", "Sétimo", "Décimo segundo"],
    "certa": 2,
-   "explicacao": "São cinco os carregadores instalados em Coruche e cada um serve dois lugares, num total de dez. Os cabos passam dentro do lancil e uma unidade central ajusta a carga ao que a rede elétrica local aguenta.",
-   "titulo": "Coruche testa carregamento lento na rua para quem não tem garagem",
-   "url": "https://evmag.pt/carregamento-lento-na-rua-coruche/"
+   "explicacao": "Com 45,4% de elétricos entre os carros novos, Portugal ficou 13,5 pontos acima da média da UE. Em outubro tinha sido sexto, mas a França subiu para 47,1% e ficou-lhe com o lugar.",
+   "titulo": "Carros elétricos valem quase um terço das matrículas na UE em novembro",
+   "url": "https://evmag.pt/carros-eletricos-na-ue-novembro-2026/"
   },
   {
-   "categoria": "Indústria",
-   "pergunta": "Quantos carros da BYD arderam no porto de Gijón, na madrugada de 20 de dezembro, segundo o balanço provisório?",
-   "opcoes": [
-    "255",
-    "90",
-    "600",
-    "1.200"
-   ],
+   "categoria": "Legislação",
+   "pergunta": "Que parte dos carros novos queriam França, Alemanha e Itália que pudesse contar como emissões zero graças ao combustível?",
+   "opcoes": ["Até 25%", "Até 10%", "Até 15%", "Até 60%"],
    "certa": 0,
-   "explicacao": "Arderam 255 carros da BYD e cerca de 70 ficaram amolgados, num balanço provisório e sem feridos. A causa do incêndio está a ser investigada pela Guardia Civil.",
-   "titulo": "BYD em Gijón: 255 carros ardem no porto e imagens mostram híbridos",
-   "url": "https://evmag.pt/carros-da-byd-ardem-em-gijon/"
+   "explicacao": "A presidência irlandesa admitia apenas 4%. Sem posição comum dos governos, as novas metas de CO2 ficam adiadas para 2027 e, enquanto não houver lei nova, aplica-se a atual.",
+   "titulo": "Metas de CO2: UE falha acordo e adia regras para 2027",
+   "url": "https://evmag.pt/metas-de-co2-ue-falha-acordo-2027/"
   },
   {
-   "categoria": "Carregamento",
-   "pergunta": "Quantos modelos elétricos da Volvo são compatíveis com os Superchargers da Tesla através da app Volvo Cars?",
-   "opcoes": [
-    "Dois",
-    "Quatro",
-    "Oito",
-    "Seis"
-   ],
-   "certa": 3,
-   "explicacao": "A lista reúne EX30, EX40, EC40, EX60, EX90 e ES90, que carregam sem adaptador porque trazem de fábrica a tomada CCS2. O custo entra na fatura habitual do Volvo Public Charging Service.",
-   "titulo": "Volvo já carrega nos Superchargers da Tesla em Portugal através da app",
-   "url": "https://evmag.pt/superchargers-da-tesla-volvo-app-portugal/"
-  },
-  {
-   "categoria": "Preços",
-   "pergunta": "Por quanto foi anunciado o novo Dacia Spring em Portugal, na versão de entrada Expression?",
-   "opcoes": [
-    "13.900 euros",
-    "17.900 euros",
-    "22.900 euros",
-    "26.900 euros"
-   ],
+   "categoria": "Legislação",
+   "pergunta": "A partir de que data será obrigatório o passaporte da bateria na União Europeia?",
+   "opcoes": ["1 de janeiro de 2027", "18 de fevereiro de 2027", "30 de junho de 2027", "1 de julho de 2026"],
    "certa": 1,
-   "explicacao": "O novo Spring custa 17.900 euros na versão Expression e 19.400 na Journey, e passa a ser fabricado em Novo Mesto, na Eslovénia, com uma bateria LFP de 27,5 kWh e 250 km de autonomia WLTP.",
-   "titulo": "Carros elétricos que chegam em 2027: há para todos os gostos",
-   "url": "https://evmag.pt/carros-eletricos-que-chegam-em-2027/"
+   "explicacao": "Cada bateria de carro elétrico terá um registo digital próprio, que se abre com um código QR. As regras que definem quem pode ver o estado de saúde deviam estar aprovadas desde 18 de agosto e continuam em projeto.",
+   "titulo": "Passaporte da bateria chega em fevereiro com regras de acesso por aprovar",
+   "url": "https://evmag.pt/passaporte-da-bateria-regras-de-acesso/"
   },
   {
    "categoria": "Lançamentos",
-   "pergunta": "Entre os oito elétricos que chegam em 2027 a Portugal com preço já anunciado, qual é o mais caro?",
-   "opcoes": [
-    "Škoda Peaq",
-    "BMW iX4",
-    "Peugeot E-208 GTi",
-    "BMW iX5"
-   ],
+   "pergunta": "Qual é o carro elétrico mais barato da lista de lançamentos de 2026 em Portugal?",
+   "opcoes": ["Renault Twingo E-Tech", "smart #2", "Citroën ë-C3 Autonomia Urbana", "Dacia Spring"],
    "certa": 3,
-   "explicacao": "A lista vai dos 17.900 euros do Dacia Spring aos 96.500 do BMW iX5, que fica para a primavera. A versão 60 xDrive soma 578 cv e carrega dos 10 aos 80% em 22 minutos.",
-   "titulo": "Carros elétricos que chegam em 2027: há para todos os gostos",
-   "url": "https://evmag.pt/carros-eletricos-que-chegam-em-2027/"
+   "explicacao": "A segunda geração do Spring tem preço anunciado de 17.900 euros e passou a ser produzida em Novo Mesto, na Eslovénia. As primeiras unidades são apontadas para março de 2027.",
+   "titulo": "Lançamentos de 2026: os carros elétricos que chegaram a Portugal",
+   "url": "https://evmag.pt/lancamentos-de-carros-eletricos-2026-portugal/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Que modelo, desde 38.999 euros e com até 628 km de autonomia anunciada, fechou em dezembro a lista dos lançamentos elétricos de 2026?",
+   "opcoes": ["Hyundai IONIQ 3", "Audi A2 e-tron", "Opel Corsa GSE", "Škoda Peaq"],
+   "certa": 1,
+   "explicacao": "No outro extremo da escala de preços ficou o Mercedes-AMG GT Coupé 4 portas, a 160.500 euros, o mais caro da lista. Ao todo, chegaram ao mercado português mais de 40 carros 100% elétricos novos em 2026.",
+   "titulo": "Lançamentos de 2026: os carros elétricos que chegaram a Portugal",
+   "url": "https://evmag.pt/lancamentos-de-carros-eletricos-2026-portugal/"
   }
  ]
 }
