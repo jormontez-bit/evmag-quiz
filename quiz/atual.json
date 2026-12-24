@@ -1,75 +1,75 @@
 {
- "data": "2026-12-23",
+ "data": "2026-12-24",
  "perguntas": [
   {
-   "categoria": "Tecnologia",
-   "pergunta": "Segundo os ensaios do Green NCAP a 20 modelos, quanta autonomia custa em média arrancar a 7 graus negativos sem aquecer o carro antes?",
+   "categoria": "Carregamento",
+   "pergunta": "Quanto custa o pack opcional que dá ao Renault Twingo E-Tech Evolution carregamento em corrente contínua até 50 kW?",
    "opcoes": [
-    "25%",
-    "44%",
-    "62%",
-    "85%"
+    "250 euros",
+    "500 euros",
+    "1.000 euros",
+    "1.500 euros"
    ],
    "certa": 1,
-   "explicacao": "Com o habitáculo aquecido antes da partida, e o carro ainda ligado à tomada, a perda média fica nos 29%. A MOBI.E incluiu o pré-aquecimento nos cinco conselhos para as viagens desta quadra.",
-   "titulo": "Viajar de carro elétrico no Natal: pré-aquecer poupa autonomia",
-   "url": "https://evmag.pt/carro-eletrico-no-frio-natal/"
-  },
-  {
-   "categoria": "Legislação",
-   "pergunta": "Quando deverá abrir o primeiro concurso do novo apoio aos carros elétricos para famílias vulneráveis e microempresas?",
-   "opcoes": [
-    "Janeiro de 2027",
-    "Janeiro de 2028",
-    "Junho de 2027",
-    "Junho de 2028"
-   ],
-   "certa": 2,
-   "explicacao": "A data foi avançada pela ministra do Ambiente e Energia e depende de Bruxelas: a Comissão Europeia terá antes de aprovar o Plano Social para o Clima, o que a ministra espera até março.",
-   "titulo": "Apoio aos carros elétricos para famílias e microempresas: concurso em junho",
-   "url": "https://evmag.pt/apoio-aos-carros-eletricos-familias-microempresas/"
-  },
-  {
-   "categoria": "Preços",
-   "pergunta": "Qual é o valor máximo do novo apoio a uma família na compra de um carro elétrico?",
-   "opcoes": [
-    "5.000 euros",
-    "8.500 euros",
-    "24.000 euros",
-    "15.000 euros"
-   ],
-   "certa": 3,
-   "explicacao": "O apoio cobre até 80% do preço do carro sem IVA e nunca passa dos 15.000 euros. Quem entregar um carro a combustão para abate recebe mais 1.000 euros.",
-   "titulo": "Apoio aos carros elétricos para famílias e microempresas: concurso em junho",
-   "url": "https://evmag.pt/apoio-aos-carros-eletricos-familias-microempresas/"
-  },
-  {
-   "categoria": "Lançamentos",
-   "pergunta": "Qual é o preço de entrada em Portugal do BMW i3, que ocupa o lugar do i4?",
-   "opcoes": [
-    "59.500 euros",
-    "49.900 euros",
-    "54.300 euros",
-    "69.900 euros"
-   ],
-   "certa": 0,
-   "explicacao": "É o preço com IVA do i3 40 xDrive, com 374 cv e até 710 km WLTP. O i4 deixou de ser fabricado em Munique no início de dezembro, cinco anos depois de chegar ao mercado.",
-   "titulo": "BMW i4 sai de produção: i3 ocupa o lugar desde 59.500 euros",
-   "url": "https://evmag.pt/bmw-i4-fim-producao-i3/"
+   "explicacao": "De série, o Twingo só carrega em corrente alternada, a 6,6 kW. Com o pack Advanced Charge sobe para 11 kW em AC e, em DC, passa dos 15% aos 80% em 28 minutos, segundo a Renault.",
+   "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
+   "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
   },
   {
    "categoria": "Mercado",
-   "pergunta": "Com quantos pontos de venda termina 2026 a rede de concessionários Foton em Portugal?",
+   "pergunta": "Em novembro, que percentagem dos particulares dinamarqueses que compraram carro novo escolheu um elétrico?",
    "opcoes": [
-    "6",
-    "20",
-    "34",
-    "47"
+    "66%",
+    "75%",
+    "82%",
+    "98%"
+   ],
+   "certa": 3,
+   "explicacao": "No mercado total, a quota dos elétricos chegou aos 90,4%. A Dinamarca já tem 777.000 carros elétricos, acima dos 775.000 que o Governo previa para 2030.",
+   "titulo": "Carros elétricos na Dinamarca superam em 2026 a previsão para 2030",
+   "url": "https://evmag.pt/carros-eletricos-na-dinamarca-previsao-2030/"
+  },
+  {
+   "categoria": "Indústria",
+   "pergunta": "Porque está a fábrica da BYD em Szeged, na Hungria, a ser investigada pelo Governo húngaro?",
+   "opcoes": [
+    "Não tem licença para produzir",
+    "Usa baterias importadas sem declarar",
+    "Recebeu apoios públicos indevidos",
+    "Ultrapassou os limites de emissões"
+   ],
+   "certa": 0,
+   "explicacao": "Segundo o secretário de Estado Péter Stumpf, a fábrica não tem autorização para testes de produção nem para fabrico. A montagem está parada até, pelo menos, 11 de janeiro, e os trabalhadores apontam a falta de aquecimento.",
+   "titulo": "Fábrica da BYD na Hungria parada e sob investigação do Governo",
+   "url": "https://evmag.pt/fabrica-da-byd-na-hungria-investigacao/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Que potência máxima consegue fornecer o Powershare dos Tesla Model 3 e Model Y em Portugal?",
+   "opcoes": [
+    "1,5 kW",
+    "7,4 kW",
+    "3,7 kW",
+    "11 kW"
+   ],
+   "certa": 2,
+   "explicacao": "O adaptador liga-se à porta de carregamento e tem uma tomada Schuko com saída de 230 V e 16 A. Custa 115 euros e só serve os carros produzidos a partir do final de 2026.",
+   "titulo": "Tesla Powershare chega a Portugal, mas só para os carros mais recentes",
+   "url": "https://evmag.pt/powershare-tesla-portugal/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Quando está previsto o lançamento na Europa do Geely Galaxy TT, a berlina elétrica que se estreia no Salão de Bruxelas?",
+   "opcoes": [
+    "Ainda em janeiro de 2027",
+    "No segundo semestre de 2027",
+    "No primeiro semestre de 2027",
+    "No início de 2028"
    ],
    "certa": 1,
-   "explicacao": "São 18 no continente e dois nos Açores. A Motorpor, a Triauto e a Autoviação Micaelense são as entradas mais recentes na marca chinesa de veículos comerciais.",
-   "titulo": "Rede de concessionários Foton chega aos 20 pontos de venda em Portugal",
-   "url": "https://evmag.pt/concessionarios-foton-portugal/"
+   "explicacao": "A estreia europeia é a 8 de janeiro, no Salão de Bruxelas. Na China, a versão de topo, a TT Ultra, tem 425 kW e chega aos 100 km/h em 3,8 segundos.",
+   "titulo": "Geely Galaxy TT estreia-se no Salão de Bruxelas a 8 de janeiro",
+   "url": "https://evmag.pt/geely-galaxy-tt-salao-de-bruxelas/"
   }
  ]
 }
