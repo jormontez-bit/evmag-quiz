@@ -1,75 +1,75 @@
 {
- "data": "2026-12-24",
- "perguntas": [
-  {
-   "categoria": "Carregamento",
-   "pergunta": "Quanto custa o pack opcional que dá ao Renault Twingo E-Tech Evolution carregamento em corrente contínua até 50 kW?",
-   "opcoes": [
-    "250 euros",
-    "500 euros",
-    "1.000 euros",
-    "1.500 euros"
-   ],
-   "certa": 1,
-   "explicacao": "De série, o Twingo só carrega em corrente alternada, a 6,6 kW. Com o pack Advanced Charge sobe para 11 kW em AC e, em DC, passa dos 15% aos 80% em 28 minutos, segundo a Renault.",
-   "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
-   "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
-  },
-  {
-   "categoria": "Mercado",
-   "pergunta": "Em novembro, que percentagem dos particulares dinamarqueses que compraram carro novo escolheu um elétrico?",
-   "opcoes": [
-    "66%",
-    "75%",
-    "82%",
-    "98%"
-   ],
-   "certa": 3,
-   "explicacao": "No mercado total, a quota dos elétricos chegou aos 90,4%. A Dinamarca já tem 777.000 carros elétricos, acima dos 775.000 que o Governo previa para 2030.",
-   "titulo": "Carros elétricos na Dinamarca superam em 2026 a previsão para 2030",
-   "url": "https://evmag.pt/carros-eletricos-na-dinamarca-previsao-2030/"
-  },
-  {
-   "categoria": "Indústria",
-   "pergunta": "Porque está a fábrica da BYD em Szeged, na Hungria, a ser investigada pelo Governo húngaro?",
-   "opcoes": [
-    "Não tem licença para produzir",
-    "Usa baterias importadas sem declarar",
-    "Recebeu apoios públicos indevidos",
-    "Ultrapassou os limites de emissões"
-   ],
-   "certa": 0,
-   "explicacao": "Segundo o secretário de Estado Péter Stumpf, a fábrica não tem autorização para testes de produção nem para fabrico. A montagem está parada até, pelo menos, 11 de janeiro, e os trabalhadores apontam a falta de aquecimento.",
-   "titulo": "Fábrica da BYD na Hungria parada e sob investigação do Governo",
-   "url": "https://evmag.pt/fabrica-da-byd-na-hungria-investigacao/"
-  },
-  {
-   "categoria": "Tecnologia",
-   "pergunta": "Que potência máxima consegue fornecer o Powershare dos Tesla Model 3 e Model Y em Portugal?",
-   "opcoes": [
-    "1,5 kW",
-    "7,4 kW",
-    "3,7 kW",
-    "11 kW"
-   ],
-   "certa": 2,
-   "explicacao": "O adaptador liga-se à porta de carregamento e tem uma tomada Schuko com saída de 230 V e 16 A. Custa 115 euros e só serve os carros produzidos a partir do final de 2026.",
-   "titulo": "Tesla Powershare chega a Portugal, mas só para os carros mais recentes",
-   "url": "https://evmag.pt/powershare-tesla-portugal/"
-  },
-  {
-   "categoria": "Lançamentos",
-   "pergunta": "Quando está previsto o lançamento na Europa do Geely Galaxy TT, a berlina elétrica que se estreia no Salão de Bruxelas?",
-   "opcoes": [
-    "Ainda em janeiro de 2027",
-    "No segundo semestre de 2027",
-    "No primeiro semestre de 2027",
-    "No início de 2028"
-   ],
-   "certa": 1,
-   "explicacao": "A estreia europeia é a 8 de janeiro, no Salão de Bruxelas. Na China, a versão de topo, a TT Ultra, tem 425 kW e chega aos 100 km/h em 3,8 segundos.",
-   "titulo": "Geely Galaxy TT estreia-se no Salão de Bruxelas a 8 de janeiro",
-   "url": "https://evmag.pt/geely-galaxy-tt-salao-de-bruxelas/"
-  }
- ]
+  "data": "2026-12-25",
+  "perguntas": [
+    {
+      "categoria": "Mercado",
+      "pergunta": "Segundo um cálculo do EVMag, que quota tiveram os carros elétricos nas matrículas de outubro nos 13 mercados europeus que já tinham publicado dados?",
+      "opcoes": [
+        "18,9%",
+        "27,5%",
+        "34,2%",
+        "41,8%"
+      ],
+      "certa": 2,
+      "explicacao": "Os elétricos valeram 34,2% das matrículas de outubro nesses 13 mercados. Portugal ficou nos 44,9%.",
+      "titulo": "Carros elétricos chegam aos 34,2% das vendas na Europa em outubro",
+      "url": "https://evmag.pt/carros-eletricos-34-das-vendas-na-europa-em-outubro/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Em que lugar ficou Portugal, entre os 27 países da UE, na quota de carros elétricos em setembro, segundo os dados da ACEA?",
+      "opcoes": [
+        "Sétimo",
+        "Terceiro",
+        "Décimo primeiro",
+        "Décimo quinto"
+      ],
+      "certa": 0,
+      "explicacao": "Portugal ficou em sétimo entre 27 em setembro; há um ano era nono. A média europeia de setembro ficou nos 29,9%.",
+      "titulo": "Quota de carros elétricos: Portugal é sétimo na UE em setembro",
+      "url": "https://evmag.pt/quota-de-carros-eletricos-portugal-setimo-na-ue-setembro/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Qual é a autonomia WLTP declarada do Polestar 4 SUV na versão Rear motor?",
+      "opcoes": [
+        "480 km",
+        "545 km",
+        "710 km",
+        "630 km"
+      ],
+      "certa": 3,
+      "explicacao": "A versão Rear motor declara 630 km em ciclo WLTP combinado. As duas versões usam uma bateria de 100 kWh de capacidade nominal.",
+      "titulo": "Polestar 4 SUV com vidro traseiro já à venda em Portugal",
+      "url": "https://evmag.pt/polestar-4-suv-com-vidro-traseiro-ja-a-venda-em-portugal/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Em que plataforma da Stellantis vai assentar a próxima geração do Opel Corsa, que chega em 2028 só com versão elétrica?",
+      "opcoes": [
+        "STLA Medium",
+        "STLA Small",
+        "STLA Large",
+        "MEB"
+      ],
+      "certa": 1,
+      "explicacao": "O Corsa atual usa a plataforma e-CMP. A mudança de geração estava prevista para 2027.",
+      "titulo": "Novo Opel Corsa chega em 2028 e será apenas elétrico",
+      "url": "https://evmag.pt/novo-opel-corsa-chega-em-2028-e-sera-apenas-eletrico/"
+    },
+    {
+      "categoria": "Legislação",
+      "pergunta": "Segundo a Agência Internacional de Energia, que quota têm os carros elétricos no parque automóvel total em Portugal?",
+      "opcoes": [
+        "14%",
+        "6%",
+        "22%",
+        "30%"
+      ],
+      "certa": 1,
+      "explicacao": "A quota no parque automóvel total fica em apenas 6%. Por isso, a IEA recomenda ao Governo um subsídio para a compra de elétricos usados.",
+      "titulo": "IEA recomenda subsídio para carros elétricos usados em Portugal",
+      "url": "https://evmag.pt/iea-recomenda-subsidio-carros-eletricos-usados/"
+    }
+  ]
 }

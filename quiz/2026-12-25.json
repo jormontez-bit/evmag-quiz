@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-25",
+  "perguntas": [
+    {
+      "categoria": "Mercado",
+      "pergunta": "Segundo um cálculo do EVMag, que quota tiveram os carros elétricos nas matrículas de outubro nos 13 mercados europeus que já tinham publicado dados?",
+      "opcoes": [
+        "18,9%",
+        "27,5%",
+        "34,2%",
+        "41,8%"
+      ],
+      "certa": 2,
+      "explicacao": "Os elétricos valeram 34,2% das matrículas de outubro nesses 13 mercados. Portugal ficou nos 44,9%.",
+      "titulo": "Carros elétricos chegam aos 34,2% das vendas na Europa em outubro",
+      "url": "https://evmag.pt/carros-eletricos-34-das-vendas-na-europa-em-outubro/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Em que lugar ficou Portugal, entre os 27 países da UE, na quota de carros elétricos em setembro, segundo os dados da ACEA?",
+      "opcoes": [
+        "Sétimo",
+        "Terceiro",
+        "Décimo primeiro",
+        "Décimo quinto"
+      ],
+      "certa": 0,
+      "explicacao": "Portugal ficou em sétimo entre 27 em setembro; há um ano era nono. A média europeia de setembro ficou nos 29,9%.",
+      "titulo": "Quota de carros elétricos: Portugal é sétimo na UE em setembro",
+      "url": "https://evmag.pt/quota-de-carros-eletricos-portugal-setimo-na-ue-setembro/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Qual é a autonomia WLTP declarada do Polestar 4 SUV na versão Rear motor?",
+      "opcoes": [
+        "480 km",
+        "545 km",
+        "710 km",
+        "630 km"
+      ],
+      "certa": 3,
+      "explicacao": "A versão Rear motor declara 630 km em ciclo WLTP combinado. As duas versões usam uma bateria de 100 kWh de capacidade nominal.",
+      "titulo": "Polestar 4 SUV com vidro traseiro já à venda em Portugal",
+      "url": "https://evmag.pt/polestar-4-suv-com-vidro-traseiro-ja-a-venda-em-portugal/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Em que plataforma da Stellantis vai assentar a próxima geração do Opel Corsa, que chega em 2028 só com versão elétrica?",
+      "opcoes": [
+        "STLA Medium",
+        "STLA Small",
+        "STLA Large",
+        "MEB"
+      ],
+      "certa": 1,
+      "explicacao": "O Corsa atual usa a plataforma e-CMP. A mudança de geração estava prevista para 2027.",
+      "titulo": "Novo Opel Corsa chega em 2028 e será apenas elétrico",
+      "url": "https://evmag.pt/novo-opel-corsa-chega-em-2028-e-sera-apenas-eletrico/"
+    },
+    {
+      "categoria": "Legislação",
+      "pergunta": "Segundo a Agência Internacional de Energia, que quota têm os carros elétricos no parque automóvel total em Portugal?",
+      "opcoes": [
+        "14%",
+        "6%",
+        "22%",
+        "30%"
+      ],
+      "certa": 1,
+      "explicacao": "A quota no parque automóvel total fica em apenas 6%. Por isso, a IEA recomenda ao Governo um subsídio para a compra de elétricos usados.",
+      "titulo": "IEA recomenda subsídio para carros elétricos usados em Portugal",
+      "url": "https://evmag.pt/iea-recomenda-subsidio-carros-eletricos-usados/"
+    }
+  ]
+}
