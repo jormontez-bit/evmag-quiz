@@ -2,6 +2,20 @@
   "data": "2026-12-26",
   "perguntas": [
     {
+      "categoria": "Tecnologia",
+      "pergunta": "Que capacidade tem a bateria LFP do Renault Twingo E-Tech Evolution que o EVMag ensaiou?",
+      "opcoes": [
+        "27,5 kWh",
+        "42 kWh",
+        "22 kWh",
+        "52 kWh"
+      ],
+      "certa": 0,
+      "explicacao": "Com os 10,2 kWh/100 km registados em cidade, em modo Eco, dá para cerca de 270 km. De série, o Twingo carrega apenas em corrente alternada, a 6,6 kW.",
+      "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
+      "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
+    },
+    {
       "categoria": "Indústria",
       "pergunta": "Quantas lojas da região de Lisboa são abastecidas pelos oito pesados elétricos do Pingo Doce?",
       "opcoes": [
@@ -56,20 +70,6 @@
       "explicacao": "É lá que hoje se monta o Grenadier. Se o negócio avançar, a BYD fica com a segunda fábrica de automóveis na União Europeia, depois de Szeged, na Hungria.",
       "titulo": "BYD negoceia em exclusivo a compra da fábrica de Hambach à Ineos",
       "url": "https://evmag.pt/byd-fabrica-de-hambach-ineos/"
-    },
-    {
-      "categoria": "Carregamento",
-      "pergunta": "Até que potência carrega em corrente contínua o Mazda6e 2027?",
-      "opcoes": [
-        "120 kW",
-        "200 kW",
-        "50 kW",
-        "350 kW"
-      ],
-      "certa": 1,
-      "explicacao": "O Mazda6e 2027 usa uma única bateria LFP de 78 kWh e anuncia 560 km de autonomia WLTP combinada. A Mazda não divulga o tempo de 10% a 80%.",
-      "titulo": "Mazda6e 2027 chega a Portugal com 560 km e carga a 200 kW",
-      "url": "https://evmag.pt/mazda6e-2027-chega-a-portugal-com-560-km-e-carga-a-200-kw/"
     }
   ]
 }

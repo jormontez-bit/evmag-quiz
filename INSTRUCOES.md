@@ -16,9 +16,9 @@ Lidas todas as noites pela tarefa agendada que prepara o quiz (21h30, Lisboa). O
 Há quiz todos os dias, incluindo fins de semana e feriados (decisão do Jorge, 7/12/2026). Nunca deixar de preparar o quiz por falta de notícias do dia.
 
 1. Clonar o repositório e o ramo `fontes`. Dia D = hoje (Lisboa). Se `fontes/D.json` não existir ou for anterior às 20h de hoje, disparar a Action `fontes.yml` (workflow_dispatch) e esperar até 5 minutos. Se continuar sem ficheiro, considerar que não houve artigos publicados em D e seguir para a reserva do passo 2.
-2. Artigos elegíveis: os de D; excluir categoria "Opinião", artigos sem factos verificáveis e URLs que já estejam em `usadas.json`. Se houver menos de 5 elegíveis, completar com artigos mais antigos ainda não usados, por esta ordem (decisão do Jorge, 7/12/2026):
-   1. Ensaios: `fontes/ensaios.json` (ramo `fontes`, atualizado pela mesma Action), do mais recente para o mais antigo. Num ensaio, perguntar só sobre factos escritos no texto (preço, autonomia, potência, carregamento, dimensões, versões), nunca sobre a opinião ou a nota do ensaio.
-   2. Notícias dos dias anteriores (`fontes/*.json`, até 21 dias), do dia mais recente para o mais antigo.
+2. Artigos elegíveis: os de D; excluir categoria "Opinião", artigos sem factos verificáveis e URLs que já estejam em `usadas.json`. Se houver menos de 5 elegíveis, completar com a reserva, por esta ordem (decisão do Jorge, 26/12/2026):
+   1. Começar sempre pelo ensaio: o mais recente de `fontes/ensaios.json` (ramo `fontes`, atualizado pela mesma Action). O ensaio pode repetir, mesmo que o URL já esteja em `usadas.json`; não repetir é só a pergunta: procurar o URL em `quiz/*.json` e perguntar sobre outro facto. Num ensaio, perguntar só sobre factos escritos no texto (preço, bateria, potência, carregamento, dimensões, versões), nunca sobre a opinião ou a nota do ensaio.
+   2. Depois, todas as notícias são reserva, qualquer que seja a data, da mais recente para a mais antiga, desde que o URL não esteja em `usadas.json`: primeiro `fontes/*.json` (texto integral, cerca de 21 dias); a seguir, `artigos/todos.json` no ramo `artigos` (exportação de todos os artigos, gerada pela Action `exportar-artigos.yml`). Nessa exportação, o campo `inicio` tem só os primeiros 700 caracteres do texto: perguntar e explicar apenas com o que lá está escrito.
    Mesmo com artigos mais antigos, `data` continua a ser D.
 3. Escrever 5 perguntas, idealmente de 5 artigos diferentes (no máximo 2 do mesmo artigo).
 
