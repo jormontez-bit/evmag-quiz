@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-26",
+  "perguntas": [
+    {
+      "categoria": "Indústria",
+      "pergunta": "Quantas lojas da região de Lisboa são abastecidas pelos oito pesados elétricos do Pingo Doce?",
+      "opcoes": [
+        "36",
+        "84",
+        "150",
+        "210"
+      ],
+      "certa": 1,
+      "explicacao": "A frota serve a região de Lisboa e carrega em postos rápidos de 360 kW. Por ano, deverá percorrer perto de 465 mil quilómetros sem gasóleo, segundo as contas da empresa.",
+      "titulo": "Pingo Doce põe oito pesados elétricos a abastecer 84 lojas em Lisboa",
+      "url": "https://evmag.pt/pingo-doce-pesados-eletricos-84-lojas/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Quantos pontos de venda soma a rede Geely em Portugal, dois meses depois do lançamento oficial da marca?",
+      "opcoes": [
+        "9",
+        "35",
+        "50",
+        "22"
+      ],
+      "certa": 3,
+      "explicacao": "Com estes 22 espaços, a Geely diz chegar a 95% do mercado nacional. Em setembro eram 13 e o plano era passar dos 15.",
+      "titulo": "Rede Geely chega aos 22 pontos de venda dois meses depois do lançamento",
+      "url": "https://evmag.pt/rede-geely-22-pontos-de-venda/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Para quando está marcada a estreia mundial do Porsche 718 Boxster elétrico?",
+      "opcoes": [
+        "Primeiro trimestre de 2027",
+        "Terceiro trimestre de 2026",
+        "Segundo semestre de 2027",
+        "Início de 2028"
+      ],
+      "certa": 0,
+      "explicacao": "É o primeiro desportivo de duas portas 100% elétrico da Porsche, feito em Zuffenhausen. Os protótipos somaram cerca de quatro milhões de quilómetros de ensaios.",
+      "titulo": "Porsche 718 Boxster elétrico tem estreia marcada para o início de 2027",
+      "url": "https://evmag.pt/porsche-718-boxster-eletrico-estreia-2027/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Que fábrica está a BYD a negociar em exclusivo com a Ineos Automotive?",
+      "opcoes": [
+        "Graz, na Áustria",
+        "Zwickau, na Alemanha",
+        "Hambach, em França",
+        "Valência, em Espanha"
+      ],
+      "certa": 2,
+      "explicacao": "É lá que hoje se monta o Grenadier. Se o negócio avançar, a BYD fica com a segunda fábrica de automóveis na União Europeia, depois de Szeged, na Hungria.",
+      "titulo": "BYD negoceia em exclusivo a compra da fábrica de Hambach à Ineos",
+      "url": "https://evmag.pt/byd-fabrica-de-hambach-ineos/"
+    },
+    {
+      "categoria": "Carregamento",
+      "pergunta": "Até que potência carrega em corrente contínua o Mazda6e 2027?",
+      "opcoes": [
+        "120 kW",
+        "200 kW",
+        "50 kW",
+        "350 kW"
+      ],
+      "certa": 1,
+      "explicacao": "O Mazda6e 2027 usa uma única bateria LFP de 78 kWh e anuncia 560 km de autonomia WLTP combinada. A Mazda não divulga o tempo de 10% a 80%.",
+      "titulo": "Mazda6e 2027 chega a Portugal com 560 km e carga a 200 kW",
+      "url": "https://evmag.pt/mazda6e-2027-chega-a-portugal-com-560-km-e-carga-a-200-kw/"
+    }
+  ]
+}

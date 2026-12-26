@@ -1,75 +1,75 @@
 {
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "perguntas": [
     {
-      "categoria": "Mercado",
-      "pergunta": "Segundo um cálculo do EVMag, que quota tiveram os carros elétricos nas matrículas de outubro nos 13 mercados europeus que já tinham publicado dados?",
+      "categoria": "Indústria",
+      "pergunta": "Quantas lojas da região de Lisboa são abastecidas pelos oito pesados elétricos do Pingo Doce?",
       "opcoes": [
-        "18,9%",
-        "27,5%",
-        "34,2%",
-        "41,8%"
+        "36",
+        "84",
+        "150",
+        "210"
       ],
-      "certa": 2,
-      "explicacao": "Os elétricos valeram 34,2% das matrículas de outubro nesses 13 mercados. Portugal ficou nos 44,9%.",
-      "titulo": "Carros elétricos chegam aos 34,2% das vendas na Europa em outubro",
-      "url": "https://evmag.pt/carros-eletricos-34-das-vendas-na-europa-em-outubro/"
+      "certa": 1,
+      "explicacao": "A frota serve a região de Lisboa e carrega em postos rápidos de 360 kW. Por ano, deverá percorrer perto de 465 mil quilómetros sem gasóleo, segundo as contas da empresa.",
+      "titulo": "Pingo Doce põe oito pesados elétricos a abastecer 84 lojas em Lisboa",
+      "url": "https://evmag.pt/pingo-doce-pesados-eletricos-84-lojas/"
     },
     {
       "categoria": "Mercado",
-      "pergunta": "Em que lugar ficou Portugal, entre os 27 países da UE, na quota de carros elétricos em setembro, segundo os dados da ACEA?",
+      "pergunta": "Quantos pontos de venda soma a rede Geely em Portugal, dois meses depois do lançamento oficial da marca?",
       "opcoes": [
-        "Sétimo",
-        "Terceiro",
-        "Décimo primeiro",
-        "Décimo quinto"
+        "9",
+        "35",
+        "50",
+        "22"
       ],
-      "certa": 0,
-      "explicacao": "Portugal ficou em sétimo entre 27 em setembro; há um ano era nono. A média europeia de setembro ficou nos 29,9%.",
-      "titulo": "Quota de carros elétricos: Portugal é sétimo na UE em setembro",
-      "url": "https://evmag.pt/quota-de-carros-eletricos-portugal-setimo-na-ue-setembro/"
+      "certa": 3,
+      "explicacao": "Com estes 22 espaços, a Geely diz chegar a 95% do mercado nacional. Em setembro eram 13 e o plano era passar dos 15.",
+      "titulo": "Rede Geely chega aos 22 pontos de venda dois meses depois do lançamento",
+      "url": "https://evmag.pt/rede-geely-22-pontos-de-venda/"
     },
     {
       "categoria": "Lançamentos",
-      "pergunta": "Qual é a autonomia WLTP declarada do Polestar 4 SUV na versão Rear motor?",
+      "pergunta": "Para quando está marcada a estreia mundial do Porsche 718 Boxster elétrico?",
       "opcoes": [
-        "480 km",
-        "545 km",
-        "710 km",
-        "630 km"
+        "Primeiro trimestre de 2027",
+        "Terceiro trimestre de 2026",
+        "Segundo semestre de 2027",
+        "Início de 2028"
       ],
-      "certa": 3,
-      "explicacao": "A versão Rear motor declara 630 km em ciclo WLTP combinado. As duas versões usam uma bateria de 100 kWh de capacidade nominal.",
-      "titulo": "Polestar 4 SUV com vidro traseiro já à venda em Portugal",
-      "url": "https://evmag.pt/polestar-4-suv-com-vidro-traseiro-ja-a-venda-em-portugal/"
+      "certa": 0,
+      "explicacao": "É o primeiro desportivo de duas portas 100% elétrico da Porsche, feito em Zuffenhausen. Os protótipos somaram cerca de quatro milhões de quilómetros de ensaios.",
+      "titulo": "Porsche 718 Boxster elétrico tem estreia marcada para o início de 2027",
+      "url": "https://evmag.pt/porsche-718-boxster-eletrico-estreia-2027/"
     },
     {
       "categoria": "Indústria",
-      "pergunta": "Em que plataforma da Stellantis vai assentar a próxima geração do Opel Corsa, que chega em 2028 só com versão elétrica?",
+      "pergunta": "Que fábrica está a BYD a negociar em exclusivo com a Ineos Automotive?",
       "opcoes": [
-        "STLA Medium",
-        "STLA Small",
-        "STLA Large",
-        "MEB"
+        "Graz, na Áustria",
+        "Zwickau, na Alemanha",
+        "Hambach, em França",
+        "Valência, em Espanha"
       ],
-      "certa": 1,
-      "explicacao": "O Corsa atual usa a plataforma e-CMP. A mudança de geração estava prevista para 2027.",
-      "titulo": "Novo Opel Corsa chega em 2028 e será apenas elétrico",
-      "url": "https://evmag.pt/novo-opel-corsa-chega-em-2028-e-sera-apenas-eletrico/"
+      "certa": 2,
+      "explicacao": "É lá que hoje se monta o Grenadier. Se o negócio avançar, a BYD fica com a segunda fábrica de automóveis na União Europeia, depois de Szeged, na Hungria.",
+      "titulo": "BYD negoceia em exclusivo a compra da fábrica de Hambach à Ineos",
+      "url": "https://evmag.pt/byd-fabrica-de-hambach-ineos/"
     },
     {
-      "categoria": "Legislação",
-      "pergunta": "Segundo a Agência Internacional de Energia, que quota têm os carros elétricos no parque automóvel total em Portugal?",
+      "categoria": "Carregamento",
+      "pergunta": "Até que potência carrega em corrente contínua o Mazda6e 2027?",
       "opcoes": [
-        "14%",
-        "6%",
-        "22%",
-        "30%"
+        "120 kW",
+        "200 kW",
+        "50 kW",
+        "350 kW"
       ],
       "certa": 1,
-      "explicacao": "A quota no parque automóvel total fica em apenas 6%. Por isso, a IEA recomenda ao Governo um subsídio para a compra de elétricos usados.",
-      "titulo": "IEA recomenda subsídio para carros elétricos usados em Portugal",
-      "url": "https://evmag.pt/iea-recomenda-subsidio-carros-eletricos-usados/"
+      "explicacao": "O Mazda6e 2027 usa uma única bateria LFP de 78 kWh e anuncia 560 km de autonomia WLTP combinada. A Mazda não divulga o tempo de 10% a 80%.",
+      "titulo": "Mazda6e 2027 chega a Portugal com 560 km e carga a 200 kW",
+      "url": "https://evmag.pt/mazda6e-2027-chega-a-portugal-com-560-km-e-carga-a-200-kw/"
     }
   ]
 }
