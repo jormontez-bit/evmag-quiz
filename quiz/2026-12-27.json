@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-27",
+  "perguntas": [
+    {
+      "categoria": "Tecnologia",
+      "pergunta": "Quanto gastou o Renault Twingo E-Tech Evolution em circuito urbano no ensaio do EVMag?",
+      "opcoes": [
+        "8,1 kWh/100 km",
+        "10,2 kWh/100 km",
+        "14,6 kWh/100 km",
+        "17,3 kWh/100 km"
+      ],
+      "certa": 1,
+      "explicacao": "Com esse consumo, registado em cidade e em modo Eco, a bateria LFP de 27,5 kWh dá para cerca de 270 km.",
+      "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
+      "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Quantos quilómetros de autonomia WLTP anuncia o Kia PV5 Passenger de sete lugares?",
+      "opcoes": [
+        "280 km",
+        "325 km",
+        "350 km",
+        "397 km"
+      ],
+      "certa": 3,
+      "explicacao": "A versão de sete lugares usa a bateria de 71,2 kWh. O PV5 chega também a Portugal nas variantes WAV, para utilizadores de cadeira de rodas, e Crew Van.",
+      "titulo": "Kia PV5 ganha sete lugares, versão WAV e Crew Van em Portugal",
+      "url": "https://evmag.pt/kia-pv5-sete-lugares-wav-crew-van/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "Em que fábrica quer a Volvo Cars pôr robôs humanoides na linha de montagem a partir de meados de 2027?",
+      "opcoes": [
+        "Ghent, na Bélgica",
+        "Torslanda, na Suécia",
+        "Košice, na Eslováquia",
+        "Chengdu, na China"
+      ],
+      "certa": 0,
+      "explicacao": "Os primeiros exemplares do AEON, desenvolvido pela Hexagon Robotics, já lá estão a aprender tarefas de produção ao lado dos operários.",
+      "titulo": "Volvo treina robôs humanoides para entrar na produção em 2027",
+      "url": "https://evmag.pt/volvo-robos-humanoides-ghent-2027/"
+    },
+    {
+      "categoria": "Lançamentos",
+      "pergunta": "Que capacidade tem a bateria do novo Suzuki Ignis elétrico, que chega à Europa no verão de 2027?",
+      "opcoes": [
+        "14 kWh",
+        "19 kWh",
+        "26 kWh",
+        "40 kWh"
+      ],
+      "certa": 2,
+      "explicacao": "É uma bateria LFP, com motor de 91 cv, na plataforma HEARTECT-e. O preço e a autonomia ainda não foram anunciados.",
+      "titulo": "Supercompacto Suzuki Ignis chega no verão de 2027",
+      "url": "https://evmag.pt/suzuki-ignis-eletrico-chega-verao-2027/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Com que empresa é feito o aluguer operacional da campanha de renting Zeekr para empresas?",
+      "opcoes": [
+        "Ayvens",
+        "Arval",
+        "Leasys",
+        "Alphabet"
+      ],
+      "certa": 1,
+      "explicacao": "São 72 meses e 60.000 km, sem entrada inicial, para empresas e ENI, até 31 de dezembro, com o Zeekr 7GT e o Zeekr 7X.",
+      "titulo": "Renting Zeekr para empresas: 7X e 7GT sem entrada inicial",
+      "url": "https://evmag.pt/renting-zeekr-empresas-7x-7gt/"
+    }
+  ]
+}
