@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-29",
+ "perguntas": [
+  {
+   "categoria": "Mercado",
+   "pergunta": "Que quota de vendas atingiram os carros elétricos em Portugal em setembro, segundo o Barómetro do mercado do EVMag?",
+   "opcoes": [
+    "35,2%",
+    "47,7%",
+    "41,3%",
+    "53,9%"
+   ],
+   "certa": 1,
+   "explicacao": "Em janeiro, a quota era de 25,8%. O Barómetro do mercado chegou em novembro e transforma os dados da ACAP em quotas, rankings e séries mensais.",
+   "titulo": "Doze meses de EVMag: o que fizemos em 2026",
+   "url": "https://evmag.pt/evmag-em-2026/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Por que nome era conhecido até agora o elétrico que a Volkswagen vai produzir em Palmela e que se chama oficialmente ID. Up?",
+   "opcoes": [
+    "ID. 2all",
+    "ID. Life",
+    "ID. Space",
+    "ID. EVERY1"
+   ],
+   "certa": 3,
+   "explicacao": "ID. EVERY1 era o nome do protótipo mostrado em março de 2025. O ID. Up é o quarto modelo a juntar o prefixo ID. a um nome conhecido, depois do ID. Polo, do ID. Cross e do ID. Tiguan.",
+   "titulo": "Elétrico de Palmela já tem nome oficial: Volkswagen ID. Up",
+   "url": "https://evmag.pt/volkswagen-id-up-nome-oficial/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Quanto custa por mês, em Portugal, a subscrição do Tesla Assisted Driving?",
+   "opcoes": [
+    "99 euros",
+    "49 euros",
+    "149 euros",
+    "199 euros"
+   ],
+   "certa": 0,
+   "explicacao": "Por ano, são 1.188 euros, nas contas do EVMag. O sistema ainda não pode ser usado nas estradas portuguesas: a decisão formal da Comissão Europeia está prevista para janeiro.",
+   "titulo": "BYD dá navegação assistida em cidade grátis a 3 milhões de carros",
+   "url": "https://evmag.pt/navegacao-assistida-em-cidade-byd-gratis/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Onde foram publicadas as fotografias, sem camuflagem, do pequeno Volkswagen que deverá ser o ID. Up?",
+   "opcoes": [
+    "Na conta oficial da Volkswagen no Instagram",
+    "Num fórum de fãs da marca",
+    "Numa conta de TikTok",
+    "No site da Autoeuropa"
+   ],
+   "certa": 2,
+   "explicacao": "As imagens chegaram à imprensa a 27 de dezembro e a matrícula do carro é de Braunschweig. A autenticidade das fotos não foi garantida e a Volkswagen não confirmou a identidade do carro.",
+   "titulo": "VW ID. Up: fotos espia mostram o que deverá ser o elétrico de Palmela",
+   "url": "https://evmag.pt/vw-id-up-fotos-espia-palmela/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Até quantos litros chega a bagageira do Renault Twingo E-Tech Evolution com os bancos traseiros rebatidos?",
+   "opcoes": [
+    "650 litros",
+    "966 litros",
+    "780 litros",
+    "1.150 litros"
+   ],
+   "certa": 1,
+   "explicacao": "Com os bancos traseiros chegados à frente, a bagageira tem 305 litros. Cada banco traseiro desliza individualmente até 17 cm.",
+   "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
+   "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
+  }
+ ]
+}

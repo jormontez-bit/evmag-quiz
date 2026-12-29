@@ -1,75 +1,75 @@
 {
- "data": "2026-12-28",
+ "data": "2026-12-29",
  "perguntas": [
   {
-   "categoria": "Indústria",
-   "pergunta": "Que peça do Alpine A390 pode sobreaquecer e levou a marca a pedir aos donos que deixem de conduzir o carro?",
+   "categoria": "Mercado",
+   "pergunta": "Que quota de vendas atingiram os carros elétricos em Portugal em setembro, segundo o Barómetro do mercado do EVMag?",
    "opcoes": [
-    "A bateria de tração",
-    "O inversor dos motores traseiros",
-    "O carregador de bordo",
-    "O sistema de travagem"
+    "35,2%",
+    "47,7%",
+    "41,3%",
+    "53,9%"
    ],
    "certa": 1,
-   "explicacao": "O recall abrange cerca de 2.200 exemplares em todo o mundo, nas versões GT e GTS. A bateria de tração não é apontada como origem do problema.",
-   "titulo": "Alpine manda parar 2.200 A390 em todo o mundo por risco de incêndio",
-   "url": "https://evmag.pt/alpine-a390-recall-risco-de-incendio/"
+   "explicacao": "Em janeiro, a quota era de 25,8%. O Barómetro do mercado chegou em novembro e transforma os dados da ACAP em quotas, rankings e séries mensais.",
+   "titulo": "Doze meses de EVMag: o que fizemos em 2026",
+   "url": "https://evmag.pt/evmag-em-2026/"
   },
   {
-   "categoria": "Fórmula E",
-   "pergunta": "Em que cidade arranca a nova temporada da Fórmula E, a 16 de janeiro?",
+   "categoria": "Lançamentos",
+   "pergunta": "Por que nome era conhecido até agora o elétrico que a Volkswagen vai produzir em Palmela e que se chama oficialmente ID. Up?",
    "opcoes": [
-    "Jeddah",
-    "Miami",
-    "São Paulo",
-    "Cidade do México"
+    "ID. 2all",
+    "ID. Life",
+    "ID. Space",
+    "ID. EVERY1"
    ],
    "certa": 3,
-   "explicacao": "A Arábia Saudita devia ter aberto a temporada, mas o conflito no Médio Oriente empurrou as corridas de Jeddah para 16 e 17 de abril. São 21 corridas até 25 de julho, o calendário mais longo da história da Fórmula E.",
-   "titulo": "Fórmula E: nova temporada abre no México com quatro corridas por garantir",
-   "url": "https://evmag.pt/nova-temporada-da-formula-e/"
-  },
-  {
-   "categoria": "Indústria",
-   "pergunta": "Perto de que cidade espanhola começou a ser produzido, em outubro, o Leapmotor B10?",
-   "opcoes": [
-    "Saragoça",
-    "Valência",
-    "Barcelona",
-    "Vigo"
-   ],
-   "certa": 0,
-   "explicacao": "A produção arrancou oficialmente a 16 de outubro em Figueruelas, na fábrica da Stellantis de onde também saem o Opel Corsa, o Peugeot 208 e o Lancia Ypsilon. A capacidade inicial planeada é de 40.000 unidades por ano.",
-   "titulo": "Leapmotor passa 1 milhão de entregas em 2026 com produção em Saragoça",
-   "url": "https://evmag.pt/entregas-da-leapmotor-2026/"
+   "explicacao": "ID. EVERY1 era o nome do protótipo mostrado em março de 2025. O ID. Up é o quarto modelo a juntar o prefixo ID. a um nome conhecido, depois do ID. Polo, do ID. Cross e do ID. Tiguan.",
+   "titulo": "Elétrico de Palmela já tem nome oficial: Volkswagen ID. Up",
+   "url": "https://evmag.pt/volkswagen-id-up-nome-oficial/"
   },
   {
    "categoria": "Tecnologia",
-   "pergunta": "Quantas estrelas deu o Euro NCAP ao Renault Twingo, como conta o ensaio do EVMag?",
+   "pergunta": "Quanto custa por mês, em Portugal, a subscrição do Tesla Assisted Driving?",
    "opcoes": [
-    "Quatro",
-    "Três",
-    "Duas",
-    "Cinco"
+    "99 euros",
+    "49 euros",
+    "149 euros",
+    "199 euros"
    ],
-   "certa": 2,
-   "explicacao": "A condução segura e a prevenção de colisões foram as áreas que mais o penalizaram. Segundo a Autocar, a Renault já esperava as duas estrelas.",
-   "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
-   "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
+   "certa": 0,
+   "explicacao": "Por ano, são 1.188 euros, nas contas do EVMag. O sistema ainda não pode ser usado nas estradas portuguesas: a decisão formal da Comissão Europeia está prevista para janeiro.",
+   "titulo": "BYD dá navegação assistida em cidade grátis a 3 milhões de carros",
+   "url": "https://evmag.pt/navegacao-assistida-em-cidade-byd-gratis/"
   },
   {
-   "categoria": "Indústria",
-   "pergunta": "Que percentagem de têxteis reciclados têm os bancos do Renault Scenic E-Tech na versão techno, os primeiros com a marca renative?",
+   "categoria": "Lançamentos",
+   "pergunta": "Onde foram publicadas as fotografias, sem camuflagem, do pequeno Volkswagen que deverá ser o ID. Up?",
    "opcoes": [
-    "75%",
-    "98%",
-    "50%",
-    "60%"
+    "Na conta oficial da Volkswagen no Instagram",
+    "Num fórum de fãs da marca",
+    "Numa conta de TikTok",
+    "No site da Autoeuropa"
+   ],
+   "certa": 2,
+   "explicacao": "As imagens chegaram à imprensa a 27 de dezembro e a matrícula do carro é de Braunschweig. A autenticidade das fotos não foi garantida e a Volkswagen não confirmou a identidade do carro.",
+   "titulo": "VW ID. Up: fotos espia mostram o que deverá ser o elétrico de Palmela",
+   "url": "https://evmag.pt/vw-id-up-fotos-espia-palmela/"
+  },
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Até quantos litros chega a bagageira do Renault Twingo E-Tech Evolution com os bancos traseiros rebatidos?",
+   "opcoes": [
+    "650 litros",
+    "966 litros",
+    "780 litros",
+    "1.150 litros"
    ],
    "certa": 1,
-   "explicacao": "A Renault vai identificar com a marca renative as peças dos carros novos que levam uma grande proporção de materiais reciclados. Na pós-venda, a marca já tem mais de 2.000 referências.",
-   "titulo": "Economia circular: Renault assinala peças recicladas nos carros novos",
-   "url": "https://evmag.pt/economia-circular-renault-renative-pecas-recicladas/"
+   "explicacao": "Com os bancos traseiros chegados à frente, a bagageira tem 305 litros. Cada banco traseiro desliza individualmente até 17 cm.",
+   "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
+   "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
   }
  ]
 }
