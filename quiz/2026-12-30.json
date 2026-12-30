@@ -1,0 +1,75 @@
+{
+  "data": "2026-12-30",
+  "perguntas": [
+    {
+      "categoria": "Carregamento",
+      "pergunta": "Em quanto descem, a partir de 1 de janeiro, as tarifas que a MOBI.E cobra aos comercializadores (CEME) e aos operadores dos postos (OPC)?",
+      "opcoes": [
+        "20%",
+        "35%",
+        "52%",
+        "70%"
+      ],
+      "certa": 2,
+      "explicacao": "A ERSE fechou a decisão a 15 de dezembro. No exemplo do regulador, a poupança para o condutor é de 0,15 euros por cada 100 km.",
+      "titulo": "Carros elétricos em 2027: o que muda nos apoios, nas tarifas e nas regras",
+      "url": "https://evmag.pt/carros-eletricos-em-2027-o-que-muda/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Que quota de mercado tinham os carros elétricos até novembro nos 30 países analisados pela Dataforce?",
+      "opcoes": [
+        "16,4%",
+        "25,3%",
+        "34,8%",
+        "41,2%"
+      ],
+      "certa": 1,
+      "explicacao": "A consultora apontava em junho para uma quota de 22% em 2026. Em Portugal, os elétricos valem 31,5% do mercado entre janeiro e novembro.",
+      "titulo": "Carros elétricos na Europa já superam a previsão para 2026",
+      "url": "https://evmag.pt/carros-eletricos-na-europa-previsao-dataforce-2026/"
+    },
+    {
+      "categoria": "Fórmula E",
+      "pergunta": "Quanta potência extra dá o Attack Mode no novo Gen4 da Fórmula E?",
+      "opcoes": [
+        "75 kW",
+        "100 kW",
+        "200 kW",
+        "150 kW"
+      ],
+      "certa": 3,
+      "explicacao": "No Gen3 Evo eram 50 kW. Com o Attack Mode ativo, a potência total do Gen4 chega aos 600 kW, mais de 815 cv.",
+      "titulo": "Fórmula E: Gen4 muda a pilotagem e cria novos desafios",
+      "url": "https://evmag.pt/pilotagem-do-gen4-formula-e/"
+    },
+    {
+      "categoria": "Indústria",
+      "pergunta": "De que desistiu a Autoeuropa, fazendo subir mais de seis vezes as emissões previstas da fábrica de Palmela?",
+      "opcoes": [
+        "Dos fornos elétricos na pintura",
+        "Das sondas geotérmicas para a climatização",
+        "Das novas cabines de pintura",
+        "Da nova prensa para compactar sucata"
+      ],
+      "certa": 0,
+      "explicacao": "O projeto de adaptação ao Volkswagen ID. Up aponta agora para 15.260 toneladas de CO2 por ano, em vez de 2.400. A consulta pública decorre até 27 de janeiro.",
+      "titulo": "Autoeuropa: emissões previstas sobem mais de seis vezes sem fornos elétricos",
+      "url": "https://evmag.pt/autoeuropa-emissoes-co2-fornos-eletricos/"
+    },
+    {
+      "categoria": "Mercado",
+      "pergunta": "Quantas matrículas somou o BMW iX3 na Europa em novembro, liderando os elétricos premium?",
+      "opcoes": [
+        "3.870",
+        "6.150",
+        "9.241",
+        "14.300"
+      ],
+      "certa": 2,
+      "explicacao": "O Mercedes-Benz GLC elétrico ficou a 501 carros de distância. Em Portugal, o iX3 foi o nono elétrico mais matriculado do mês, com 190 unidades.",
+      "titulo": "BMW iX3 é o elétrico premium mais vendido na Europa em novembro",
+      "url": "https://evmag.pt/bmw-ix3-eletrico-premium-mais-vendido-europa-novembro-2026/"
+    }
+  ]
+}
