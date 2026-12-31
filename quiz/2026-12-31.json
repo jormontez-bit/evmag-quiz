@@ -1,0 +1,75 @@
+{
+ "data": "2026-12-31",
+ "perguntas": [
+  {
+   "categoria": "Tecnologia",
+   "pergunta": "Com que classificação ficou o Renault Twingo no novo protocolo Euro NCAP de 2026?",
+   "opcoes": [
+    "Uma estrela",
+    "Duas estrelas",
+    "Três estrelas",
+    "Cinco estrelas"
+   ],
+   "certa": 1,
+   "explicacao": "O Twingo teve 33% na condução segura e 43% na prevenção de colisões, porque a Renault montou apenas os sistemas de assistência que a lei exige.",
+   "titulo": "Euro NCAP 2026: o que mudou e as surpresas nas estrelas",
+   "url": "https://evmag.pt/euro-ncap-2026-o-que-mudou/"
+  },
+  {
+   "categoria": "Legislação",
+   "pergunta": "Segundo a norma Euro 7, que percentagem mínima da energia certificada a bateria de um ligeiro de passageiros tem de conservar até aos oito anos ou 160.000 km?",
+   "opcoes": [
+    "60%",
+    "72%",
+    "85%",
+    "90%"
+   ],
+   "certa": 1,
+   "explicacao": "Até aos cinco anos ou 100.000 km, o mínimo é de 80%. Conta sempre o limite que chegar primeiro.",
+   "titulo": "Norma Euro 7 nos carros elétricos: o que muda em baterias, travões e pneus",
+   "url": "https://evmag.pt/norma-euro-7-carros-eletricos/"
+  },
+  {
+   "categoria": "Indústria",
+   "pergunta": "Quantos elétricos produziu a fábrica da Stellantis em Mangualde entre janeiro e novembro de 2026?",
+   "opcoes": [
+    "1.240",
+    "3.050",
+    "5.129",
+    "9.600"
+   ],
+   "certa": 2,
+   "explicacao": "Em todo o ano de 2025 tinham sido 759. Quase todos são comerciais ligeiros: só 19 são automóveis de passageiros.",
+   "titulo": "Mangualde faz quase sete vezes mais elétricos em ano de recorde",
+   "url": "https://evmag.pt/eletricos-de-mangualde-recorde-2026/"
+  },
+  {
+   "categoria": "Carregamento",
+   "pergunta": "A partir de 1 de janeiro de 2027, que postos públicos têm de aceitar cartão bancário, mesmo os mais antigos?",
+   "opcoes": [
+    "Os de 50 kW ou mais",
+    "Os de 22 kW ou mais",
+    "Os de 150 kW ou mais",
+    "Os de 350 kW ou mais"
+   ],
+   "certa": 0,
+   "explicacao": "Nos pontos com menos de 50 kW, o AFIR admite um código QR. Para uma empresa incumpridora, a coima vai de 1.500 a 15.000 euros.",
+   "titulo": "Postos rápidos obrigados a aceitar cartão bancário a partir de amanhã",
+   "url": "https://evmag.pt/cartao-bancario-postos-carregamento-rapido-2027/"
+  },
+  {
+   "categoria": "Lançamentos",
+   "pergunta": "Quantos novos modelos promete a Dongfeng lançar fora da China em 2027?",
+   "opcoes": [
+    "Menos de 10",
+    "Entre 10 e 20",
+    "Entre 20 e 30",
+    "Mais de 30"
+   ],
+   "certa": 3,
+   "explicacao": "O número foi apresentado em Wuhan, a 6 de dezembro, mas a marca ainda não revelou nomes nem motorizações. A lista para Portugal está por anunciar.",
+   "titulo": "Dongfeng promete mais de 30 modelos em 2027",
+   "url": "https://evmag.pt/novos-modelos-dongfeng-2027/"
+  }
+ ]
+}
