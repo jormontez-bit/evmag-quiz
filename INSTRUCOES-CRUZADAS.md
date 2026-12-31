@@ -45,5 +45,6 @@ Link: `https://evmag.pt/jogos/cruzadas/?utm_source=REDE&utm_medium=social&utm_ca
 4. Nunca publicar nem agendar sem a aprovação explícita do Jorge nessa sessão.
 
 ## No jogo
+- Cada pista de notícia mostra sempre a ligação para o artigo, na lista de pistas e na barra da pista ativa (decisão do Jorge, 31/12/2026). As de conhecimento geral não têm ligação.
 - Revelar letra e espreitar a notícia antes de resolver contam como ajudas; ler a notícia depois de resolver não conta.
 - GA4: evento `ferramenta_evmag`, `ferramenta = cruzadas`, ações comecar, ajuda, artigo, partilhar, concluir.
