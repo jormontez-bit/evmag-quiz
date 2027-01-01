@@ -1,6 +1,11 @@
 {
  "edicoes": [
   {
+   "n": 5,
+   "periodo": "28 de dezembro de 2026 a 1 de janeiro de 2027",
+   "publicar": "2027-01-02T07:00:00Z"
+  },
+  {
    "n": 4,
    "periodo": "21 a 25 de dezembro de 2026",
    "publicar": "2026-12-26T07:00:00Z"
