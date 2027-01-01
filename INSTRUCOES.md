@@ -32,6 +32,7 @@ Há quiz todos os dias, incluindo fins de semana e feriados (decisão do Jorge, 
 - `explicacao`: 1 ou 2 frases, com factos do artigo, que acrescentem contexto à resposta.
 - `categoria`, uma de: Mercado, Carregamento, Tecnologia, Lançamentos, Indústria, Legislação, Fórmula E, Preços.
 - O EVMag cobre só elétricos a bateria: não fazer perguntas sobre híbridos plug-in.
+- Não fazer perguntas sobre o Tesla Assisted Driving (decisão do Jorge, 1/1/2027): excluir dos elegíveis e da reserva todos os artigos sobre o tema.
 - Preços em Portugal com IVA, tal como no artigo.
 - `titulo` e `url` exatamente como no ficheiro de fontes.
 
