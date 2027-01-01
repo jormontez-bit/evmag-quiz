@@ -1,75 +1,75 @@
 {
- "data": "2026-12-31",
+ "data": "2027-01-01",
  "perguntas": [
   {
-   "categoria": "Tecnologia",
-   "pergunta": "Com que classificação ficou o Renault Twingo no novo protocolo Euro NCAP de 2026?",
+   "categoria": "Lançamentos",
+   "pergunta": "Quanto tempo demora o Renault Twingo E-Tech Evolution ensaiado pelo EVMag a chegar aos 100 km/h?",
    "opcoes": [
-    "Uma estrela",
-    "Duas estrelas",
-    "Três estrelas",
-    "Cinco estrelas"
+    "7,9 segundos",
+    "9,6 segundos",
+    "12,1 segundos",
+    "15,8 segundos"
    ],
-   "certa": 1,
-   "explicacao": "O Twingo teve 33% na condução segura e 43% na prevenção de colisões, porque a Renault montou apenas os sistemas de assistência que a lei exige.",
-   "titulo": "Euro NCAP 2026: o que mudou e as surpresas nas estrelas",
-   "url": "https://evmag.pt/euro-ncap-2026-o-que-mudou/"
+   "certa": 2,
+   "explicacao": "Tem 60 kW (82 cv) e 175 Nm de binário. A velocidade máxima fica nos 130 km/h, limitada a 115 km/h no modo eco.",
+   "titulo": "Ensaio: o Twingo tem este ar divertido mas é um caso sério de eficiência",
+   "url": "https://evmag.pt/ensaio-renault-twingo-e-tech-evolution/"
   },
   {
    "categoria": "Legislação",
-   "pergunta": "Segundo a norma Euro 7, que percentagem mínima da energia certificada a bateria de um ligeiro de passageiros tem de conservar até aos oito anos ou 160.000 km?",
+   "pergunta": "Quantos Estados-membros são precisos para aprovar o Tesla Assisted Driving em toda a União Europeia?",
    "opcoes": [
-    "60%",
-    "72%",
-    "85%",
-    "90%"
+    "10",
+    "15",
+    "20",
+    "27"
    ],
    "certa": 1,
-   "explicacao": "Até aos cinco anos ou 100.000 km, o mínimo é de 80%. Conta sempre o limite que chegar primeiro.",
-   "titulo": "Norma Euro 7 nos carros elétricos: o que muda em baterias, travões e pneus",
-   "url": "https://evmag.pt/norma-euro-7-carros-eletricos/"
+   "explicacao": "Esses 15 Estados-membros têm de representar 65% da população da União. Quando a notícia saiu, o bloco favorável somava 13 países e 47,19% da população.",
+   "titulo": "Tesla Assisted Driving pode ir a votos em Bruxelas a 15 de dezembro",
+   "url": "https://evmag.pt/tesla-assisted-driving-votacao-15-dezembro/"
   },
   {
-   "categoria": "Indústria",
-   "pergunta": "Quantos elétricos produziu a fábrica da Stellantis em Mangualde entre janeiro e novembro de 2026?",
+   "categoria": "Tecnologia",
+   "pergunta": "Que capacidade têm os novos packs de bateria dos autocarros elétricos da IVECO BUS?",
    "opcoes": [
-    "1.240",
-    "3.050",
-    "5.129",
-    "9.600"
-   ],
-   "certa": 2,
-   "explicacao": "Em todo o ano de 2025 tinham sido 759. Quase todos são comerciais ligeiros: só 19 são automóveis de passageiros.",
-   "titulo": "Mangualde faz quase sete vezes mais elétricos em ano de recorde",
-   "url": "https://evmag.pt/eletricos-de-mangualde-recorde-2026/"
-  },
-  {
-   "categoria": "Carregamento",
-   "pergunta": "A partir de 1 de janeiro de 2027, que postos públicos têm de aceitar cartão bancário, mesmo os mais antigos?",
-   "opcoes": [
-    "Os de 50 kW ou mais",
-    "Os de 22 kW ou mais",
-    "Os de 150 kW ou mais",
-    "Os de 350 kW ou mais"
+    "80 kWh",
+    "100 kWh",
+    "120 kWh",
+    "150 kWh"
    ],
    "certa": 0,
-   "explicacao": "Nos pontos com menos de 50 kW, o AFIR admite um código QR. Para uma empresa incumpridora, a coima vai de 1.500 a 15.000 euros.",
-   "titulo": "Postos rápidos obrigados a aceitar cartão bancário a partir de amanhã",
-   "url": "https://evmag.pt/cartao-bancario-postos-carregamento-rapido-2027/"
+   "explicacao": "Os packs passam de 69 para 80 kWh, com as mesmas dimensões e química NMC, e dão até mais 100 km de autonomia. As primeiras entregas estão previstas para o segundo trimestre de 2027.",
+   "titulo": "Autocarros elétricos da IVECO BUS ganham até 100 km com baterias de 80 kWh",
+   "url": "https://evmag.pt/autocarros-eletricos-iveco-bus-baterias-80-kwh/"
   },
   {
-   "categoria": "Lançamentos",
-   "pergunta": "Quantos novos modelos promete a Dongfeng lançar fora da China em 2027?",
+   "categoria": "Fórmula E",
+   "pergunta": "Em que cidade se estreia a Opel na Fórmula E, a 16 de janeiro?",
    "opcoes": [
-    "Menos de 10",
-    "Entre 10 e 20",
-    "Entre 20 e 30",
-    "Mais de 30"
+    "Miami",
+    "Diriyah",
+    "São Paulo",
+    "Cidade do México"
    ],
    "certa": 3,
-   "explicacao": "O número foi apresentado em Wuhan, a 6 de dezembro, mas a marca ainda não revelou nomes nem motorizações. A lista para Portugal está por anunciar.",
-   "titulo": "Dongfeng promete mais de 30 modelos em 2027",
-   "url": "https://evmag.pt/novos-modelos-dongfeng-2027/"
+   "explicacao": "Será a única temporada da marca: a Stellantis anunciou a 23 de novembro que termina as atividades oficiais em campeonatos do mundo FIA, e a Opel e a Citroën saem da Fórmula E no verão de 2027.",
+   "titulo": "Stellantis tira Opel e Citroën da Fórmula E depois de uma só época",
+   "url": "https://evmag.pt/formula-e-stellantis-tira-opel-e-citroen/"
+  },
+  {
+   "categoria": "Mercado",
+   "pergunta": "Em que lugar da União Europeia ficou Portugal na quota de carros elétricos em outubro?",
+   "opcoes": [
+    "Segundo",
+    "Quarto",
+    "Sexto",
+    "Décimo segundo"
+   ],
+   "certa": 2,
+   "explicacao": "Com 44,9% de elétricos nas matrículas do mês, Portugal ficou à frente da Irlanda, de Malta e da França. Em setembro era sétimo.",
+   "titulo": "Quota de carros elétricos: Portugal sobe a sexto na UE em outubro",
+   "url": "https://evmag.pt/quota-de-carros-eletricos-portugal-sexto-na-ue-outubro/"
   }
  ]
 }
